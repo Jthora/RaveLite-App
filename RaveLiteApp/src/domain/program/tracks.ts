@@ -38,7 +38,7 @@ export const TRACKS: Track[] = [
       },
       // The tested push-up is the last rung: sets grow in reps and number,
       // never into a different exercise. Harder push-ups have their own
-      // track, Harder push-ups.
+      // track, Hard push.
       {exerciseId: 'fire.pushup-groove', label: 'Push-ups', graduateAt: 15},
     ],
     defaultRung: 1,
@@ -56,7 +56,7 @@ export const TRACKS: Track[] = [
   },
   {
     id: 'push-variants',
-    name: 'Harder push-ups',
+    name: 'Hard push',
     element: 'fire',
     unit: 'reps',
     ladder: [
@@ -504,7 +504,7 @@ export const TRACKS: Track[] = [
   },
   {
     id: 'pelvis',
-    name: 'Pelvic tilts and bridges',
+    name: 'Bridges',
     element: 'earth',
     unit: 'reps',
     // Corrective work for the tilted pelvis and the desk back.

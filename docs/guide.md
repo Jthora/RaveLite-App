@@ -107,7 +107,7 @@ keeps running.
 A **track** is one movement you train, such as push, pull, row, squat,
 hang, breath or stillness. Each has **steps** from easy to hard. For push
 that is incline push-ups, then standard push-ups. Diamond, decline and
-other harder push-ups have their own track, Harder push-ups.
+other harder push-ups have their own track, Hard push.
 
 **How your numbers get set.** Test your max once: one clean set to your
 limit. Daily sets then size at roughly half of it, spread across the day
