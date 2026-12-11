@@ -12,7 +12,7 @@ body:
     id: purpose
     attributes:
       label: Why would someone do it
-      description: One sentence. What does it change in the body?
+      description: One sentence. What does it train?
     validations:
       required: true
   - type: textarea
@@ -21,7 +21,7 @@ body:
       label: How to do it
       description: >
         Three or four cues, in order, the way you would coach it — including
-        how to fail safely.
+        how to stop safely.
     validations:
       required: true
   - type: input
@@ -44,10 +44,10 @@ body:
     attributes:
       label: Which element it belongs to
       options:
-        - Fire — output, power, conditioning
-        - Air — breath, posture, senses
-        - Earth — structure, core, load
-        - Water — flow, fascia, range
-        - Core — attention, will, presence
+        - "Fire: power and conditioning"
+        - "Air: breathing and posture"
+        - "Earth: core, legs and hips"
+        - "Water: flow, stretching and range"
+        - "Heart: focus, presence and the day's check-ins"
     validations:
       required: true

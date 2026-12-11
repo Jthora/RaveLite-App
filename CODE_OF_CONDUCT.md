@@ -3,11 +3,10 @@
 This project is small and the standard is simple: **be decent.**
 
 - Assume the person on the other end is trying.
-- Criticise the code, the drill or the idea — never the person.
+- Criticise the code, the drill or the idea, and never the person.
 - No harassment, no slurs, no sexualised attention, no dragging in
   someone's identity as an argument.
-- Fitness spaces attract judgement about bodies. Not here. Nobody's
-  starting point is a punchline.
+- Do not comment on anyone's body or fitness level.
 - Disagree in the open, decide, move on.
 
 Maintainers may edit, hide or remove comments, commits, issues and pull

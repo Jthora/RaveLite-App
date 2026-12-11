@@ -1,82 +1,74 @@
-<b>For Ravers and Super Heroes.</b> Fit for the floor, all night. Ready
-for intensive dancing. Able to defend yourself. Of balanced and
-positively energised spirit.
+<b>For Ravers and Super Heroes.</b> Training to dance all night, defend
+yourself, and keep a balanced, positive spirit.
 
-A five-element altar that lives in your pocket. It chimes through the
-day, and each call asks for one small thing — ten push-ups, a minute of
-breath, a glass of water, a kick you are learning. Answer it in three
-seconds from the notification and get on with your life. By evening you
-have trained, without ever having <i>gone</i> to train.
-
-RaveLite is not a fitness app, a habit tracker or a notification
-scheduler. Those are surface mechanics. It is a ritual companion for the
-raver as urban shaman — reclaiming a desk-broken body for ecstatic
-practice.
+RaveLite is a training app. It chimes through the day, and each chime asks
+for one small thing: ten push-ups, a minute of breathing, a glass of
+water, or a kick you are learning. Answer it from the notification and
+carry on with what you were doing.
 
 <b>The five elements</b>
 
-Air is breath and the open chest. Earth is the core and the rooted
-pelvis. Water is flow, fascia and hydration — no pool required. Fire is
-capacity and output. Heart conducts. The work is named in element
-language so the body knows what it is doing before the mind reads the
-screen.
+Every drill belongs to one of five elements. Fire is power and
+conditioning. Air is breathing and posture. Earth is the core, legs and
+hips. Water is flow, stretching and drinking water. Heart covers the
+check-ins: the morning intent, meals and the evening review.
 
 <b>What it does</b>
 
-• <b>Chimes, not nags.</b> A call every half hour or so is a temporal
-  anchor, closer to a temple bell than a Slack ping. Each element has its
-  own sound and its own vibration, so the body learns the call without
+• <b>Chimes.</b> About twenty on a full day. Each element has its own
+  sound and vibration, so you can tell which one is calling without
   looking.
-• <b>Daily Sets.</b> Seventeen tracks — push, pull, row, squat, core,
-  hangs, posture, breath, mobility, stillness, kicks, flow — each asking
-  for sets at about half your tested max, spread across the day. They
-  climb when you keep up and ease off when you don't.
-• <b>A character sheet.</b> Fifteen attributes that grow from what you
-  actually did. Every element at par in one day is a Harmony day.
-• <b>Curricula worth learning.</b> Dance, martial basics, staff and flow,
-  yoga and tai chi, jumps, running, military test standards — switch on
-  what you came for.
-• <b>It explains itself.</b> Every drill, track and attribute has a card
-  saying what it is, how to do it, and why it is there.
+• <b>Daily Sets.</b> Tracks for push, pull, row, squat, core, hangs,
+  posture, breath, mobility, stillness, kicks and flow. Each asks for sets
+  at about half your tested max, spread across the day. Sets go up when
+  you keep up and drop when you don't.
+• <b>A character sheet.</b> Fifteen attributes that rise from what you
+  log. A day where all five elements reach their daily target is a
+  Harmony day.
+• <b>Skill packs.</b> Dance, martial basics, staff and flow, yoga and tai
+  chi, jumps, running and military fitness tests. Turn on the ones you
+  want.
+• <b>Info cards.</b> Every drill, track and attribute has a card that says
+  what it is, how to do it, and what it trains.
 
-<b>It fits the life you have</b>
+<b>It fits your day</b>
 
-Ten archetypes, from The Raver through The Guardian, The Monk and The
-Flow Artist to The Night Shift and The Parent who gets ten minutes at a
-time. Say how much day you have and everything sizes to fit — nine
-chimes or two, the same proportion of you either way. A shorter day is a
-full day's training, not a failed one.
+Pick an archetype, from The Raver and The Guardian to The Monk, The Flow
+Artist, The Night Shift and The Parent, who has ten minutes at a time.
+Say how much of your day is free, from nine training rounds to two. Sets
+and targets scale to match.
 
-Travelling, hurt, at a festival, or taking the day off? Say so, and the
-app bends round the week instead of you working round the app. Each one
-expires by itself.
+Set a mode when you are travelling, at a festival or taking a day off, and
+the app changes what it asks for. Those modes end on their own. If you are
+hurt, the app skips drills that load the hurt part until you clear it.
 
 <b>Your data</b>
 
-No account, no server, no analytics, no ads. Everything you log lives on
-your phone and is sent nowhere. The only network request is to
-Open-Meteo for the forecast, carrying a location rounded to about 10 km.
-Settings has an export that writes the whole thing to a file you choose.
+No account, no server, no analytics, no ads. Everything you log stays on
+your phone. If you turn on weather, the app sends Open-Meteo a location
+rounded to about 10 km, or the town name you type, to get the forecast.
+Settings can export everything to a file you choose.
 
 <b>From the author</b>
 
 "I keep a cheap phone on a mount beside my workstation, plugged in all
-day, and look over when I have a minute. It is what I do instead of
-scrolling TikTok. The morning workout was never the hard part — the hard
-part is the other fourteen hours: staying active, drinking water, not
+day, and look over at it when I have a minute instead of scrolling
+TikTok. The morning workout was never the hard part for me. The hard part
+was the other fourteen hours: staying active, drinking water and not
 folding into the chair.
 
-It is gamified enough that I want all my pips in before bed, and that is
-the whole of the self-management I need. When something derails me, the
-missed chimes are still there to catch up on. That used to cost me weeks.
-Now it costs an afternoon.
+The app is gamified enough that I want all my progress dots in before
+bed, and that is most of the self-management I need. When something
+derails me, the missed chimes wait for me to catch up. An interruption
+like that used to cost me weeks of training. Now I catch up in an
+afternoon.
 
-And it fits the situation I actually have. The backyard is full of
-mosquitos, the basement has a low ceiling, and I own no equipment. The
-app knows all three and stops asking for what I cannot do."
+My backyard has mosquitoes, my basement has a low ceiling, and I own no
+equipment. The app knows all three and does not ask for what I cannot
+do."
 
 <b>Beta</b>
 
-One person's app, opened up. It is not a medical device and gives no
-medical advice. Stop if it hurts, and talk to a doctor first if you have
-reason to.
+RaveLite is in beta. It is not a medical device and gives no medical
+advice. Stop if it hurts, and talk to a doctor first if you have reason
+to.

@@ -1,3 +1,7 @@
+# Outside chats and research kept beside the repo. They name projects and
+# organizations that stay out of the public repo.
+/docs/external/
+
 # Scratch output from device walks and screenshot runs.
 /artifacts/
 /screenshots/

@@ -16,8 +16,8 @@ body:
       description: >
         Settings → The app → **App status** → Copy, then paste it here. It
         names the phone, the Android version, the screen, and whether the
-        phone is allowing chimes at all. It holds nothing about you and
-        nothing you have logged.
+        phone is allowing chimes at all, and your settings. It does not
+        include anything you have logged.
       placeholder: |
         Phone: Xiaomi 2312CRNCCL · Android 16 (API 36) · MIUI/HyperOS V816 · armeabi-v7a
         Screen: 360 × 825 dp @2
@@ -46,7 +46,7 @@ body:
     attributes:
       label: If chimes are the problem
       description: >
-        Settings → The day → **Stay alive** lists what this phone needs.
+        Settings → The day → **Keep chimes working** lists what this phone needs.
         Which rows are not done? And two things that stop chimes without
         looking like a bug: did you clear the app from recent apps, or
         press Stop on it in the notification shade? Either one takes the
@@ -56,5 +56,6 @@ body:
     attributes:
       label: Your data export, if it helps
       description: >
-        Settings → Data → Export copies everything the app has recorded.
-        Attach it only if you are comfortable — it is your training log.
+        Settings → The app → Your data → Export copies everything the app has
+        recorded. It is your training log, so attach it only if you are
+        comfortable.
