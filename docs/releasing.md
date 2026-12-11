@@ -30,6 +30,7 @@ done. What follows is what is left, and what comes round again.
 | 3 | `gh release create`, draft first, then publish | §3b |
 | 4 | Check it downloads anonymously and the SHA matches | §3b |
 | 5 | `scripts/distribute.sh "what changed"`, only if using Firebase | §3 |
+| 6 | `scripts/deploy-web.sh`, which publishes the web version | [architecture.md](architecture.md#the-web-build) |
 
 ### Still outstanding
 
@@ -266,6 +267,7 @@ are the release loop. The rest are occasional.
 | Publish a release | `gh release create vX.Y.Z <the four APKs> --title "RaveLite X.Y.Z" --notes-file notes.md --draft` |
 | Prove it downloads | `curl -sSL -o /tmp/x.apk -w '%{http_code}' <the release URL>` then `shasum -a 256 /tmp/x.apk` |
 | Send to Firebase testers | `scripts/distribute.sh "notes"` |
+| Publish the web version | `scripts/deploy-web.sh` (Firebase Hosting, https://ravelite-app.web.app) |
 | Re-take the screenshots | `scripts/screenshots.py` (demo mode, never touches real data) |
 | Check an Android version | `scripts/version-pass.sh <serial> <apk>` |
 | Push, when the pack is large | `git -c http.postBuffer=524288000 push origin today-home:main` |

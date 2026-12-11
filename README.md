@@ -1,35 +1,42 @@
 <div align="center">
 
-# ⬢ RaveLite
+<img src="ravelite_icon.png" width="96" alt="The RaveLite icon: three red blades around a dot." />
+
+# RaveLite
 
 ### For Ravers and Super Heroes
 
 **A training app that chimes through the day.** Each chime asks for one
 small thing: ten push-ups, a minute of breathing, a glass of water, or one
-drill. Answer it from the notification and carry on with what you were
-doing.
+drill. Answer it and carry on with what you were doing.
 
 <br />
 
-## ⬇ &nbsp; [**DOWNLOAD RAVELITE**](https://github.com/Jthora/RaveLite-App/releases/latest) &nbsp; ⬇
+<a href="https://github.com/Jthora/RaveLite-App/releases/latest/download/app-universal-release.apk"><img src="docs/images/install/button-android.svg" width="360" alt="Download for Android. Free APK, Android 5.0 or newer." /></a>
+&nbsp;
+<a href="https://ravelite-app.web.app"><img src="docs/images/install/button-web.svg" width="360" alt="Open on iPhone or computer. Free web app, no download." /></a>
 
-### 📱 Free &nbsp;·&nbsp; 🚫 No account &nbsp;·&nbsp; 🔒 Your data stays on your phone &nbsp;·&nbsp; 🤖 Android 5.0+
+**Free** &nbsp;·&nbsp; **No account** &nbsp;·&nbsp; **Your data stays on your device** &nbsp;·&nbsp; [**How to install**](#install-it)
 
-**Take `app-universal-release.apk`.** It runs on every phone.
-Never installed an app from outside the Play Store? [Follow the four steps below.](#install-it)
+On a computer? Scan a code with your phone.
+
+<img src="docs/images/install/qr-android.svg" width="220" alt="QR code for the Android app download." />
+&nbsp;
+<img src="docs/images/install/qr-web.svg" width="220" alt="QR code for the web app at ravelite-app.web.app." />
 
 [![Download](https://img.shields.io/github/v/release/Jthora/RaveLite-App?style=for-the-badge&label=latest&color=C6FF00)](https://github.com/Jthora/RaveLite-App/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Jthora/RaveLite-App/total?style=for-the-badge&label=downloads&color=00B0FF)](https://github.com/Jthora/RaveLite-App/releases)
 [![License](https://img.shields.io/badge/license-see%20LICENSE-blueviolet?style=for-the-badge)](LICENSE)
 ![Android](https://img.shields.io/badge/Android-5.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+[![Web app](https://img.shields.io/badge/Web-iPhone%20%C2%B7%20iPad%20%C2%B7%20computer-0A84FF?style=for-the-badge)](https://ravelite-app.web.app)
 
 <br />
 
 | | | |
 |:-:|:-:|:-:|
-| <img src="docs/images/today.png" width="240" alt="The Today page: a water chime, the five element tiles, a water counter and the day's Daily Sets." /> | <img src="docs/images/fire.png" width="240" alt="The Fire page: today's count and streak, a Try This Now card, a fourteen-day bar chart and the day's log." /> | <img src="docs/images/daily-sets.png" width="240" alt="The Daily Sets sheet: the week, today's focus, and per-track cards with progress bars." /> |
+| <img src="docs/images/today.png" width="240" alt="The Today page: the next chime, the five element tiles, a full water counter and the day's Daily Sets." /> | <img src="docs/images/fire.png" width="240" alt="The Fire page: today's count and streak, a Try This Now card, a fourteen-day bar chart and the day's log." /> | <img src="docs/images/daily-sets.png" width="240" alt="The Daily Sets sheet: the week, today's focus, and per-track cards with progress bars." /> |
 | **Today: the chime that is due** | **A page for each element** | **Daily Sets: small sets all day** |
-| <img src="docs/images/practice.png" width="240" alt="The Practice sheet: dance and poi skills in tiers, a filmed round, yoga and tai chi." /> | <img src="docs/images/water.png" width="240" alt="The Water page: a water chime, skills, and the day's flow and mobility log." /> | <img src="docs/images/air.png" width="240" alt="The Air page: breath work, a Try This Now card, and the fourteen-day chart." /> |
+| <img src="docs/images/practice.png" width="240" alt="The Practice sheet: dance and poi skills, a filmed round, and yoga and tai chi." /> | <img src="docs/images/water.png" width="240" alt="The Water page: a glass of water to drink now, skills in practice, a fourteen-day chart and the day's log." /> | <img src="docs/images/air.png" width="240" alt="The Air page: breath work, a Try This Now card, and the fourteen-day chart." /> |
 | **Practice: skills you count** | **Water: flow and stretching** | **Air: breathing** |
 
 ### 🔎 [Take a look around](docs/tour.md) &nbsp;·&nbsp; 📖 [The full guide](docs/guide.md)
@@ -40,12 +47,61 @@ Never installed an app from outside the Play Store? [Follow the four steps below
 
 ---
 
+## Install it
+
+### Android
+
+<img src="docs/images/install/steps-android.svg" alt="Three steps: download the APK, allow your browser to install it, tap Install." />
+
+1. **Download the APK on your phone.** Tap
+   [Download for Android](https://github.com/Jthora/RaveLite-App/releases/latest/download/app-universal-release.apk).
+   The file is `app-universal-release.apk`, and it runs on every Android
+   phone with Android 5.0 or newer.
+2. **Open the file.** Android says it came from outside the Play Store
+   and asks whether to allow it. The prompt names the app you downloaded
+   with, such as your browser or your file manager. Allow that app once.
+3. **Tap Install, then open RaveLite.** Setup is six questions, and you
+   can skip any of them. When setup finishes, Android 13 and newer asks to
+   allow notifications. Allow them, or chimes cannot reach you.
+
+Updating later is the same three steps. A newer build installs over the
+old one and keeps everything, as long as it came from
+[this repo's releases](https://github.com/Jthora/RaveLite-App/releases).
+
+### iPhone, iPad and computers
+
+<img src="docs/images/install/steps-iphone.svg" alt="Three steps: open the link in Safari, tap Share, tap Add to Home Screen." />
+
+1. **Open [ravelite-app.web.app](https://ravelite-app.web.app) in Safari.**
+2. **Tap Share**, the square with an arrow pointing up.
+3. **Tap Add to Home Screen**, then open RaveLite from your Home Screen.
+   It opens full screen, like an app.
+
+On a computer, open the same link in any browser.
+
+The web version is the same app, running in the browser. It chimes only
+while it is open on screen, so keep it open with the screen on. An iPhone
+app needs Apple's paid developer program, so for now iPhones use the web
+version.
+
+### Which one?
+
+<img src="docs/images/install/compare.svg" alt="Android app: chimes when closed, answer from a notification, works offline, keeps data on the device, installed from GitHub as an APK. Web app: no chimes when closed, no notifications, works offline, keeps data on the device, installed from the browser with Add to Home Screen." />
+
+Your export file works in both, so you can move your training between
+them. **Once it is on,** 📖 **[the full guide](docs/guide.md)** covers the
+first hour, why chimes stop on some phones, and how the program decides
+what to ask for. On Android, read
+[When chimes stop](docs/guide.md#3-when-chimes-stop) before anything goes
+wrong.
+
 ## What it is
 
-RaveLite is a training app for Android. There is no session to start. A
-notification asks for one small thing, and you do it where you are.
-**Done** logs it, **+5** asks again in five minutes, and **Skip** skips
-it. You can answer without opening the app.
+RaveLite is a training app for Android, with a web version for iPhones,
+iPads and computers. There is no session to start. A chime asks for one
+small thing, and you do it where you are. **Done** logs it, **+5** asks
+again in five minutes, and **Skip** skips it. On Android you can answer
+from the notification without opening the app.
 
 The app keeps a character sheet of fifteen attributes, and they rise
 from what you log.
@@ -55,7 +111,7 @@ The character sheet measures Presence and Resolve beside Power, and the
 app asks for breath and stillness as often as it asks for push-ups.
 
 There is no account, no server, no analytics and no ads. Your training is
-stored only on your phone, so there is no account to recover it from.
+stored only on your device, so there is no account to recover it from.
 Settings › The app › Your data saves everything to a file you choose, and
 can restore it from that file. Export now and then during the beta.
 
@@ -103,8 +159,8 @@ work is improving my flow and dexterity.
   from there as a sheet.
 - **Chimes across the day.** About twenty on a full day: rounds of small
   sets, water, two meal check-ins, a morning intent and an evening review.
-  Each one can be answered from the notification with Done, +5 min or
-  Skip, with the app closed.
+  On Android, each one can be answered from the notification with Done,
+  +5 min or Skip, with the app closed.
 - **Daily Sets.** Tracks for push, pull, row, squat, core, hangs, posture,
   breath, mobility, stillness, pelvis, kick range, flow and more. Each
   prescribes sets at about half your tested max, spread over the day. Sets
@@ -137,33 +193,10 @@ used it for long, so you may be the first to find a given problem.
 
 It has no light show, no music visualiser and no social features.
 
-## Install it
+## More about installing
 
-No store, no account, nothing to pay. Android 5.0 or newer. Tested on
+The Android app needs Android 5.0 or newer, and it has been tested on
 Android 12, 13, 14, 15 and 16.
-
-### From your phone, in four steps
-
-1. **Open [the latest release](https://github.com/Jthora/RaveLite-App/releases/latest)** on the phone you want it on.
-2. **Download `app-universal-release.apk`.** It runs on every phone. If
-   you know your phone is 64-bit and want a smaller file, take
-   `app-arm64-v8a-release.apk` instead. For older or budget phones, take
-   `app-armeabi-v7a-release.apk`.
-3. **Open the file.** Android will say it came from outside the Play
-   Store and ask whether to allow it. The prompt names the app you
-   downloaded with, such as your browser or your file manager. Allow that
-   app once. Nothing installs until you tap Install.
-4. **Open RaveLite.** Setup is six questions, and you can skip any of
-   them. When setup finishes, Android 13 and newer asks to allow
-   notifications. Allow them, or chimes cannot reach you.
-
-Updating later is the same four steps. A newer build installs over the
-old one and keeps everything, as long as it came from this page.
-
-**Once it is on:** 📖 **[the full guide](docs/guide.md)** covers the first
-hour, why chimes stop on some phones, and how the program decides what to
-ask for. Read [When chimes stop](docs/guide.md#3-when-chimes-stop) before
-anything goes wrong.
 
 ### Which file is which
 
@@ -186,7 +219,10 @@ You cannot check that the APK was built from this source, because it is
 built on the author's laptop and not by a build server. If that matters to
 you, build it yourself with the four commands below.
 
-### Things to know first
+The web version is static files on Firebase Hosting. Nothing you log is
+sent to it.
+
+### Things to know first, on Android
 
 **Your phone may stop the chimes.** Most large phone makers add their own
 battery settings on top of Android: an autostart list on Xiaomi, a
@@ -219,6 +255,7 @@ git clone https://github.com/Jthora/RaveLite-App
 cd RaveLite-App/RaveLiteApp
 yarn install
 yarn android          # a connected Android device or an emulator
+yarn web:build        # the web version, into web-build/
 ```
 
 Its daily phone is a Redmi A3, a low-end 32-bit Android 16 phone with an

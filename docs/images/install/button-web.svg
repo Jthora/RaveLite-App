@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="96" viewBox="0 0 400 96" role="img" aria-label="Open on iPhone or computer. Free web app, no download." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Open on iPhone or computer. Free web app, no download.</title>
+<defs>
+<radialGradient id="halo" cx="48" cy="48" r="150" gradientUnits="userSpaceOnUse">
+  <stop offset="0" stop-color="#0A84FF" stop-opacity="0.22"/><stop offset="1" stop-color="#0A84FF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="face" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A1220"/><stop offset="1" stop-color="#0E1015"/></linearGradient>
+<filter id="tileGlow" x="-60%" y="-60%" width="220%" height="220%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="b"/>
+  <feComponentTransfer in="b" result="bo"><feFuncA type="linear" slope="0.55"/></feComponentTransfer>
+  <feMerge><feMergeNode in="bo"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<rect width="400" height="96" rx="22" fill="url(#face)"/>
+<rect width="400" height="96" rx="22" fill="url(#halo)"/>
+<rect x="1" y="1" width="398" height="94" rx="21" fill="none" stroke="#0A84FF" stroke-opacity="0.7" stroke-width="2"/>
+<rect x="18" y="18" width="60" height="60" rx="16" fill="#0A84FF" filter="url(#tileGlow)"/>
+<g transform="translate(30 30) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="3.9" ry="9"/><path d="M3 12h18"/><path d="M4.3 7.4h15.4M4.3 16.6h15.4"/></g>
+<text x="96" y="44" font-size="20" font-weight="700" fill="#F5F7FA">Open on iPhone or computer</text>
+<text x="96" y="68" font-size="15" font-weight="500" fill="#8A93A6">Free · web app · no download</text>
+</svg>

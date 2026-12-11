@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-label="Android app compared with web app. Chimes when the app is closed: Android yes, web no. Answer from a notification: Android yes, web no. Works offline: both. Keeps your data on your device: both. Install from: Android, GitHub as an APK. Web, the browser, Add to Home Screen." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Android app compared with web app. Chimes when the app is closed: Android yes, web no. Answer from a notification: Android yes, web no. Works offline: both. Keeps your data on your device: both. Install from: Android, GitHub as an APK. Web, the browser, Add to Home Screen.</title>
+<defs>
+<linearGradient id="iconBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#1E1E1E"/></linearGradient>
+<filter id="markGlow" x="-60%" y="-60%" width="220%" height="220%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceGraphic" stdDeviation="26" result="b"/>
+  <feComponentTransfer in="b" result="bo"><feFuncA type="linear" slope="1"/></feComponentTransfer>
+  <feMerge><feMergeNode in="bo"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<rect width="900" height="360" rx="24" fill="#06070A"/>
+<rect x="0.75" y="0.75" width="898.5" height="358.5" rx="23.25" fill="none" stroke="#1F2330" stroke-opacity="1" stroke-width="1.5"/>
+<rect x="340" y="18" width="262" height="324" rx="16" fill="#0E1015" stroke="#1F2330" stroke-width="1.5"/>
+<rect x="360" y="19" width="222" height="3" rx="1.5" fill="#C6FF00"/>
+<rect x="396" y="34" width="28" height="28" rx="8" fill="#C6FF00"/>
+<g transform="translate(401 39) scale(0.75)" fill="none" stroke="#06070A" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11.5"/><path d="M7 10.5l5 5 5-5"/><path d="M4 15.5v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></g>
+<text x="434" y="55" font-size="19" font-weight="700" fill="#F5F7FA">Android app</text>
+<text x="471" y="80" text-anchor="middle" font-size="14" font-weight="500" fill="#8A93A6">Android 5.0 or newer</text>
+<rect x="618" y="18" width="262" height="324" rx="16" fill="#0E1015" stroke="#1F2330" stroke-width="1.5"/>
+<rect x="638" y="19" width="222" height="3" rx="1.5" fill="#0A84FF"/>
+<rect x="691" y="34" width="28" height="28" rx="8" fill="#0A84FF"/>
+<g transform="translate(696 39) scale(0.75)" fill="none" stroke="#FFFFFF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="3.9" ry="9"/><path d="M3 12h18"/><path d="M4.3 7.4h15.4M4.3 16.6h15.4"/></g>
+<text x="729" y="55" font-size="19" font-weight="700" fill="#F5F7FA">Web app</text>
+<text x="749" y="80" text-anchor="middle" font-size="14" font-weight="500" fill="#8A93A6">iPhone, iPad and computers</text>
+<g transform="translate(40 34) scale(0.029297000000000004)">
+  <rect width="1024" height="1024" rx="228" fill="url(#iconBg)"/>
+  <rect x="6" y="6" width="1012" height="1012" rx="222" fill="none" stroke="#2A2E38" stroke-width="12"/>
+  <g filter="url(#markGlow)"><g fill="#FF1F12">
+  <polygon points="484,122 540,122 621,432 591,483 433,483 403,432"/>
+  <polygon points="484,122 540,122 621,432 591,483 433,483 403,432" transform="rotate(120 512 626)"/>
+  <polygon points="484,122 540,122 621,432 591,483 433,483 403,432" transform="rotate(240 512 626)"/>
+  <circle cx="512" cy="626" r="78"/>
+</g></g>
+</g>
+<text x="82" y="56" font-size="19" font-weight="700" fill="#F5F7FA">RaveLite</text>
+<line x1="24" y1="92" x2="876" y2="92" stroke="#1F2330" stroke-width="1.5"/>
+<text x="40" y="121" font-size="17" font-weight="500" fill="#F5F7FA">Chimes when the app is closed</text>
+<circle cx="471" cy="115" r="15" fill="#34C759" fill-opacity="0.16"/>
+<g transform="translate(460 104) scale(0.91667)" fill="none" stroke="#34C759" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 12.5l4.2 4.2L18.5 7.8"/></g>
+<circle cx="749" cy="115" r="15" fill="#8A93A6" fill-opacity="0.12"/>
+<g transform="translate(738 104) scale(0.91667)" fill="none" stroke="#8A93A6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 7.5l9 9M16.5 7.5l-9 9"/></g>
+<line x1="24" y1="138" x2="876" y2="138" stroke="#1F2330" stroke-width="1.5"/>
+<text x="40" y="167" font-size="17" font-weight="500" fill="#F5F7FA">Answer from a notification</text>
+<circle cx="471" cy="161" r="15" fill="#34C759" fill-opacity="0.16"/>
+<g transform="translate(460 150) scale(0.91667)" fill="none" stroke="#34C759" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 12.5l4.2 4.2L18.5 7.8"/></g>
+<circle cx="749" cy="161" r="15" fill="#8A93A6" fill-opacity="0.12"/>
+<g transform="translate(738 150) scale(0.91667)" fill="none" stroke="#8A93A6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 7.5l9 9M16.5 7.5l-9 9"/></g>
+<line x1="24" y1="184" x2="876" y2="184" stroke="#1F2330" stroke-width="1.5"/>
+<text x="40" y="213" font-size="17" font-weight="500" fill="#F5F7FA">Works offline</text>
+<circle cx="471" cy="207" r="15" fill="#34C759" fill-opacity="0.16"/>
+<g transform="translate(460 196) scale(0.91667)" fill="none" stroke="#34C759" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 12.5l4.2 4.2L18.5 7.8"/></g>
+<circle cx="749" cy="207" r="15" fill="#34C759" fill-opacity="0.16"/>
+<g transform="translate(738 196) scale(0.91667)" fill="none" stroke="#34C759" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 12.5l4.2 4.2L18.5 7.8"/></g>
+<line x1="24" y1="230" x2="876" y2="230" stroke="#1F2330" stroke-width="1.5"/>
+<text x="40" y="259" font-size="17" font-weight="500" fill="#F5F7FA">Keeps your data on your device</text>
+<circle cx="471" cy="253" r="15" fill="#34C759" fill-opacity="0.16"/>
+<g transform="translate(460 242) scale(0.91667)" fill="none" stroke="#34C759" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 12.5l4.2 4.2L18.5 7.8"/></g>
+<circle cx="749" cy="253" r="15" fill="#34C759" fill-opacity="0.16"/>
+<g transform="translate(738 242) scale(0.91667)" fill="none" stroke="#34C759" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 12.5l4.2 4.2L18.5 7.8"/></g>
+<line x1="24" y1="276" x2="876" y2="276" stroke="#1F2330" stroke-width="1.5"/>
+<text x="40" y="314" font-size="17" font-weight="500" fill="#F5F7FA">Install from</text>
+<text x="471" y="305" text-anchor="middle" font-size="16" font-weight="600" fill="#F5F7FA">GitHub</text>
+<text x="471" y="326" text-anchor="middle" font-size="15" font-weight="500" fill="#8A93A6">as an APK</text>
+<text x="749" y="305" text-anchor="middle" font-size="16" font-weight="600" fill="#F5F7FA">The browser</text>
+<text x="749" y="326" text-anchor="middle" font-size="15" font-weight="500" fill="#8A93A6">Add to Home Screen</text>
+</svg>

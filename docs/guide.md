@@ -1,8 +1,10 @@
 # The RaveLite guide
 
 This guide covers the app in the order you will need it. If you have not
-installed it yet, start with [the look around](tour.md) or
-[download it](https://github.com/Jthora/RaveLite-App/releases/latest).
+installed it yet, start with [the look around](tour.md),
+[download the Android app](https://github.com/Jthora/RaveLite-App/releases/latest),
+or open [the web version](https://ravelite-app.web.app) on an iPhone, iPad
+or computer.
 
 **Contents**
 
@@ -16,6 +18,7 @@ installed it yet, start with [the look around](tour.md) or
 8. [Your data](#8-your-data)
 9. [Settings, room by room](#9-settings-room-by-room)
 10. [When something is wrong](#10-when-something-is-wrong)
+11. [The web version](#11-the-web-version)
 
 ---
 
@@ -252,12 +255,37 @@ Everything is sized from it.
 build, the phone, your settings and the weather place. It does not
 include your training log.
 
+## 11. The web version
+
+On an iPhone, an iPad or a computer, use the web version at
+<https://ravelite-app.web.app>. It is the same app, running in the
+browser. It is free, and there is nothing to download from a store.
+
+**To install it on an iPhone or iPad:** open the link in Safari, tap
+Share (the square with an arrow pointing up), then tap Add to Home Screen.
+RaveLite then opens from the Home Screen, full screen, like an app.
+
+**How it differs from the Android app:**
+
+- It chimes only while it is open on screen. Keep it open with the screen
+  on, and leave the device on a charger. RaveLite keeps the screen on
+  while it is showing.
+- There are no notifications, so you answer every chime on the chime
+  card.
+- On iPhone, the silent switch mutes chimes, and there is no vibration.
+- Your data is kept in the browser. A browser can clear its storage, so
+  export your data often: Settings › The app › Your data › Export.
+
+Your export file works in both versions, so you can move your training
+between the web version and the Android app.
+
 ---
 
 <div align="center">
 
 ### ⬇ [Download RaveLite](https://github.com/Jthora/RaveLite-App/releases/latest)
 
-Free, no account, Android 5.0 or newer.
+Free, no account, Android 5.0 or newer. On an iPhone, iPad or computer,
+use [the web version](https://ravelite-app.web.app).
 
 </div>

@@ -5,6 +5,14 @@ the Android build number (`versionCode`, the number a phone compares) and
 the release date. The GitHub release for each version has the download
 links.
 
+## Web version, 11 Dec 2026
+
+- RaveLite now also runs in a browser, for iPhones, iPads and computers:
+  https://ravelite-app.web.app. On iPhone, add it to the Home Screen from
+  Safari's Share menu.
+- It chimes only while it is open on screen, and it has no notifications.
+  The Android app is unchanged.
+
 ## 1.5 (build 9), 11 Dec 2026
 
 - Plainer text throughout the app: setup, Today, notifications, Settings,

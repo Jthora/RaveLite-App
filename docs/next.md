@@ -16,6 +16,11 @@ These need the maintainer's accounts.
   vivo hardware.
 - **CI.** GitHub Actions is billing-locked on this account.
   `.github/workflows/checks.yml` runs on pull requests once that changes.
+- **An iOS app.** It needs the Apple Developer Program ($99 a year) and a
+  chime engine built on scheduled notifications, because iOS stops apps
+  in the background. Until then, iPhones use the web version
+  ([architecture.md](architecture.md#the-web-build)). A TestFlight public
+  link would be the first step.
 
 ## Store listing
 

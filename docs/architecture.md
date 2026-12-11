@@ -39,6 +39,7 @@ Paths below are relative to `RaveLiteApp/src` unless they start with
 | `native/` | The JavaScript side of the `RaveLiteDevice` module. |
 | `theme/`, `lib/` | Colours, names and type. The screen pulse clock and text scaling. |
 | `boot/` | The task that starts chimes after a reboot or an update. |
+| `web/` | Stand-ins used only by the web build: Notifee, Back, keeping the screen on. See [The web build](#the-web-build). |
 
 `android/app/src/main/java/com/raveliteapp/` holds `MainActivity.kt`, the
 boot receiver (`boot/`) and the `RaveLiteDevice` module (`device/`). The
@@ -872,6 +873,41 @@ drill, track and built-in log kind has one, with a pictogram in
 icon, so run `node scripts/gen-move-drawables.js` after editing that file.
 `domain/exercises/__tests__/moves.test.ts` fails if anything lacks a move,
 a pictogram or a drawable.
+
+## The web build
+
+The same app also runs in a browser, for iPhones, iPads and computers. It
+is published at <https://ravelite-app.web.app> by
+`scripts/deploy-web.sh`, which builds it and uploads it to Firebase
+Hosting. Hosting holds static files only. Nothing a person logs is sent
+to it.
+
+- **How it builds.** `yarn web:build` runs webpack (`webpack.config.js`)
+  with react-native-web, starting from `index.web.js`. The output goes to
+  `web-build/`, which git ignores. `web/index.html` is the page,
+  `web/public/` holds the manifest, the service worker and the icons, and
+  the chime sounds are copied from `android/app/src/main/res/raw/`.
+- **What it swaps.** A file ending in `.web.ts` replaces its neighbour in
+  this build only. Metro and Jest never read those files.
+  `native/raveLiteDevice.web.ts` plays chime sounds with Web Audio,
+  downloads exports, restores from a file picker, copies with the
+  clipboard API and reads the browser's location, rounded to about 10 km.
+  `web/notifee.ts` stands in for Notifee and does nothing.
+  `web/BackHandler.js` makes the Escape key act as Back.
+  `web/keepAwake.ts` keeps the screen on with the Screen Wake Lock API.
+- **What differs on screen.** `Platform.OS === 'web'` hides the
+  notifications banners and the silent-mode switch, changes two lines of
+  the welcome card, and replaces Keep chimes working with advice for a
+  browser. Everything else is the same code as the Android app.
+- **Limits.** A web page cannot run in the background or schedule its own
+  notifications, so chimes sound only while the page is open on screen.
+  There are no notification buttons and no vibration on iPhone. Data is
+  kept in the browser's storage, which a browser can clear, so export
+  matters more here.
+- **Installing it.** `web/index.html` shows a short prompt once per
+  device: in Safari on iPhone it explains Add to Home Screen, and in an
+  Android browser it points to the Android app. The service worker lets
+  the installed app open without a connection.
 
 ## Other docs
 

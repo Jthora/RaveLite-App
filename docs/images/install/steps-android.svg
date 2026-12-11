@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Install on Android in three steps. 1, download the APK. 2, allow your browser to install it. 3, tap Install." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Install on Android in three steps. 1, download the APK. 2, allow your browser to install it. 3, tap Install.</title>
+<defs>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="b"/>
+  <feComponentTransfer in="b" result="bo"><feFuncA type="linear" slope="0.7"/></feComponentTransfer>
+  <feMerge><feMergeNode in="bo"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<linearGradient id="iconBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#1E1E1E"/></linearGradient>
+<filter id="markGlow" x="-60%" y="-60%" width="220%" height="220%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceGraphic" stdDeviation="26" result="b"/>
+  <feComponentTransfer in="b" result="bo"><feFuncA type="linear" slope="1"/></feComponentTransfer>
+  <feMerge><feMergeNode in="bo"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<rect width="900" height="300" rx="24" fill="#06070A"/>
+<rect x="0.75" y="0.75" width="898.5" height="298.5" rx="23.25" fill="none" stroke="#1F2330" stroke-opacity="1" stroke-width="1.5"/>
+<g>
+<rect x="20" y="20" width="276" height="260" rx="18" fill="#0E1015" stroke="#1F2330" stroke-width="1.5"/>
+<rect x="106" y="40" width="104" height="172" rx="18" fill="#06070A" stroke="#3A4152" stroke-width="2"/>
+<rect x="112" y="46" width="92" height="160" rx="13" fill="#0A0C11"/>
+<rect x="146" y="52" width="24" height="5" rx="2.5" fill="#1F2330"/>
+<rect x="142" y="199" width="32" height="3" rx="1.5" fill="#1F2330"/>
+<g transform="translate(133 91) scale(2.08333)" fill="none" stroke="#C6FF00" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"><path d="M12 3.5v11.5"/><path d="M7 10.5l5 5 5-5"/><path d="M4 15.5v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></g>
+<rect x="128" y="158" width="60" height="6" rx="3" fill="#1F2330"/>
+<rect x="128" y="158" width="40" height="6" rx="3" fill="#C6FF00"/>
+<circle cx="50" cy="50" r="16" fill="#C6FF00"/>
+<text x="50" y="56" text-anchor="middle" font-size="17" font-weight="800" fill="#06070A">1</text>
+<text x="158" y="254" text-anchor="middle" font-size="16" font-weight="600" fill="#F5F7FA">Download the APK</text>
+</g>
+<g>
+<rect x="312" y="20" width="276" height="260" rx="18" fill="#0E1015" stroke="#1F2330" stroke-width="1.5"/>
+<rect x="398" y="40" width="104" height="172" rx="18" fill="#06070A" stroke="#3A4152" stroke-width="2"/>
+<rect x="404" y="46" width="92" height="160" rx="13" fill="#0A0C11"/>
+<rect x="438" y="52" width="24" height="5" rx="2.5" fill="#1F2330"/>
+<rect x="434" y="199" width="32" height="3" rx="1.5" fill="#1F2330"/>
+<g transform="translate(427 87) scale(1.91667)" fill="none" stroke="#C6FF00" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"><path d="M12 3l7.5 3v5.4c0 4.6-3.1 8.3-7.5 10-4.4-1.7-7.5-5.4-7.5-10V6z"/><path d="M8.7 12.1l2.3 2.3 4.4-4.6"/></g>
+<rect x="413" y="154" width="28" height="5" rx="2.5" fill="#8A93A6" fill-opacity="0.55"/>
+<rect x="413" y="163" width="18" height="5" rx="2.5" fill="#8A93A6" fill-opacity="0.3"/>
+<rect x="449" y="150" width="38" height="22" rx="11" fill="#C6FF00"/>
+<circle cx="476" cy="161" r="8" fill="#06070A"/>
+<circle cx="342" cy="50" r="16" fill="#C6FF00"/>
+<text x="342" y="56" text-anchor="middle" font-size="17" font-weight="800" fill="#06070A">2</text>
+<text x="450" y="254" text-anchor="middle" font-size="16" font-weight="600" fill="#F5F7FA">Allow your browser to install it</text>
+</g>
+<g>
+<rect x="604" y="20" width="276" height="260" rx="18" fill="#0E1015" stroke="#1F2330" stroke-width="1.5"/>
+<rect x="690" y="40" width="104" height="172" rx="18" fill="#06070A" stroke="#3A4152" stroke-width="2"/>
+<rect x="696" y="46" width="92" height="160" rx="13" fill="#0A0C11"/>
+<rect x="730" y="52" width="24" height="5" rx="2.5" fill="#1F2330"/>
+<rect x="726" y="199" width="32" height="3" rx="1.5" fill="#1F2330"/>
+<g transform="translate(720 78) scale(0.042969)">
+  <rect width="1024" height="1024" rx="228" fill="url(#iconBg)"/>
+  <rect x="6" y="6" width="1012" height="1012" rx="222" fill="none" stroke="#2A2E38" stroke-width="12"/>
+  <g filter="url(#markGlow)"><g fill="#FF1F12">
+  <polygon points="484,122 540,122 621,432 591,483 433,483 403,432"/>
+  <polygon points="484,122 540,122 621,432 591,483 433,483 403,432" transform="rotate(120 512 626)"/>
+  <polygon points="484,122 540,122 621,432 591,483 433,483 403,432" transform="rotate(240 512 626)"/>
+  <circle cx="512" cy="626" r="78"/>
+</g></g>
+</g>
+<rect x="702" y="136" width="80" height="28" rx="14" fill="#C6FF00"/>
+<text x="733" y="155" text-anchor="middle" font-size="14" font-weight="700" fill="#06070A">Install</text>
+<g>
+  
+  <circle cx="767" cy="158" r="9.5" fill="#06070A" fill-opacity="0.55" stroke="#F5F7FA" stroke-opacity="0.75" stroke-width="1.5"/>
+  <circle cx="767" cy="158" r="4.5" fill="#F5F7FA" fill-opacity="0.9"/>
+</g>
+<circle cx="634" cy="50" r="16" fill="#C6FF00"/>
+<text x="634" y="56" text-anchor="middle" font-size="17" font-weight="800" fill="#06070A">3</text>
+<text x="742" y="254" text-anchor="middle" font-size="16" font-weight="600" fill="#F5F7FA">Tap <tspan fill="#C6FF00">Install</tspan></text>
+</g>
+<circle cx="304" cy="126" r="13" fill="#06070A" stroke="#1F2330" stroke-width="1.5"/>
+<path d="M301.5 120.5l5.5 5.5-5.5 5.5" fill="none" stroke="#8A93A6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="596" cy="126" r="13" fill="#06070A" stroke="#1F2330" stroke-width="1.5"/>
+<path d="M593.5 120.5l5.5 5.5-5.5 5.5" fill="none" stroke="#8A93A6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -63,7 +63,13 @@ Read it before changing anything larger than a drill.
 cd RaveLiteApp
 yarn install
 yarn android            # a connected device or emulator
+yarn web:build          # the web version, into web-build/
 ```
+
+To try the web version, serve `web-build/` with any static server, for
+example `python3 -m http.server 8099 --directory web-build`, and open
+http://localhost:8099. [docs/architecture.md](docs/architecture.md#the-web-build)
+explains how it differs.
 
 CI may not run on this repo, so run these checks yourself before opening
 a pull request:
