@@ -130,7 +130,7 @@ export function summarizeHealth(input: HealthInputs): {
   const gap = input.lastGap;
   checks.push({
     id: 'kept-running',
-    title: 'Chimes running all day',
+    title: 'Gaps in My day',
     status: gap ? 'warn' : 'ok',
     detail: gap
       ? `Android closed RaveLite from ${when(gap.from, gap.to)} to ${hm(
@@ -155,7 +155,7 @@ export function summarizeHealth(input: HealthInputs): {
         ? 'ok'
         : 'warn',
     detail: !input.cuePlayerAvailable
-      ? "This build can't check it. Chimes play at alarm volume."
+      ? "This version of RaveLite can't check it. Chimes play at alarm volume."
       : volume === null
       ? "Couldn't read the alarm volume. Check it with the phone's volume keys."
       : volume.current > 0
@@ -165,7 +165,7 @@ export function summarizeHealth(input: HealthInputs): {
 
   checks.push({
     id: 'locked-in-recents',
-    title: 'Locked in recent apps',
+    title: 'Recent apps lock',
     status: input.confirmed.lockedInRecents ? 'ok' : 'warn',
     detail:
       'Open recent apps, long-press RaveLite and lock it. Then clearing recent apps won’t close it.',

@@ -82,7 +82,8 @@ export const MODES: readonly ModeSpec[] = [
   {
     id: 'injured',
     name: 'hurt somewhere',
-    detail: 'Skips drills that load it. Stays on under other modes.',
+    detail:
+      'Skips drills that load it. Stays on until you clear it, under any other mode too.',
     density: 1,
     trains: true,
     pausesRamp: true,
@@ -90,7 +91,7 @@ export const MODES: readonly ModeSpec[] = [
   {
     id: 'festival',
     name: 'at a festival',
-    detail: 'Water, feet and sleep. Your dancing counts as training.',
+    detail: 'Water, feet and sleep. Sets drop to a third.',
     days: 3,
     density: 0.33,
     trains: true,

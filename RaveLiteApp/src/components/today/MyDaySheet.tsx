@@ -63,8 +63,8 @@ export function MyDayEditor({
   return (
     <>
       <Text style={styles.body}>
-        Chimes sound inside My day, rounds spread across it, and the screen dims
-        outside it. It can end after midnight.
+        These are the hours chimes can sound. Rounds are spread across them, and
+        the screen dims outside them. My day can end after midnight.
       </Text>
       <MyDayFields value={draft} onChange={setDraft} />
       <View style={styles.actions}>

@@ -83,7 +83,6 @@ const STEPS: readonly Step[] = [
     key: 'disclaimer',
     symbol: 'warning',
     title: 'Before you start',
-    why: 'Safety. Read it before you train.',
     panel: DisclaimerCard,
   },
   {
@@ -237,7 +236,7 @@ export function SetupFlow({onDone}: {onDone: () => void}) {
                 {preview.drills} drills fit what you have
                 {preview.lessons > 0
                   ? `, and ${preview.lessons} ${
-                      preview.lessons === 1 ? 'lesson' : 'lessons'
+                      preview.lessons === 1 ? 'skill' : 'skills'
                     } to learn`
                   : ''}
                 .
@@ -247,9 +246,7 @@ export function SetupFlow({onDone}: {onDone: () => void}) {
                 for {preview.par} points in each, every day. All five in one day
                 is a Harmony day.
               </Text>
-              <Text style={styles.why}>
-                Answer the chimes. The app adjusts to what you do.
-              </Text>
+              <Text style={styles.why}>Answer the chimes as they come.</Text>
             </View>
           ) : (
             <>

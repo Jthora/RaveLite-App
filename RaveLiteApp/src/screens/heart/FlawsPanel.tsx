@@ -60,11 +60,11 @@ export function FlawsPanel() {
   return (
     <View style={styles.root}>
       <Text accessibilityRole="header" style={styles.eyebrow}>
-        WHAT YOU'RE FIXING
+        POSTURE PROBLEMS
       </Text>
       <Text style={styles.caption}>
-        Three common effects of sitting at a desk. Mark the ones you have. The
-        program then gives you more work to fix them.
+        Posture problems that come from sitting at a desk. Mark the ones you
+        have. The program then gives you more drills for them.
       </Text>
       {FLAWS.map(flaw => {
         const on = mine.includes(flaw.id);

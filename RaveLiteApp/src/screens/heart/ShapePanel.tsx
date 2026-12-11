@@ -51,11 +51,11 @@ export function ShapePanel() {
   return (
     <View style={styles.root}>
       <Text accessibilityRole="header" style={styles.eyebrow}>
-        WHAT YOUR DAY IS LIKE
+        ROUNDS A DAY
       </Text>
       <Text style={styles.caption}>
         Pick how many times a day you can stop and move. Chimes, sets and point
-        goals all scale to fit. A short day still counts in full.
+        goals all scale to fit.
       </Text>
       {DAY_SHAPES.map(option => {
         const on = shape === option.id;

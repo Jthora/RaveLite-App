@@ -105,7 +105,7 @@ export function plansEqual(a: Plan, b: Plan): boolean {
 export function makeWindow(opts?: Partial<Window>): Window {
   return {
     id: newWindowId(),
-    label: 'New Window',
+    label: 'New chime time',
     startTime: '09:00',
     endTime: '17:00',
     daysOfWeek: [0, 1, 2, 3, 4, 5, 6],

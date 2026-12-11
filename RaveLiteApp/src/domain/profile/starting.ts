@@ -40,7 +40,7 @@ export const STARTING_POINTS: readonly StartingSpec[] = [
   {
     id: 'training',
     name: 'training already',
-    detail: 'Start higher. Take a max test to get exact numbers.',
+    detail: 'Start higher. Take a max test to set your own numbers.',
     factor: 1.5,
   },
 ];

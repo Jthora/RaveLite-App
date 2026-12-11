@@ -201,7 +201,7 @@ export const CircuitChamber: React.FC<Props> = ({
         </View>
 
         {done ? (
-          <FinaleView onClose={onLeave} />
+          <FinaleView onClose={onLeave} drills={circuit.length} />
         ) : (
           <View style={styles.body}>
             {/* Cross-leg flash overlay. */}
@@ -280,9 +280,7 @@ export const CircuitChamber: React.FC<Props> = ({
                   styles.btn,
                   {backgroundColor: element.color, borderColor: element.color},
                 ]}>
-                <Text style={[styles.btnText, {color: palette.bg}]}>
-                  Done · next
-                </Text>
+                <Text style={[styles.btnText, {color: palette.bg}]}>Done</Text>
               </Pressable>
             </View>
           </View>
@@ -292,7 +290,10 @@ export const CircuitChamber: React.FC<Props> = ({
   );
 };
 
-const FinaleView: React.FC<{onClose: () => void}> = ({onClose}) => {
+const FinaleView: React.FC<{onClose: () => void; drills: number}> = ({
+  onClose,
+  drills,
+}) => {
   const heartPulse = usePulse(60);
   const scale = heartPulse.interpolate({
     inputRange: [0, 1],
@@ -310,9 +311,9 @@ const FinaleView: React.FC<{onClose: () => void}> = ({onClose}) => {
         ]}>
         ✦
       </Animated.Text>
-      <Text style={styles.finaleTitle}>All five elements done.</Text>
+      <Text style={styles.finaleTitle}>Circuit done.</Text>
       <Text style={styles.finaleBody}>
-        All five legs are logged. Run the circuit again any time.
+        {drills} {drills === 1 ? 'drill' : 'drills'} logged.
       </Text>
       <Pressable
         onPress={onClose}

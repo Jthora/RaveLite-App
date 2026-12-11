@@ -41,7 +41,7 @@ const CHART_LINE: Readonly<Record<ChartId, string>> = {
   light: 'Easy tempo, both sides, a little longer.',
   standard: 'The dose written for each move.',
   heavy: 'The Standard dose, weak side first, linked to another move.',
-  challenge: 'A whole track at tempo. Linked, both sides, clean.',
+  challenge: 'A whole song at tempo. Linked, both sides, clean.',
 };
 
 export function disciplineSymbol(d: Discipline): SymbolName {
@@ -145,7 +145,7 @@ export function DisciplineView({
       </View>
 
       <Text accessibilityRole="header" style={styles.eyebrow}>
-        CHART
+        INTENSITY
       </Text>
       <View style={styles.pills}>
         {CHARTS.map(c => {
@@ -159,7 +159,7 @@ export function DisciplineView({
               onPress={() => choose({chart: c.id})}
               accessibilityRole="button"
               accessibilityState={{selected: on}}
-              accessibilityLabel={`${c.name} chart`}
+              accessibilityLabel={`${c.name} intensity`}
               style={styles.chartPill}>
               <Text
                 numberOfLines={1}

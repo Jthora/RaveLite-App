@@ -57,7 +57,7 @@ function Cell({
       }
       disabled={!onOpen}
       accessibilityRole="button"
-      accessibilityLabel={`${attribute.name}, level ${level}. ${attribute.gist}`}
+      accessibilityLabel={`${attribute.name}, ${level} of 100. ${attribute.gist}`}
       style={styles.cell}>
       <View style={styles.cellBody}>
         <Text style={styles.cellName} numberOfLines={1}>
@@ -206,21 +206,21 @@ export function CharacterSheet({
         <Text style={styles.caption}>
           {harmony
             ? 'All five bars above reached their goal today. That is a Harmony day.'
-            : 'Fill all five bars above in one day and it counts as a Harmony day. Anything you log raises the levels it trains.'}
+            : 'Fill all five bars above in one day and it counts as a Harmony day. Anything you log raises the attributes it trains.'}
         </Text>
         {bonus > 0 ? (
           <Text style={styles.note}>
-            Your Focus level is high, so everything you log earns {bonus}% more
-            points.
+            Your Focus attribute is high, so everything you log earns {bonus}%
+            more points.
           </Text>
         ) : null}
       </View>
 
       <Text style={styles.note}>
-        These 15 levels rise from what you log. Each column is one kind of
-        training: starting a move, holding, changing. Levels run 0 to 100. Doing
-        the work raises one to {PRACTICE_CAP}; past that, only a passed test
-        counts.
+        You have 15 attributes. Each goes from 0 to 100. Training raises an
+        attribute to {PRACTICE_CAP}. Above {PRACTICE_CAP}, only a passed test
+        raises it. Each column is one kind of training: starting a move,
+        holding, changing.
       </Text>
 
       <View style={styles.modeRow}>
@@ -236,8 +236,8 @@ export function CharacterSheet({
         <View testID="sheet-locked" style={styles.locked}>
           <Text style={styles.lockedTitle}>Your sheet is not open yet</Text>
           <Text style={styles.lockedBody}>
-            Your 15 attributes grow from what you do, so they all start at zero.
-            The sheet opens at level 2, or after 7 days of training.
+            Your attributes all start at zero. The sheet opens at level 2, or
+            after 7 days of training.
           </Text>
           <Text style={styles.lockedBody}>
             {days === 0

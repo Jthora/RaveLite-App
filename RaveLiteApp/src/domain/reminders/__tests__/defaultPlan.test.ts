@@ -6,14 +6,17 @@ import type {Plan} from '../types';
 
 const ALL_DAYS = [0, 1, 2, 3, 4, 5, 6];
 
-/** The default plan as it was stored until 22 Sep 2026. */
+/**
+ * The default plan as it was stored until 22 Sep 2026, with the window
+ * names storage v14 gave it.
+ */
 const BEFORE: Plan = {
   id: 'default',
   name: 'Operator Baseline',
   windows: [
     {
       id: 'hydration',
-      label: 'Water Calls',
+      label: 'Water',
       startTime: '05:30',
       endTime: '20:00',
       daysOfWeek: ALL_DAYS,
@@ -48,7 +51,7 @@ const BEFORE: Plan = {
     },
     {
       id: 'fuel-lunch',
-      label: 'Fuel Check — Lunch',
+      label: 'Lunch check',
       startTime: '11:55',
       endTime: '11:56',
       daysOfWeek: ALL_DAYS,
@@ -56,7 +59,7 @@ const BEFORE: Plan = {
     },
     {
       id: 'fuel-dinner',
-      label: 'Fuel Check — Dinner',
+      label: 'Dinner check',
       startTime: '19:05',
       endTime: '19:06',
       daysOfWeek: ALL_DAYS,

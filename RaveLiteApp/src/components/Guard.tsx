@@ -71,8 +71,8 @@ export class Guard extends React.Component<Props, State> {
           {failed.what}
         </Text>
         <Text style={styles.body}>
-          The error was saved. To send it, go to Settings → Your data → Report a
-          problem.
+          The error was saved. To send it, go to Settings › The app › Your data
+          › Report a problem.
         </Text>
         <Tap
           testID={`guard-retry-${this.props.name}`}

@@ -155,15 +155,15 @@ export function LateLogSheet({row, prescription: rx, onDone, onClose}: Props) {
                   ) : null}
                   {rx?.partner ? (
                     <Text style={styles.extra}>
-                      then {rx.partner.seconds} s · {rx.partner.label}
+                      Then {rx.partner.label} for {rx.partner.seconds} s.
                     </Text>
                   ) : null}
                   {rx?.water ? (
-                    <Text style={styles.extra}>+ a glass of water</Text>
+                    <Text style={styles.extra}>Drink a glass of water.</Text>
                   ) : null}
                   {rx?.water || drill?.targets.includes('Hydration') ? (
                     <Text style={styles.extra}>
-                      then {EYE_BREAK_SECONDS} s · eyes on something far away
+                      Then look at something far away for {EYE_BREAK_SECONDS} s.
                     </Text>
                   ) : null}
 

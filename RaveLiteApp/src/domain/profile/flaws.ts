@@ -59,7 +59,7 @@ export const FLAWS: readonly Flaw[] = [
     target: 'UCS',
     times: 24,
     withinDays: 28,
-    tell: 'Stand against a wall. If the back of your head only reaches it when you lift your chin, you have this.',
+    tell: 'Stand against a wall. If the back of your head only reaches it when you lift your chin, you may have this.',
   },
   {
     id: 'APT',
@@ -73,11 +73,11 @@ export const FLAWS: readonly Flaw[] = [
     target: 'APT',
     times: 24,
     withinDays: 28,
-    tell: 'Lie flat. If you can slide a whole forearm under your lower back, you have this.',
+    tell: 'Lie flat. If you can slide a whole forearm under your lower back, you may have this.',
   },
   {
     id: 'Hourglass',
-    name: 'Held Breath',
+    name: 'Gripped Belly',
     proper: 'Chronic abdominal gripping',
     element: 'air',
     what: 'Your belly is always held tight. You breathe into your chest and your ribs flare instead of widening.',
@@ -87,7 +87,7 @@ export const FLAWS: readonly Flaw[] = [
     target: 'Hourglass',
     times: 20,
     withinDays: 28,
-    tell: 'Lie down with a hand on your belly. If it does not rise before your chest, you have this.',
+    tell: 'Lie down with a hand on your belly. If it does not rise before your chest, you may have this.',
   },
 ];
 

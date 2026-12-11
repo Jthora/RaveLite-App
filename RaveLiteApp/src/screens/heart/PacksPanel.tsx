@@ -49,7 +49,7 @@ export function PacksPanel() {
   return (
     <View style={styles.root}>
       <Text accessibilityRole="header" style={styles.eyebrow}>
-        WHAT YOU WANT TO LEARN
+        PACKS
       </Text>
       <Text style={styles.caption}>
         {packs.length === 0

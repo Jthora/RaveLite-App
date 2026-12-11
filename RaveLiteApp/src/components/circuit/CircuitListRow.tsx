@@ -1,6 +1,6 @@
 /**
  * CircuitListRow — one collapsed row in the Circuits overview.
- * Element-tinted dot from the dominant leg · name · meta (legs · total time).
+ * Element-tinted dot from the dominant leg · name · meta (steps · total time).
  */
 import React from 'react';
 import {StyleSheet, Text, View} from 'react-native';
@@ -30,7 +30,7 @@ export function CircuitListRow({circuit: c, onPress}: Props) {
       <View style={styles.body}>
         <Text style={styles.label}>{c.name || 'Unnamed circuit'}</Text>
         <Text style={styles.meta}>
-          {c.legs.length} leg{c.legs.length === 1 ? '' : 's'} ·{' '}
+          {c.legs.length} step{c.legs.length === 1 ? '' : 's'} ·{' '}
           {fmtTotal(total)}
         </Text>
       </View>

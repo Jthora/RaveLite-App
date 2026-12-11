@@ -188,7 +188,7 @@ export function TodayPanel({permission, onElementPress, onEngageLegs}: Props) {
       info.show({
         title: row.label,
         element: row.element,
-        what: 'This was in the Train log, but that entry has been deleted. Nothing else is affected.',
+        what: 'This entry has been deleted from the log.',
       });
     },
     [info],
@@ -338,13 +338,20 @@ export function TodayPanel({permission, onElementPress, onEngageLegs}: Props) {
             testID="today-header"
             accessibilityRole="header"
             style={styles.section}>
-            {(model.streak > 0
-              ? `Today · ${model.streak}-day streak`
-              : 'Today') +
-              (model.harmony ? ' · Harmony' : '') +
-              (model.activeMinutes > 0
-                ? ` · ${model.activeMinutes} min active`
-                : '')}
+            {[
+              'Today',
+              [
+                model.streak > 0 ? `${model.streak}-day streak.` : '',
+                model.activeMinutes > 0
+                  ? `${model.activeMinutes} min active.`
+                  : '',
+                model.harmony ? 'Harmony day.' : '',
+              ]
+                .filter(Boolean)
+                .join(' '),
+            ]
+              .filter(Boolean)
+              .join('\n')}
           </Text>
           {missed.length >= 2 ? (
             <Tap

@@ -1,8 +1,9 @@
 /**
- * AlivePanel — Heart > Settings › Alive.
+ * AlivePanel — Heart > Settings › Screen pulse.
  *
- * How much RaveLite breathes while it sits beside the operator: Whisper
- * (default), Glow, or Still. Also says when motion is resting because of
+ * How much RaveLite breathes while it sits beside the operator: Faint
+ * (default, stored as 'whisper'), Bright ('glow'), or Off ('still').
+ * Also says when motion is resting because of
  * night mode, a pause, or Android's "Remove animations".
  */
 import React, {useEffect, useState} from 'react';
@@ -21,18 +22,18 @@ import {palette, radius, spacing, type as t} from '../../theme';
 const OPTIONS: Array<{value: AliveIntensity; label: string; detail: string}> = [
   {
     value: 'whisper',
-    label: 'Whisper',
+    label: 'Faint',
     detail:
-      'A faint glow pulses behind every screen. It swells when you touch.',
+      'A dim glow pulses behind every screen. It brightens when you touch the screen.',
   },
   {
     value: 'glow',
-    label: 'Glow',
-    detail: 'The same pulse, a little brighter and easier to notice.',
+    label: 'Bright',
+    detail: 'The same pulse, a little brighter.',
   },
   {
     value: 'still',
-    label: 'Still',
+    label: 'Off',
     detail: 'No pulse while idle. Touches and chimes still animate.',
   },
 ];
@@ -51,15 +52,16 @@ export function AlivePanel() {
       <Text
         accessibilityRole="header"
         style={[styles.eyebrow, {color: accent}]}>
-        ▸ ALIVE
+        ▸ SCREEN PULSE
       </Text>
       <Text style={styles.body}>
         How much the screen pulses while RaveLite is open.
       </Text>
       {mode === 'off' ? (
         <Text style={styles.meta}>
-          Motion is off now: it is night, chimes are paused, or Android's
-          "Remove animations" is on. Chimes still show a soft fade.
+          Motion is off now. This happens at night, while chimes are paused, or
+          when Android's "Remove animations" is on. Chimes still show a soft
+          fade.
         </Text>
       ) : null}
 

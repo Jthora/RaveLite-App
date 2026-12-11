@@ -22,9 +22,12 @@ import {safetyFirst} from '../exercises/safety';
  * moves as a JSON string; the lead move's fields stay alongside, so a
  * notification scheduled before rounds existed still parses.
  */
+/** A line as a sentence: it ends with a full stop. */
+const sentence = (line: string) => (/[.!?]$/.test(line) ? line : `${line}.`);
+
 /** A weather note leads the body when the chime changed for it. */
 const withNote = (note: string | undefined, body: string) =>
-  note ? `${note} · ${body}` : body;
+  note ? `${sentence(note)} ${body}` : body;
 
 export function pulsePayload(input: {
   pulseId: string;
@@ -50,10 +53,10 @@ export function pulsePayload(input: {
       rx
         ? prescriptionBody(rx, cue)
         : drill?.targets.includes('Hydration')
-        ? `${
-            cue ?? 'Drink a glass'
-          }, then look at something far away for ${EYE_BREAK_SECONDS} s`
-        : cue ?? drill?.dose ?? 'Open RaveLite for this one.',
+        ? `${sentence(
+            cue ?? 'Drink a glass of water',
+          )} Then look at something far away for ${EYE_BREAK_SECONDS} s.`
+        : sentence(cue ?? drill?.dose ?? 'Open RaveLite for this one.'),
     ),
     exerciseId: drill?.id ?? 'unknown',
     pulseId: input.pulseId,
@@ -71,27 +74,31 @@ function prescriptionTitle(rx: SetPrescription): string {
   const list = rx.moves
     .map(m => `${m.label} ${shortAmount(m.amount, m.unit)}`)
     .join(' + ');
-  return rx.roundIndex && rx.rounds
-    ? `Round ${rx.roundIndex}/${rx.rounds} · ${list}`
-    : list;
+  return list;
 }
 
 function prescriptionBody(rx: SetPrescription, cue?: string): string {
   if (!rx.moves) {
-    return `Set ${rx.setIndex} of ${rx.sets}${cue ? ` · ${cue}` : ''}`;
+    return `Set ${rx.setIndex} of ${rx.sets}.${cue ? ` ${sentence(cue)}` : ''}`;
   }
+  // The same sentences as the chime card, joined with a space.
   const parts: string[] = [];
+  if (rx.roundIndex && rx.rounds) {
+    parts.push(`Round ${rx.roundIndex} of ${rx.rounds}.`);
+  }
   if (rx.partner) {
-    parts.push(`then ${rx.partner.seconds} s ${rx.partner.label}`);
+    parts.push(`Then ${rx.partner.label} for ${rx.partner.seconds} s.`);
   }
   if (rx.water) {
     parts.push(
-      `drink a glass of water, then look at something far away for ${EYE_BREAK_SECONDS} s`,
+      'Drink a glass of water.',
+      `Then look at something far away for ${EYE_BREAK_SECONDS} s.`,
     );
   }
-  return parts.length > 0
-    ? parts.join(' · ')
-    : 'One set of each, one after the other.';
+  if (!rx.partner && !rx.water) {
+    parts.push('One set of each, one after the other.');
+  }
+  return parts.join(' ');
 }
 
 function prescriptionData(rx: SetPrescription): Record<string, string> {

@@ -13,7 +13,7 @@ const row: DayRow = {
   element: 'fire',
   status: 'missed',
   label: 'Push-ups + Chin tucks',
-  detail: 'Round 6 of 9',
+  detail: 'Round 6 of 9.',
   move: 'push',
 };
 

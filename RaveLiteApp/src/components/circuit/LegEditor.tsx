@@ -75,7 +75,7 @@ export function LegEditor({leg, isNew, onSave, onDelete, onCancel}: Props) {
       <Text
         accessibilityRole="header"
         style={[styles.eyebrow, {color: accentDim}]}>
-        ▸ {isNew ? 'NEW LEG' : 'EDIT LEG'}
+        ▸ {isNew ? 'NEW STEP' : 'EDIT STEP'}
       </Text>
       <Text style={styles.summary}>{summary}</Text>
 

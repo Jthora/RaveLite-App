@@ -1,10 +1,10 @@
 /**
  * Your data, and the door it leaves by.
  *
- * RaveLite keeps everything on this phone and sends nothing anywhere, which
- * is the point — and also the risk: one phone, one copy. This panel is the
- * copy. Export writes the whole thing to a file you choose; Restore reads
- * one back over the top; Start over throws it away.
+ * RaveLite keeps everything on this phone, which is the point — and also
+ * the risk: one phone, one copy. This panel is the copy. Export writes the
+ * whole thing to a file you choose; Restore reads one back over the top;
+ * "Erase everything and start again" throws it away.
  */
 import React, {useEffect, useState} from 'react';
 import {StyleSheet, Text, View} from 'react-native';
@@ -111,7 +111,7 @@ export function DataPanel() {
     const result = await saveExport(backupFilename(), JSON.stringify(backup));
     if (result.ok) {
       exported();
-      setNote(`Saved ${result.value} — ${backupSummary(backup)}.`);
+      setNote(`Saved ${result.value}. It has ${backupSummary(backup)}.`);
     } else if (result.why === 'unsupported') {
       setNote(NO_PICKER);
     } else if (result.why !== 'cancelled') {
@@ -202,8 +202,7 @@ export function DataPanel() {
             Export
           </Text>
           <Text style={styles.rowValue}>
-            Save everything to a file: journal, streak, levels, tests and
-            settings.
+            Save everything to a file, including your log, tests and settings.
           </Text>
         </View>
         <Tap
@@ -311,10 +310,11 @@ export function DataPanel() {
         </View>
         <View style={styles.rowText}>
           <Text style={[styles.rowTitle, {color: hueOf('erase')}]}>
-            Start over
+            Erase everything and start again
           </Text>
           <Text style={styles.rowValue}>
-            Erase everything on this phone and begin again. Export first.
+            Deletes your log, tests and settings from this phone, then starts
+            setup again. Export your data first.
           </Text>
         </View>
         <Tap
@@ -324,7 +324,9 @@ export function DataPanel() {
           onPress={onWipe}
           accessibilityRole="button"
           accessibilityLabel={
-            confirmWipe ? 'Tap again to erase everything' : 'Start over'
+            confirmWipe
+              ? 'Tap again to erase everything'
+              : 'Erase everything and start again'
           }
           style={styles.rowBtn}>
           <Text
@@ -383,7 +385,7 @@ export function DataPanel() {
               setNote(
                 ok
                   ? 'Copied. Paste it into your report.'
-                  : 'This build cannot copy. Read it out instead.',
+                  : 'Could not copy. Type the status into your report instead.',
               );
             }}
             accessibilityRole="button"
@@ -410,7 +412,7 @@ export function DataPanel() {
                 }}
                 accessibilityRole="button"
                 style={styles.rowBtn}>
-                <Text style={styles.rowBtnText}>Clear them</Text>
+                <Text style={styles.rowBtnText}>Clear all problems</Text>
               </Tap>
             </>
           ) : null}

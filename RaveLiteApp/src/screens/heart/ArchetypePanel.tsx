@@ -22,12 +22,7 @@ import {
   archetypeById,
   type ArchetypeId,
 } from '../../domain/profile/archetypes';
-import {
-  DAY_SHAPES,
-  densityFor,
-  parFor,
-  roundsFor,
-} from '../../domain/program/density';
+import {densityFor, parFor, roundsFor} from '../../domain/program/density';
 import {DAILY_PAR} from '../../domain/activity/par';
 import {PACKS, drillsOf} from '../../domain/profile/packs';
 import {
@@ -42,7 +37,7 @@ import type {GlyphIconId} from '../../theme/elements';
 import {tint} from '../../theme/hues';
 import {palette, radius, spacing, type as t} from '../../theme';
 
-/** "9 rounds of sets · 5 packs · +142 drills · goal 20 points". */
+/** "9 rounds of sets a day. 5 packs add 142 drills. Daily goal 20 points." */
 function preview(id: ArchetypeId): string {
   const archetype = archetypeById(id);
   if (!archetype) {
@@ -53,23 +48,21 @@ function preview(id: ArchetypeId): string {
     (sum, p) => sum + drillsOf(p).length,
     0,
   );
-  const shape = DAY_SHAPES.find(s => s.id === archetype.shape);
+  const packs = archetype.packs.length;
   return [
-    `${rounds} ${rounds === 1 ? 'round' : 'rounds'} of sets`,
-    shape ? shape.name.toLowerCase() : '',
-    `${archetype.packs.length} ${
-      archetype.packs.length === 1 ? 'pack' : 'packs'
-    }`,
-    `+${drills} drills`,
-    `goal ${parFor(densityFor(archetype.shape), DAILY_PAR)} points`,
+    `${rounds} ${rounds === 1 ? 'round' : 'rounds'} of sets a day.`,
+    packs === 0
+      ? 'No packs.'
+      : `${packs} ${packs === 1 ? 'pack adds' : 'packs add'} ${drills} drills.`,
+    `Daily goal ${parFor(densityFor(archetype.shape), DAILY_PAR)} points.`,
     archetype.id === 'comeback'
-      ? `${archetype.blockWeeks}-week ramp-in`
+      ? `A ${archetype.blockWeeks}-week ramp-in.`
       : archetype.id === 'festival-six'
-      ? `${archetype.blockWeeks} weeks to your festival`
+      ? `${archetype.blockWeeks} weeks to your festival.`
       : '',
   ]
     .filter(Boolean)
-    .join(' · ');
+    .join(' ');
 }
 
 /** A picture and a colour for each way of training. */
@@ -125,7 +118,7 @@ export function ArchetypePanel() {
   return (
     <View style={styles.root}>
       <Text accessibilityRole="header" style={styles.eyebrow}>
-        WHAT YOU'RE TRAINING FOR
+        TRAINING GOAL
       </Text>
       <Text style={styles.caption}>
         Picking one sets your packs, your day and your daily sets. You can
@@ -144,7 +137,7 @@ export function ArchetypePanel() {
             accessibilityState={{selected: on}}
             accessibilityLabel={`${archetype.name}, for someone who ${
               archetype.forWhom
-            }. ${preview(archetype.id)}.${
+            }. ${preview(archetype.id)}${
               open ? ' Tap again to choose it.' : ''
             }`}
             style={[
@@ -192,8 +185,8 @@ export function ArchetypePanel() {
                 </Text>
                 <Text style={[styles.means, open && {color: palette.danger}]}>
                   {open
-                    ? `Tap again to choose it · ${preview(archetype.id)}`
-                    : `${archetype.leadsWith} · ${preview(archetype.id)}`}
+                    ? `Tap again to choose it. ${preview(archetype.id)}`
+                    : `${archetype.leadsWith}. ${preview(archetype.id)}`}
                 </Text>
               </View>
             </View>

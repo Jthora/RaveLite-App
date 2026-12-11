@@ -38,7 +38,7 @@ export const TRACKS: Track[] = [
       },
       // The tested push-up is the last rung: sets grow in reps and number,
       // never into a different exercise. Harder push-ups have their own
-      // track, Variants.
+      // track, Harder push-ups.
       {exerciseId: 'fire.pushup-groove', label: 'Push-ups', graduateAt: 15},
     ],
     defaultRung: 1,
@@ -56,7 +56,7 @@ export const TRACKS: Track[] = [
   },
   {
     id: 'push-variants',
-    name: 'Variants',
+    name: 'Harder push-ups',
     element: 'fire',
     unit: 'reps',
     ladder: [
@@ -123,7 +123,7 @@ export const TRACKS: Track[] = [
     baseSets: 4,
     maxSets: 10,
     enabledByDefault: true,
-    why: 'One pull for every push, every day. Rows help fix rounded shoulders from sitting.',
+    why: 'One pull for every push, every day. Rows train the upper back. For rounded shoulders from sitting.',
     partners: [
       {exerciseId: 'air.chin-tuck', seconds: 30},
       {exerciseId: 'heart.pulse-check', seconds: 30},
@@ -263,7 +263,7 @@ export const TRACKS: Track[] = [
     baseSets: 3,
     maxSets: 8,
     enabledByDefault: true,
-    why: 'Trains the lower abs. They help level a tilted pelvis and lift your legs for flips.',
+    why: 'Trains the lower abs, which lift your legs for flips. For a tilted pelvis too.',
     partners: [
       {exerciseId: 'water.hamstring-floss', seconds: 30},
       {exerciseId: 'air.physiological-sigh', seconds: 30},
@@ -291,7 +291,7 @@ export const TRACKS: Track[] = [
     baseSets: 3,
     maxSets: 6,
     enabledByDefault: true,
-    why: 'Sit-ups, with sets capped on purpose.',
+    why: 'Sit-ups, with the daily sets capped.',
     partners: [
       {exerciseId: 'air.standing-belly-release', seconds: 30},
       {exerciseId: 'air.physiological-sigh', seconds: 30},
@@ -299,7 +299,7 @@ export const TRACKS: Track[] = [
   },
   {
     id: 'side',
-    name: 'Side',
+    name: 'Side-ups',
     element: 'earth',
     unit: 'reps',
     ladder: [
@@ -340,7 +340,7 @@ export const TRACKS: Track[] = [
     baseSets: 3,
     maxSets: 6,
     enabledByDefault: true,
-    why: 'Forearm plank every day, building a longer hold. A strong trunk also helps level a tilted pelvis.',
+    why: 'Forearm plank every day, building a longer hold. Trains the trunk.',
     partners: [{exerciseId: 'heart.rave-vision', seconds: 30}],
   },
   {
@@ -380,7 +380,7 @@ export const TRACKS: Track[] = [
     baseSets: 3,
     maxSets: 8,
     enabledByDefault: true,
-    why: 'Builds grip and shoulder health. Hanging also decompresses your spine after sitting.',
+    why: 'Trains grip and shoulders. Hanging also stretches the shoulders and back after sitting.',
     partners: [
       {exerciseId: 'air.physiological-sigh', seconds: 30},
       {exerciseId: 'heart.pulse-check', seconds: 30},
@@ -403,7 +403,7 @@ export const TRACKS: Track[] = [
     baseSets: 4,
     maxSets: 8,
     enabledByDefault: true,
-    why: 'Fixes forward head and rounded shoulders from sitting, a few reps at a time.',
+    why: 'Chin tucks, wall angels and brick halos, a few reps at a time. For a forward head and rounded shoulders.',
     partners: [
       {exerciseId: 'water.side-line-stretch', seconds: 30},
       {exerciseId: 'heart.pulse-check', seconds: 30},
@@ -434,7 +434,7 @@ export const TRACKS: Track[] = [
     baseSets: 4,
     maxSets: 8,
     enabledByDefault: true,
-    why: 'Calm, low breathing between focus blocks. Your max is how long the pattern stays easy.',
+    why: 'Calm, low breathing in short sets through the day. Your max is how long the pattern stays easy.',
     partners: [
       {exerciseId: 'water.hamstring-floss', seconds: 30},
       {exerciseId: 'earth.posterior-pelvic-tilt', seconds: 30},
@@ -469,7 +469,7 @@ export const TRACKS: Track[] = [
     baseSets: 3,
     maxSets: 6,
     enabledByDefault: true,
-    why: 'Builds range and fascia for kicks and flow. Short sets instead of one long stretch.',
+    why: 'Trains range of motion for kicks and flow. Short sets instead of one long stretch.',
     partners: [
       {exerciseId: 'air.physiological-sigh', seconds: 30},
       {exerciseId: 'earth.single-leg-balance', seconds: 30},
@@ -504,7 +504,7 @@ export const TRACKS: Track[] = [
   },
   {
     id: 'pelvis',
-    name: 'Pelvis',
+    name: 'Pelvic tilts and bridges',
     element: 'earth',
     unit: 'reps',
     // Corrective work for the tilted pelvis and the desk back.
@@ -532,7 +532,7 @@ export const TRACKS: Track[] = [
     baseSets: 3,
     maxSets: 6,
     enabledByDefault: true,
-    why: 'For a tilted pelvis and a stiff back from sitting. Glute work levels the pelvis. Then stretch the hip flexors or upper back.',
+    why: 'Trains the glutes. For a tilted pelvis and a stiff back from sitting. Then stretch the hip flexors or upper back.',
     partners: [
       {exerciseId: 'water.hip-flexor-stretch', seconds: 60},
       {exerciseId: 'air.thread-the-needle', seconds: 60},
@@ -571,7 +571,7 @@ export const TRACKS: Track[] = [
   },
   {
     id: 'flow',
-    name: 'Flow',
+    name: 'Tai chi',
     element: 'water',
     unit: 'seconds',
     // Tai chi, and only the dry half of it: the day rounds never sweat, so
@@ -600,7 +600,7 @@ export const TRACKS: Track[] = [
     baseSets: 2,
     maxSets: 5,
     enabledByDefault: true,
-    why: 'Slow weight shifts and waist turns. Builds balance, dexterity and calm. You won’t need a shower after.',
+    why: 'Slow weight shifts and waist turns. Builds balance and calm. You won’t need a shower after.',
     partners: [
       {exerciseId: 'air.coherence-breath', seconds: 60},
       {exerciseId: 'heart.mirror-presence', seconds: 30},

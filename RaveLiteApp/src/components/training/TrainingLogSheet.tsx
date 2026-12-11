@@ -300,7 +300,7 @@ export function TrainingLogSheet({
             {/* Compact header with inline save/cancel */}
             <View style={styles.header}>
               <Text accessibilityRole="header" style={styles.title}>
-                {editing ? 'Edit Entry' : 'New Training Log'}
+                {editing ? 'Edit log entry' : 'Log a session'}
               </Text>
               {isLandscape && livePace ? (
                 <View style={styles.headerGrade}>
@@ -337,7 +337,7 @@ export function TrainingLogSheet({
                     !canSave && styles.btnDisabled,
                   ]}>
                   <Text style={[styles.btnText, styles.btnTextPrimary]}>
-                    {editing ? 'Save' : 'Log Entry'}
+                    {editing ? 'Save' : 'Log it'}
                   </Text>
                 </Pressable>
               </View>

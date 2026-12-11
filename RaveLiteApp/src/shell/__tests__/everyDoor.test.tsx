@@ -112,7 +112,7 @@ it('opens the doors inside Daily Sets without stacking a window', () => {
 it('opens an element page, its library and its paths', () => {
   const tree = renderShell();
   press(tree, 'strip-water');
-  expect(has(tree, 'PATHS IN PRACTICE')).toBe(true);
+  expect(has(tree, 'SKILLS IN PRACTICE')).toBe(true);
   press(tree, 'library-open');
   expect(windows(tree)).toHaveLength(1);
   back(tree);

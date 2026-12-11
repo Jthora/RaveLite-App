@@ -138,8 +138,8 @@ it('asks a new install which charts grade them, rather than assuming male', () =
   addEntry({at: Date.now(), kindId: 'builtin.pullups-amrap', value: 8});
   const tree = render();
   let json = JSON.stringify(tree.toJSON());
-  expect(json).toContain('Which charts grade your tests?');
-  expect(json).toContain('The app has the charts for ages 35–40 only.');
+  expect(json).toContain('Which score charts grade your tests?');
+  expect(json).toContain('The app has the score charts for ages 35–40 only.');
   // No targets or grades until they answer.
   expect(json).not.toContain('Best 8');
   expect(showsGrades()).toBe(false);
@@ -149,7 +149,7 @@ it('asks a new install which charts grade them, rather than assuming male', () =
       .props.onPress();
   });
   json = JSON.stringify(tree.toJSON());
-  expect(json).not.toContain('Which charts grade your tests?');
+  expect(json).not.toContain('Which score charts grade your tests?');
   expect(json).toContain('Best 8');
   expect(json).toContain('USMC: D− 3 · B+ 9 · A+ 10');
   expect(showsGrades()).toBe(true);
@@ -159,7 +159,7 @@ it('asks a new install which charts grade them, rather than assuming male', () =
 it("keeps the men's charts on the author's install without asking", () => {
   const tree = render();
   expect(JSON.stringify(tree.toJSON())).not.toContain(
-    'Which charts grade your tests?',
+    'Which score charts grade your tests?',
   );
   expect(showsGrades()).toBe(true);
   act(() => tree.unmount());

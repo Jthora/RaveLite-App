@@ -20,6 +20,9 @@ import {
   loadShape,
   loadMode,
 } from '../profile/repository';
+import {archetypeById} from '../profile/archetypes';
+import {modeSpec} from '../profile/mode';
+import {DAY_SHAPES} from '../program/density';
 import {readErrors, type LoggedError} from './errorLog';
 
 export interface Diagnostic {
@@ -65,13 +68,16 @@ export function diagnostics(now: number = Date.now()): Diagnostic[] {
   }, 0);
   const saving = persistenceHealth();
   const mode = loadMode(now);
+  const archetype = loadArchetype();
+  const shape = loadShape();
+  const packs = loadPacks().length;
 
   return [
     // First, because a beta ships many builds and a report that does not
     // say which one it is about cannot be acted on.
     {
       label: 'App',
-      value: device.app ?? 'unknown build',
+      value: device.app ?? 'unknown version',
     },
     {
       label: 'Phone',
@@ -123,10 +129,12 @@ export function diagnostics(now: number = Date.now()): Diagnostic[] {
     {
       label: 'Program',
       value: [
-        loadArchetype() ?? 'no archetype',
-        loadShape(),
-        `${loadPacks().length} packs`,
-        mode ? `mode: ${mode.id}` : 'no mode',
+        archetype
+          ? archetypeById(archetype)?.name ?? archetype
+          : 'no archetype',
+        DAY_SHAPES.find(s => s.id === shape)?.name ?? 'Custom rounds',
+        `${packs} ${packs === 1 ? 'pack' : 'packs'}`,
+        mode ? `mode: ${modeSpec(mode.id)?.name ?? mode.id}` : 'no mode',
       ].join(' · '),
     },
     {
@@ -142,7 +150,7 @@ export function diagnostics(now: number = Date.now()): Diagnostic[] {
       label: 'Last forecast',
       value: fetch
         ? `${when(fetch.at, now)}${
-            fetch.ok ? '' : ` — ${fetch.why ?? 'failed'}`
+            fetch.ok ? '' : `, failed (${fetch.why ?? 'no reason recorded'})`
           }`
         : 'never',
       concern: fetch !== undefined && !fetch.ok,
@@ -151,7 +159,7 @@ export function diagnostics(now: number = Date.now()): Diagnostic[] {
       label: 'Device features',
       value: hasDeviceModule()
         ? 'chimes, location and sharing available'
-        : 'not available on this build',
+        : 'not available in this version of RaveLite',
       concern: !hasDeviceModule(),
     },
   ];

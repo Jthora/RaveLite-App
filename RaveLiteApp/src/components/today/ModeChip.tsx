@@ -36,7 +36,7 @@ export function ModeChip({
   const accent = ELEMENTS.heart.accent;
   const label = [
     shown ? modeLabel(shown, now) : undefined,
-    injured ? `Hurt · ${injured}` : undefined,
+    injured ? `Hurt ${injured}` : undefined,
   ]
     .filter(Boolean)
     .join(' · ');

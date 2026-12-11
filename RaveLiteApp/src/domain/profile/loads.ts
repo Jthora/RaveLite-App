@@ -151,9 +151,12 @@ const PARTS: ReadonlyArray<[Region, RegExp]> = [
   ['ankle', /\bankles?\b/i],
 ];
 
-/** A cue that names a part to stop for: "stop if a wrist hurts". */
+/**
+ * A cue that names a part to stop for: "stop if a wrist hurts". The
+ * "stop … if" has to sit in one sentence.
+ */
 const STOP_FOR =
-  /\bstop\b[^;]*\b(if|when|before)\b|\bhurts?\b|\bache|\bnever force\b|\bpain\b/i;
+  /\bstop\b[^;.]*\b(if|when|before)\b|\bhurts?\b|\bache|\bnever force\b|\bpain\b/i;
 
 function fromStopLines(cues: readonly string[] | undefined): Region[] {
   const out: Region[] = [];

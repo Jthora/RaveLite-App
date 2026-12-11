@@ -108,7 +108,7 @@ export function buildHeadline(
   };
 }
 
-/** One line for an element page: "Best run as a 3-mile time, 30 days · 20:41". */
+/** One line for an element page: "Best run as a 3-mile time (30 days) · 20:41". */
 export function bestResultLine(
   entries: TrainingLogEntry[],
   metrics: MetricKind[],
@@ -116,5 +116,7 @@ export function bestResultLine(
   graded: boolean = true,
 ): string | undefined {
   const headline = buildHeadline(entries, metrics, now, graded);
-  return headline ? `${headline.label}, 30 days · ${headline.main}` : undefined;
+  return headline
+    ? `${headline.label} (30 days) · ${headline.main}`
+    : undefined;
 }

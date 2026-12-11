@@ -264,7 +264,7 @@ export function ElementPage({element, onBack}: Props) {
       {paths.length > 0 ? (
         <View testID="water-paths" style={styles.paths}>
           <Text accessibilityRole="header" style={styles.eyebrow}>
-            PATHS IN PRACTICE
+            SKILLS IN PRACTICE
           </Text>
           {paths.map(path => (
             <DisciplineCard

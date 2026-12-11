@@ -96,7 +96,7 @@ export function previewDiff(before: Preview, after: Preview): string {
   say(before.drills, after.drills, 'drill');
   say(before.chimes, after.chimes, 'chime');
   say(before.tracks, after.tracks, 'track');
-  say(before.lessons, after.lessons, 'lesson');
+  say(before.lessons, after.lessons, 'skill');
   if (before.par !== after.par) {
     parts.push(`goal ${after.par} points`);
   }

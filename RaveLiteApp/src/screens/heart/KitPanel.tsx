@@ -303,7 +303,7 @@ export function KitPanel() {
           accessibilityRole="button"
           style={styles.link}>
           <Text style={styles.linkText}>
-            {everything ? 'Only what a place like this has' : 'Show every tile'}
+            {everything ? 'Only what a place like this has' : 'Show everything'}
           </Text>
         </Tap>
 
@@ -397,7 +397,7 @@ export function KitPanel() {
               removing === place.id && {color: palette.danger},
             ]}>
             {removing === place.id
-              ? 'Tap again to remove it'
+              ? 'Tap again to remove this place'
               : 'Remove this place'}
           </Text>
         </Tap>
@@ -411,8 +411,8 @@ export function KitPanel() {
         WHERE YOU TRAIN
       </Text>
       <Text style={styles.caption}>
-        {usable} drills fit your places. A drill counts if one place allows it.
-        What you carry counts in every place.
+        {usable} drills fit your places. A drill fits if any one place allows
+        it.
       </Text>
       {best && best.count >= 3 ? (
         <Tap
@@ -424,14 +424,13 @@ export function KitPanel() {
           <View style={styles.tileInner}>
             <Symbol name="idea" size={18} />
             <Text style={styles.bestText}>
-              To unlock the most, add{' '}
-              {KIT_LABELS[best.item].replace(/^A /, 'a ').toLowerCase()}
+              Add {KIT_LABELS[best.item].replace(/^A /, 'a ').toLowerCase()}
               {best.placeId
                 ? ` at ${placeName(
                     places.find(p => p.id === best.placeId)!,
                   ).replace(/^(A|The) /, m => m.toLowerCase())}`
-                : ''}
-              : +{best.count} drills
+                : ''}{' '}
+              for {best.count} more drills.
             </Text>
           </View>
         </Tap>

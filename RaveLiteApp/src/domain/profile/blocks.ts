@@ -143,6 +143,6 @@ export function blockLine(phase: BlockPhase | undefined): string | undefined {
     case 'event':
       return `Festival day ${phase.day}. Water, feet and sleep come first.`;
     case 'recovery':
-      return 'Recovery day after the festival. Rest; sets start again tomorrow.';
+      return 'Recovery day after the festival. Rest today. Sets start again tomorrow.';
   }
 }

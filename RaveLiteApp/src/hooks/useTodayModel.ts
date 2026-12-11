@@ -100,9 +100,9 @@ const DATA_REFRESH_MS = 30_000;
 function roundChime(fire: SetFire): ScheduledChime {
   const rx = fire.prescription;
   const extras = [
-    rx.roundIndex && rx.rounds ? `Round ${rx.roundIndex} of ${rx.rounds}` : '',
-    rx.partner ? `then ${rx.partner.label}` : '',
-    rx.water ? '+ glass' : '',
+    rx.roundIndex && rx.rounds ? `Round ${rx.roundIndex} of ${rx.rounds}.` : '',
+    rx.partner ? `Then ${rx.partner.label} for ${rx.partner.seconds} s.` : '',
+    rx.water ? 'Drink a glass of water.' : '',
   ].filter(Boolean);
   return {
     id: fire.id,
@@ -111,7 +111,7 @@ function roundChime(fire: SetFire): ScheduledChime {
     label: movesOf(rx)
       .map(m => m.label)
       .join(' + '),
-    detail: extras.join(' · ') || undefined,
+    detail: extras.join(' ') || undefined,
     move: moveForTrack(movesOf(rx)[0]?.trackId),
     exerciseId: fire.exerciseId,
     parts: partsOf(rx, fire.element),

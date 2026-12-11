@@ -19,7 +19,7 @@ export const MEASURES: Record<string, string> = {
   'builtin.pushups-amrap':
     'One unbroken set to failure: chest to a fist off the floor, elbows back, body in a line. Stop when form goes, not when it burns.',
   'builtin.pushups-2min':
-    'As many as you can in two minutes. Resting in the up position is allowed; a knee down ends it.',
+    'As many as you can in two minutes. You may rest in the up position. A knee down ends it.',
   'builtin.pushups-1min':
     'As many as you can in one minute, same rules as the two-minute set.',
   'builtin.situps-2min':
@@ -31,25 +31,24 @@ export const MEASURES: Record<string, string> = {
   'builtin.burpees-2min':
     'Two minutes: chest to floor, then a jump with hands overhead.',
   'builtin.cft-mtc':
-    '880 yards as fast as you can — the Marine combat fitness test opener. About half a mile.',
+    '880 yards as fast as you can, about half a mile. The first event of the Marine combat fitness test.',
   'builtin.cft-acl':
     'Two minutes of lifting a 30 lb load from shoulder height to overhead. Bricks in a pack stand in for the ammo can.',
   'builtin.cft-manuf':
     'The maneuver-under-fire course, timed: sprints, a crawl, a carry, a drag.',
   'builtin.breath-hold':
-    'After a normal breath in, hold until the first strong urge to breathe. Sitting, never in water, never pushed to dizziness.',
-  'builtin.exhale-hold':
-    'Breathe all the way out, then hold. Measures calm under CO₂ more than lung size.',
+    'Sit and relax. After a normal breath in, hold until the first strong urge to breathe. Never in water or while driving, and never pushed to dizziness.',
+  'builtin.exhale-hold': 'Sit, breathe all the way out, then hold.',
   'builtin.box-breath-2min':
     'Two minutes of four-count breathing: in, hold, out, hold.',
   'builtin.skipping-2min':
-    'Two minutes of rope skips, counting jumps. Misses stop the count for as long as it takes to start again.',
+    'No rope. Hop as if skipping for 2 minutes, one hop per turn. Count the hops.',
   'builtin.crunches-2min':
     'Two minutes of crunches, shoulder blades off the floor each rep.',
   'builtin.leg-hipup':
-    'Legs to vertical, then hips off the floor. Count clean reps.',
+    'Lie on your back. Keep your lower back on the floor and lift straight legs to vertical. Then lift your hips off the floor. Count clean reps.',
   'builtin.side-ups-amrap':
-    'Side-ups on the weaker side only — the number that matters, and the one that lags.',
+    'Side-ups to failure on both sides. Log the lower count.',
   'builtin.squats-amrap':
     'One set to failure: hip crease below the knee, heels down, chest up.',
   'builtin.plank':
@@ -57,7 +56,7 @@ export const MEASURES: Record<string, string> = {
   'builtin.side-plank':
     'Side plank on the weaker side, hips stacked and lifted.',
   'builtin.deadhang':
-    'Dead hang from your hang point, shoulders active, until the grip goes.',
+    'Hang from your hang point with straight arms and relaxed shoulders until the grip goes. Test the hang point first.',
   'builtin.wall-sit':
     'Back flat to the wall, thighs parallel to the floor, until the legs give.',
   'builtin.farmer-carry':
@@ -69,7 +68,7 @@ export const MEASURES: Record<string, string> = {
     'Sitting without moving: no shifting, no scratching. Time stops at the first fidget, not the first thought.',
   'builtin.flow-no-drop': 'Staff flow from the first spin to the first drop.',
   'builtin.flow-hold':
-    'A long fascia hold, timed — how long the position can be kept soft.',
+    'Hold one deep mobility position. Stop when the muscles tense on their own.',
   'builtin.deep-squat-hold':
     'Bottom of a squat, heels down, spine long, held until the heels lift or the back rounds.',
   'builtin.shoulder-cars':
@@ -78,28 +77,26 @@ export const MEASURES: Record<string, string> = {
     'Slow controlled hip circles, standing tall, no leaning to cheat range.',
   'builtin.staff-session':
     'Staff or combat-dance flow, timed from first spin to last.',
-  'builtin.bike-ride': 'Time in the saddle, however hard you rode.',
+  'builtin.bike-ride': 'The whole ride, timed, at any effort.',
   'builtin.ruck':
-    'Walking with bricks in a pack. Load and ground both count; the time is the record.',
-  'builtin.walk-session':
-    'An easy walk — recovery, not training. Still movement.',
+    'Walking with bricks in a pack, timed. Note the load and the ground.',
+  'builtin.walk-session': 'An easy walk for recovery, timed.',
   'builtin.yoga-video': 'A yoga session played on another screen, timed.',
   'builtin.tai-chi-video': 'A tai chi session played on another screen, timed.',
-  'builtin.quiet-cardio-video':
-    'Low-noise cardio from a video — the kind that keeps the floor quiet.',
+  'builtin.quiet-cardio-video': 'Cardio from a video with no jumping, timed.',
   'builtin.waist':
-    'Around the navel, tape snug but not biting, at the end of a normal breath out. Same time of day each month.',
+    'Measure around the navel, relaxed, after a normal breath out. Keep the tape snug but not pressing in. Measure at the same time of day, before eating. It changes day to day with water, so compare the two-week trend.',
 };
 
 /** Fitness-test events: what the test asks, in a line. */
 export const EVENT_WHAT: Record<string, string> = {
   'pushups-1min':
-    'One minute of push-ups — the Air Force and Space Force strength event.',
+    'One minute of push-ups, the Air Force and Space Force strength event.',
   'pushups-2min':
     'Two minutes of push-ups. The Marine option worth at most 70 of 100 points.',
   pullups:
     'Dead-hang pull-ups, no kipping. The Marine event that can score a full 100.',
-  plank: 'A forearm plank held for time — the core event on all three tests.',
+  plank: 'A forearm plank held for time, the core event on all three tests.',
   'situps-1min':
     'One minute of sit-ups, the Air Force and Space Force core option.',
   'run-2mi':
@@ -113,11 +110,10 @@ export const EVENT_WHAT: Record<string, string> = {
   'waist-height':
     'Waist measurement divided by height. Under half your height is the mark the Air Force scores full points for.',
   'breath-hold': 'How long a calm breath hold lasts, sitting.',
-  'exhale-hold': 'How long a hold lasts with the lungs empty — calm under CO₂.',
-  'rope-skips': 'Rope skips in two minutes, counting jumps.',
+  'exhale-hold': 'How long a hold lasts with the lungs empty, sitting.',
+  'rope-skips': 'Shadow-rope skips for two minutes, counting hops. No rope.',
   'still-sit': 'Sitting still without moving, timed.',
-  'sets-done':
-    'The share of the day sets you actually answered, across the week.',
+  'sets-done': 'The share of Daily Sets you did, across the week.',
   squats: 'One set of squats to failure, below parallel.',
   'wall-sit': 'A wall sit held to the second the legs give.',
   'dead-hang': 'A dead hang from your hang point until the grip goes.',

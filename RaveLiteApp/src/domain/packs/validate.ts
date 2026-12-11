@@ -128,7 +128,7 @@ export function validateDrill(
   if (knownIds.has(d.id)) {
     reword(
       'id is already taken by another drill',
-      'Ids are global; pick one nobody has used.',
+      'Ids are shared by every pack. Pick one nobody has used.',
     );
   }
 
@@ -190,7 +190,7 @@ export function validateDrill(
     if (text.includes(word)) {
       reword(
         `mentions "${word}"`,
-        'RaveLite assumes a body, a floor and whatever is in the room — no gym, no weights, no pool.',
+        'RaveLite assumes a body, a floor and whatever is in the room. No gym, no weights, no pool.',
       );
     }
   }
@@ -252,7 +252,7 @@ export function validatePack(pack: unknown): PackProblem[] {
   if (!isText(p.detail) || p.detail.trim().length < 16) {
     say(
       'has no detail, or too short a one',
-      'One line, second person, saying what it is for — it is the only thing a stranger reads before choosing.',
+      'One line, second person, saying what it is for. It is the only thing a stranger reads before choosing.',
     );
   }
 

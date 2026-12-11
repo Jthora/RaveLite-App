@@ -818,8 +818,8 @@ function HeightEditor({
           </Text>
           <Text style={styles.caption}>
             {units === 'imperial'
-              ? 'In inches, for waist-to-height: 5 ft 10 in is 70.'
-              : 'In centimetres, for waist-to-height: 5 ft 10 in is 178.'}
+              ? 'In inches, for waist-to-height. 5 ft 10 in is 70.'
+              : 'In centimetres, for waist-to-height. 5 ft 10 in is 178.'}
           </Text>
           <NumberPad
             mode="integer"

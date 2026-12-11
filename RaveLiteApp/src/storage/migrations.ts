@@ -77,6 +77,9 @@ export function runMigrations(now: number = Date.now()): void {
   if (from < 13) {
     forgetGapsWithoutBackups();
   }
+  if (from < 14) {
+    renameDefaultLabels();
+  }
 
   store.set(KEYS.schemaVersion, CURRENT_SCHEMA_VERSION);
   // The profile is cached in memory, and anything that read it before
@@ -618,4 +621,49 @@ function forgetStaleHeartbeat(): void {
 function forgetGapsWithoutBackups(): void {
   store.delete(KEYS.ambientGaps);
   store.delete(KEYS.programExcused);
+}
+
+/** Window labels the default plan used before v14, and what they are now. */
+const RENAMED_LABELS: ReadonlyMap<string, string> = new Map([
+  ['Water Calls', 'Water'],
+  ['Fuel Check — Lunch', 'Lunch check'],
+  ['Fuel Check — Dinner', 'Dinner check'],
+]);
+
+/** A plan with every window still called by an old default label renamed. */
+export function withRenamedLabels(plan: Plan): Plan {
+  return {
+    ...plan,
+    windows: plan.windows.map(w => {
+      const label = RENAMED_LABELS.get(w.label);
+      return label === undefined ? w : {...w, label};
+    }),
+  };
+}
+
+/**
+ * v14 — the default plan's windows have plainer names. A stored plan keeps
+ * the labels it was saved with, so a window whose label is still the old
+ * default text takes the new one. A label somebody typed is left alone.
+ * The plan kept as a backup gets the same, since setup can restore it.
+ */
+function renameDefaultLabels(): void {
+  for (const key of [KEYS.planCurrent, KEYS.planBackupV1]) {
+    const raw = store.getString(key);
+    if (raw === undefined) {
+      continue;
+    }
+    try {
+      const plan = JSON.parse(raw) as Plan;
+      if (
+        !Array.isArray(plan.windows) ||
+        !plan.windows.some(w => RENAMED_LABELS.has(w.label))
+      ) {
+        continue;
+      }
+      store.set(key, JSON.stringify(withRenamedLabels(plan)));
+    } catch {
+      // Corrupt: loadPlan already falls back to the default.
+    }
+  }
 }

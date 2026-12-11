@@ -32,8 +32,6 @@ export interface ElementIdentity {
   name: string;
   /** One-line domain — what training lives here. */
   domain: string;
-  /** Long-form purpose — drives copy and onboarding. */
-  ethos: string;
   /** Alchemical glyph (unicode); also the text fallback for `icon`. */
   glyph: string;
   /** An SVG shape drawn in place of `glyph` wherever the UI can. */
@@ -48,12 +46,6 @@ export interface ElementIdentity {
   deep: string;
   /** Secondary accent for highlights / pulses. */
   accent: string;
-  /**
-   * Ceremonial verb used in place of "Mark Done" when sealing a drill.
-   * Kept on the element so the felt vocabulary lives at the source of
-   * truth, not scattered across components.
-   */
-  verbDone: string;
 }
 
 export const ELEMENTS: Record<ElementId, ElementIdentity> = {
@@ -61,8 +53,6 @@ export const ELEMENTS: Record<ElementId, ElementIdentity> = {
     id: 'fire',
     name: 'Fire',
     domain: 'Power & Conditioning',
-    ethos:
-      'Outward expression of force. Lean strength and fat-burning heat: push-ups, porch pull-ups, sprints, kicks, explosive rounds. Burn the cage.',
     glyph: '\u{1F702}', // 🜂
     icon: 'fire',
     emoji: '🔥',
@@ -70,14 +60,11 @@ export const ELEMENTS: Record<ElementId, ElementIdentity> = {
     tint: '#FF3B2F1F',
     deep: '#B81E15',
     accent: '#FF8A3D',
-    verbDone: 'Ignite',
   },
   air: {
     id: 'air',
     name: 'Air',
     domain: 'Breath & Posture',
-    ethos:
-      'The unwinding of the spine. UCS reversal, abdominal-grip release, diaphragmatic breath, neck reset. Lift from the crown.',
     glyph: '\u{1F701}', // 🜁
     icon: 'air',
     emoji: '💨',
@@ -85,14 +72,11 @@ export const ELEMENTS: Record<ElementId, ElementIdentity> = {
     tint: '#FFD60A1F',
     deep: '#B89500',
     accent: '#FFF275',
-    verbDone: 'Inhale',
   },
   earth: {
     id: 'earth',
     name: 'Earth',
-    domain: 'Foundation & Core',
-    ethos:
-      'Pelvis, glutes, hips, core. Crunches, leg-ups, side-ups, planks, squats, hangs and brick carries. Reverse anterior pelvic tilt. Build the base that holds every flow.',
+    domain: 'Legs, Hips & Trunk',
     glyph: '\u{1F703}', // 🜃
     icon: 'earth',
     emoji: '🌍',
@@ -100,14 +84,11 @@ export const ELEMENTS: Record<ElementId, ElementIdentity> = {
     tint: '#34C7591F',
     deep: '#1F8A3C',
     accent: '#7CF59E',
-    verbDone: 'Root',
   },
   water: {
     id: 'water',
     name: 'Water',
     domain: 'Flow & Fascia',
-    ethos:
-      'Staff flow and dance-combat on the beat. Long fascia stretches that turn stiffness into glide. Drink on the call. Adapt without breaking shape.',
     glyph: '\u{1F704}', // 🜄
     icon: 'water',
     emoji: '💧',
@@ -115,14 +96,11 @@ export const ELEMENTS: Record<ElementId, ElementIdentity> = {
     tint: '#0A84FF1F',
     deep: '#0A4FB8',
     accent: '#5DBBFF',
-    verbDone: 'Flow',
   },
   heart: {
     id: 'heart',
     name: 'Heart',
-    domain: 'Integration & Cadence',
-    ethos:
-      'The conductor. Schedule, reminders, streaks, presence. Where the four meet and the rave begins.',
+    domain: 'Focus & Routine',
     glyph: '\u2661', // ♡ — outline heart, text presentation
     icon: 'heart',
     emoji: '♦',
@@ -130,7 +108,6 @@ export const ELEMENTS: Record<ElementId, ElementIdentity> = {
     tint: '#FF2D9D1F',
     deep: '#B0186E',
     accent: '#C6FF00', // chartreuse — the heart pulse
-    verbDone: 'Seal',
   },
 };
 

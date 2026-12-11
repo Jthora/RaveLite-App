@@ -66,7 +66,7 @@ export interface Standard {
 export const KNIGHT_STANDARD: Standard = {
   id: 'archangel-knight',
   name: 'Knight standard',
-  why: 'What a Knight holds to work a night.',
+  why: 'Six tests at B+ or better, each logged in the last 90 days.',
   requirements: [
     {eventId: 'pushups-2min', grade: GOAL_GRADE, withinDays: 90},
     {eventId: 'pullups', grade: GOAL_GRADE, withinDays: 90},
@@ -237,5 +237,5 @@ export function readinessLine(readiness: Readiness): string {
       : `Ready. Next retest in ${soonest} ${soonest === 1 ? 'day' : 'days'}.`;
   }
   const n = readiness.outstanding;
-  return `${n} of ${readiness.statuses.length} not held.`;
+  return `${n} of ${readiness.statuses.length} not met.`;
 }

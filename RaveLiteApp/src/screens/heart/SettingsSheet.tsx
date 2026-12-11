@@ -107,7 +107,7 @@ const PARENT: Partial<Record<Page, Page>> = {
 };
 const SUB_TITLE: Partial<Record<Page, string>> = {
   weather: 'Weather',
-  plan: 'Plan',
+  plan: 'Chime times',
   myday: 'My day',
 };
 
@@ -126,7 +126,7 @@ const GROUPS: readonly {
   {
     id: 'day',
     title: 'The day',
-    holds: 'My day, chimes, how often you can move, weather, the plan',
+    holds: 'My day, chimes, how often you can move, weather, chime times',
     symbol: 'time',
   },
   {
@@ -273,8 +273,8 @@ export function SettingsSheet({visible, onClose, permission}: Props) {
             <View style={styles.banner}>
               <Text style={styles.bannerTitle}>⚠ Notifications are off</Text>
               <Text style={styles.bannerBody}>
-                Android has turned off RaveLite notifications, so chimes are
-                silent. Turn them on in Settings → Apps → RaveLite →
+                Chimes can’t show outside the app or be answered from the lock
+                screen. Turn them on in the phone’s Settings → Apps → RaveLite →
                 Notifications.
               </Text>
             </View>
@@ -358,7 +358,7 @@ export function SettingsSheet({visible, onClose, permission}: Props) {
               ))}
 
               <Text accessibilityRole="header" style={styles.eyebrow}>
-                IF YOU ARE NOT SURE
+                SETUP
               </Text>
               <Tap
                 testID="settings-revisit"
@@ -404,8 +404,8 @@ export function SettingsSheet({visible, onClose, permission}: Props) {
                 accessibilityRole="button"
                 accessibilityLabel={
                   confirmFresh
-                    ? 'Tap again to erase everything and set up from scratch'
-                    : 'Set up from scratch'
+                    ? 'Tap again to erase everything and start again'
+                    : 'Erase everything and start again'
                 }
                 style={[
                   styles.navRow,
@@ -425,12 +425,13 @@ export function SettingsSheet({visible, onClose, permission}: Props) {
                         styles.rowTitle,
                         {color: confirmFresh ? palette.danger : hueOf('erase')},
                       ]}>
-                      {confirmFresh ? 'Tap to confirm' : 'Set up from scratch'}
+                      {confirmFresh
+                        ? 'Tap again to erase everything'
+                        : 'Erase everything and start again'}
                     </Text>
                     <Text style={styles.rowValue}>
-                      {confirmFresh
-                        ? 'This erases everything on this phone first. Export your data before you do this.'
-                        : 'Start again as a new install. Erases everything first.'}
+                      Deletes your log, tests and settings from this phone, then
+                      starts setup again. Export your data first.
                     </Text>
                   </View>
                 </View>
@@ -484,7 +485,8 @@ export function SettingsSheet({visible, onClose, permission}: Props) {
                   <Text style={styles.rowTitle}>My day</Text>
                   <Text style={styles.rowValue}>
                     {formatClockHHMM(myDay.start)}–{formatClockHHMM(myDay.end)}{' '}
-                    · {daysLabel(myDay.daysMask)} · chimes and a bright screen
+                    · {daysLabel(myDay.daysMask)}. Chimes sound and the screen
+                    stays bright in these hours.
                   </Text>
                 </View>
                 <Tap
@@ -563,9 +565,9 @@ export function SettingsSheet({visible, onClose, permission}: Props) {
 
               <View style={styles.row}>
                 <View style={styles.rowText}>
-                  <Text style={styles.rowTitle}>Plan</Text>
+                  <Text style={styles.rowTitle}>Chime times</Text>
                   <Text style={styles.rowValue}>
-                    {plan.windows.map(w => w.label).join(' · ') || 'no windows'}
+                    {plan.windows.map(w => w.label).join(' · ') || 'None'}
                   </Text>
                 </View>
                 <Tap
@@ -574,7 +576,7 @@ export function SettingsSheet({visible, onClose, permission}: Props) {
                   color={palette.textDim}
                   onPress={() => setPage('plan')}
                   accessibilityRole="button"
-                  accessibilityLabel="Open the plan editor"
+                  accessibilityLabel="Open chime times"
                   style={styles.rowBtn}>
                   <Text style={styles.rowBtnText}>Open</Text>
                 </Tap>
@@ -585,7 +587,7 @@ export function SettingsSheet({visible, onClose, permission}: Props) {
                   <Text style={styles.rowTitle}>Meal check-ins</Text>
                   <Text style={styles.rowValue}>
                     {hasMealChecks(plan)
-                      ? 'On: one before lunch and one before dinner.'
+                      ? 'On. One before lunch and one before dinner.'
                       : 'Off. Turn on for a check-in before lunch and dinner.'}
                   </Text>
                 </View>
@@ -607,9 +609,9 @@ export function SettingsSheet({visible, onClose, permission}: Props) {
               {replacedAt !== undefined ? (
                 <View style={styles.row}>
                   <View style={styles.rowText}>
-                    <Text style={styles.rowTitle}>Previous plan</Text>
+                    <Text style={styles.rowTitle}>Previous chime times</Text>
                     <Text style={styles.rowValue}>
-                      Replaced by the smaller default plan on{' '}
+                      Replaced by the smaller default chime times on{' '}
                       {new Date(replacedAt).toLocaleDateString()}.
                     </Text>
                   </View>
@@ -624,7 +626,9 @@ export function SettingsSheet({visible, onClose, permission}: Props) {
                         styles.rowBtnText,
                         confirmRestore && {color: palette.danger},
                       ]}>
-                      {confirmRestore ? 'Tap to confirm' : 'Restore'}
+                      {confirmRestore
+                        ? 'Tap to replace current times'
+                        : 'Restore'}
                     </Text>
                   </Tap>
                 </View>

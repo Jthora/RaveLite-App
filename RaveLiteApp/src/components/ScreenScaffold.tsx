@@ -12,7 +12,7 @@
  *   - A flex container for screen content, capped at 1200dp on tablet
  *
  * What it intentionally does NOT provide:
- *   - A hero banner, sigil glyph, element name, ethos line, or cadence
+ *   - A hero banner, sigil glyph, element name, tagline, or cadence
  *     ribbon. Earlier versions did. They ate ~30–40% of the viewport on
  *     tablet portrait and forced screens to scroll. Now: the element rail
  *     communicates location; the screen body owns its full available

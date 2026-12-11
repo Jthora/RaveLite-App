@@ -103,13 +103,16 @@ export async function loadDeviceFacts(): Promise<DeviceFacts> {
   return facts;
 }
 
-/** Buckets, in the words the Android docs use. */
+/**
+ * Buckets in plain words. Android's own names are exempted (5), active
+ * (10), working set (20), frequent (30), rare (40) and restricted (45).
+ */
 const BUCKET: Readonly<Record<number, string>> = {
-  5: 'exempted',
-  10: 'active',
-  20: 'working set',
-  30: 'frequent',
-  40: 'rare',
+  5: 'normal',
+  10: 'normal',
+  20: 'normal',
+  30: 'limited',
+  40: 'limited',
   45: 'restricted',
 };
 
@@ -141,7 +144,7 @@ export function standbyLine(
 ): {value: string; concern: boolean} | undefined {
   if (from.backgroundRestricted) {
     return {
-      value: 'background restricted — chimes will not fire',
+      value: 'restricted by battery settings, so chimes will not sound',
       concern: true,
     };
   }

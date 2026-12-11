@@ -64,7 +64,8 @@ export function ThemePanel(): React.JSX.Element {
         ▸ THEME
       </Text>
       <Text style={styles.description}>
-        The mark and colour RaveLite uses everywhere. Nothing else changes.
+        The mark, name and colour of your fifth element, used across the app.
+        Your training and data stay the same.
       </Text>
       <View style={styles.row}>
         {HEART_VARIANT_ORDER.map(id => {

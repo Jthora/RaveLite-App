@@ -231,7 +231,9 @@ function ActiveCard({
                   : infoFor({kind: 'drill', id: active.drillId}) ?? {
                       title: active.drillName,
                       element: active.element,
-                      what: active.cuesShort.join(' · '),
+                      what: active.cuesShort
+                        .map(cue => (/[.!?]$/.test(cue) ? cue : `${cue}.`))
+                        .join(' '),
                     },
               )
             }
@@ -271,13 +273,15 @@ function ActiveCard({
       )}
       {rx?.partner ? (
         <Text style={styles.extra}>
-          then {rx.partner.seconds} s · {rx.partner.label}
+          Then {rx.partner.label} for {rx.partner.seconds} s.
         </Text>
       ) : null}
-      {rx?.water ? <Text style={styles.extra}>+ a glass of water</Text> : null}
+      {rx?.water ? (
+        <Text style={styles.extra}>Drink a glass of water.</Text>
+      ) : null}
       {rx?.water || isWaterCallDrill(active.drillId) ? (
         <Text style={styles.extra}>
-          then {EYE_BREAK_SECONDS} s · eyes on something far away
+          Then look at something far away for {EYE_BREAK_SECONDS} s.
         </Text>
       ) : null}
 
@@ -466,9 +470,7 @@ export function moveCard(move: SetMove): InfoCard {
 export function cardForRow(row: DayRow): InfoCard {
   if (row.parts && row.parts.length > 0) {
     return groupCard({
-      title: row.detail?.startsWith('Round')
-        ? row.detail.split(' · ')[0]
-        : row.label,
+      title: row.detail?.match(/^Round \d+ of \d+/)?.[0] ?? row.label,
       element: row.element,
       what: 'A few small sets back to back, then a drill from another element to balance them.',
       subtitle: 'Daily Sets',

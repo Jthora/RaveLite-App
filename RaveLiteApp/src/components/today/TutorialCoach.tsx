@@ -2,8 +2,8 @@
  * The tutorial is a real chime.
  *
  * Not a slideshow, and not a tour of a screen nobody has used yet: setup
- * ends by firing a genuine chime for something any room can do, and this
- * card sits above it naming the three taps that are the whole app. The
+ * ends by firing a real chime for something any room can do, and this
+ * card sits above it naming the buttons that answer it. The
  * chime underneath is live throughout — answering it is the lesson, and
  * doing so finishes the tutorial rather than interrupting it.
  *
@@ -28,17 +28,17 @@ const LESSONS: readonly Lesson[] = [
   {
     title: 'This is a chime',
     symbol: 'time',
-    body: 'This is a real chime. It takes a few seconds, and it counts if you do it now.',
+    body: 'It takes a few seconds. It counts if you do it now.',
   },
   {
-    title: 'Three buttons',
+    title: 'The buttons',
     symbol: 'body',
-    body: 'Done logs it. +5 min moves it 5 minutes later. Skip it skips this chime.',
+    body: 'Done logs it. +5 asks again in 5 minutes. Skip lets you skip it or say it hurts.',
   },
   {
     title: 'Below the chime',
     symbol: 'idea',
-    body: 'The five tiles are your elements: tap one to open it. + Log, Session, Practice and Settings are at the bottom of this page.',
+    body: 'The five tiles are your elements. Tap one to open it. + Log, Session, Practice and Settings are at the bottom of this page.',
   },
   {
     title: 'The ⓘ button',
@@ -48,7 +48,7 @@ const LESSONS: readonly Lesson[] = [
   {
     title: "That's it",
     symbol: 'star',
-    body: 'The app adjusts to what you do. Miss a week and it gets easier. Keep up and it gets harder.',
+    body: 'Miss a week and your sets get easier. Keep up and they get harder.',
   },
 ];
 

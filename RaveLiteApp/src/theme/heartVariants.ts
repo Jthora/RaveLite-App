@@ -131,14 +131,11 @@ export const HEART_VARIANTS: Record<HeartVariantId, HeartVariantDef> = {
     description: 'A circle with a dot in the middle.',
     identity: {
       name: 'Core',
-      domain: 'Center & Cadence',
-      ethos:
-        'The center point. Schedule, reminders, presence. The hub the four orbit; the still place the rave departs from and returns to.',
+      domain: 'Focus & Routine',
       glyph: '⊙', // ⊙
       icon: 'core',
       emoji: '◉',
       accent: '#C6FF00',
-      verbDone: 'Center',
     },
   },
   heart: {
@@ -147,14 +144,11 @@ export const HEART_VARIANTS: Record<HeartVariantId, HeartVariantDef> = {
     description: 'An outline heart.',
     identity: {
       name: 'Heart',
-      domain: 'Integration & Cadence',
-      ethos:
-        'The conductor. Schedule, reminders, streaks, presence. Where the four meet and the rave begins.',
+      domain: 'Focus & Routine',
       glyph: '♡', // ♡
       icon: 'heart',
       emoji: '♦',
       accent: '#C6FF00',
-      verbDone: 'Seal',
     },
   },
   aether: {
@@ -163,14 +157,11 @@ export const HEART_VARIANTS: Record<HeartVariantId, HeartVariantDef> = {
     description: 'A six-pointed star, drawn in lines.',
     identity: {
       name: 'Æther',
-      domain: 'Spirit & Cadence',
-      ethos:
-        'The quintessence. Schedule, reminders, presence. The fifth that holds the four; the still light the rave rises from.',
+      domain: 'Focus & Routine',
       glyph: '✶', // ✶
       icon: 'star6',
       emoji: '✶',
       accent: '#C6FF00',
-      verbDone: 'Still',
     },
   },
   star: {
@@ -179,14 +170,11 @@ export const HEART_VARIANTS: Record<HeartVariantId, HeartVariantDef> = {
     description: 'A five-pointed star, drawn in lines.',
     identity: {
       name: 'Star',
-      domain: 'Aim & Cadence',
-      ethos:
-        'The guiding star. Schedule, reminders, presence. The fixed point the day steers by.',
+      domain: 'Focus & Routine',
       glyph: '☆', // ☆
       icon: 'star5',
       emoji: '☆',
       accent: '#C6FF00',
-      verbDone: 'Shine',
     },
   },
   commander: {
@@ -195,14 +183,11 @@ export const HEART_VARIANTS: Record<HeartVariantId, HeartVariantDef> = {
     description: 'A star above two chevrons.',
     identity: {
       name: 'Starcom',
-      domain: 'Command & Cadence',
-      ethos:
-        'Starcom. Schedule, reminders, presence. The call answered, the rank earned one set at a time.',
+      domain: 'Focus & Routine',
       glyph: '★', // ★
       icon: 'commander',
       emoji: '★',
       accent: '#C6FF00',
-      verbDone: 'Command',
     },
   },
 };
@@ -240,12 +225,10 @@ export function applyHeartVariant(
   const target = ELEMENTS.heart;
   target.name = identity.name;
   target.domain = identity.domain;
-  target.ethos = identity.ethos;
   target.glyph = identity.glyph;
   target.icon = identity.icon;
   target.emoji = identity.emoji;
   target.accent = identity.accent;
-  target.verbDone = identity.verbDone;
   target.color = color.color;
   target.tint = color.tint;
   target.deep = color.deep;

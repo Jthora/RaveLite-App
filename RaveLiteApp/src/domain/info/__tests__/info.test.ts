@@ -55,13 +55,13 @@ it('a track shows its ladder, where you are on it, and what rides along', () => 
   expect(card.parts?.[1].detail).toContain('You are here');
   // A number on a card without its unit says nothing.
   expect(card.parts?.[1].detail).toContain('reps');
-  expect(card.related?.[0].detail).toBe('Done after its sets · 30 sec');
+  expect(card.related?.[0].detail).toBe('30 sec, after its sets');
 });
 
 it('an attribute shows its gist and how it grows, and no astrology', () => {
   const card = infoFor({kind: 'attribute', id: 'toughness'})!;
   expect(card.title).toBe('Toughness');
-  expect(card.subtitle).toBe('Earth · holding');
+  expect(card.subtitle).toBe('Earth, Holding column');
   expect(card.what).toBe('Holding load.');
   // "Sign: Taurus" used to end this card. It changed nothing and
   // explained nothing to anyone who did not already hold the frame.
@@ -152,7 +152,7 @@ describe('a round', () => {
 
 it('a measurement says how to take it, and what it counts toward', () => {
   const card = infoFor({kind: 'metric', id: 'builtin.plank'})!;
-  expect(card.title).toBe('Plank — max hold');
+  expect(card.title).toBe('Plank, max hold');
   expect(card.what).toContain('to the second the hips drop');
   expect(card.meta).toEqual(['Logged as minutes and seconds']);
   expect(card.related?.[0]).toMatchObject({

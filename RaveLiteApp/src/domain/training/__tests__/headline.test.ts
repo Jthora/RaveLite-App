@@ -15,7 +15,7 @@ it('leads with the best run as a 3-mile grade', () => {
   ];
   const metrics = loadMetrics();
   expect(bestResultLine(entries, metrics, NOW)).toMatch(
-    /^Best run as a 3-mile time, 30 days · \S+ · \d+:\d\d$/,
+    /^Best run as a 3-mile time \(30 days\) · \S+ · \d+:\d\d$/,
   );
   expect(buildHeadline(entries, metrics, NOW)?.detail).toBe(
     'from 2-Mile Run · 17:20',
@@ -24,13 +24,13 @@ it('leads with the best run as a 3-mile grade', () => {
 
 it('falls back to the best of the most-logged kind', () => {
   const metrics = loadMetrics();
-  const plank = metrics.find(m => m.label === 'Plank — max hold')!;
+  const plank = metrics.find(m => m.label === 'Plank, max hold')!;
   const entries = [
     {id: 'a', at: NOW - DAY, kindId: plank.id, value: 90},
     {id: 'b', at: NOW - 3 * DAY, kindId: plank.id, value: 120},
   ];
   expect(bestResultLine(entries, metrics, NOW)).toBe(
-    'Best Plank — max hold, 30 days · 2:00',
+    'Best Plank, max hold (30 days) · 2:00',
   );
 });
 

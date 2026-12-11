@@ -175,15 +175,15 @@ export function PlanPanel({onPlanCommitted, scroll = true}: Props) {
         <Text
           accessibilityRole="header"
           style={[styles.eyebrow, {color: accentDim}]}>
-          ▸ PLAN
+          ▸ CHIME TIMES
           {draft.name && draft.name !== DEFAULT_PLAN.name
             ? ` · ${draft.name.toUpperCase()}`
             : ''}
         </Text>
         <Text style={styles.subtitle}>
-          {draft.windows.length} window{draft.windows.length === 1 ? '' : 's'} ·{' '}
-          {totalSlotCount(draft)} slot
-          {totalSlotCount(draft) === 1 ? '' : 's'} / day
+          {draft.windows.length} group{draft.windows.length === 1 ? '' : 's'} ·{' '}
+          {totalSlotCount(draft)} repeating chime
+          {totalSlotCount(draft) === 1 ? '' : 's'}
         </Text>
       </View>
 
@@ -201,7 +201,7 @@ export function PlanPanel({onPlanCommitted, scroll = true}: Props) {
         ))}
         {draft.windows.length === 0 && (
           <Text style={styles.emptyText}>
-            No windows. Tap + Add window below.
+            No groups. Tap + Add group below.
           </Text>
         )}
       </View>
@@ -214,7 +214,7 @@ export function PlanPanel({onPlanCommitted, scroll = true}: Props) {
           onPress={onAddWindow}
           style={styles.utilBtn}>
           <Text style={[styles.utilBtnText, {color: accentDim}]}>
-            + Add window
+            + Add group
           </Text>
         </Tap>
         <Tap
@@ -241,7 +241,7 @@ export function PlanPanel({onPlanCommitted, scroll = true}: Props) {
           onPress={onApply}
           disabled={!dirty}
           style={styles.applyBtn}>
-          <Text style={styles.applyText}>{dirty ? 'Save plan' : 'Saved'}</Text>
+          <Text style={styles.applyText}>{dirty ? 'Save' : 'Saved'}</Text>
         </Tap>
       </View>
 

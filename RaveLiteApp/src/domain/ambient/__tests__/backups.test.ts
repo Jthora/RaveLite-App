@@ -211,9 +211,9 @@ describe('round chimes', () => {
       exerciseId: 'fire.pushup-groove',
       prescription: round,
     });
-    expect(payload.title).toBe('Round 3/9 · Push-ups 5 + Dead hang 15s');
+    expect(payload.title).toBe('Push-ups 5 + Dead hang 15s');
     expect(payload.body).toMatch(
-      /^then 30 s .+ · drink a glass of water, then look at something far away for \d+ s$/,
+      /^Round 3 of 9\. Then .+ for 30 s\. Drink a glass of water\. Then look at something far away for \d+ s\.$/,
     );
     expect(prescriptionFromData(payload.data!)).toMatchObject({
       roundIndex: 3,

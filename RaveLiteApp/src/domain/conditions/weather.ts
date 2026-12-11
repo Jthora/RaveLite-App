@@ -404,7 +404,7 @@ export function drillForPlanChime(
   const warmUp = warm(drill);
   // A cold morning's note already says to warm up.
   const both =
-    note && warmUp && !/warm up/i.test(note) ? `${note}. ${warmUp}` : undefined;
+    note && warmUp && !/warm up/i.test(note) ? `${note} ${warmUp}` : undefined;
   return {drill, note: both ?? note ?? warmUp, ...withDetail};
 }
 

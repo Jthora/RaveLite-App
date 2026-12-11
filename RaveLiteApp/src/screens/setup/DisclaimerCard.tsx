@@ -31,7 +31,7 @@ export function DisclaimerCard() {
           <Text
             testID="disclaimer"
             style={[styles.title, {color: hueOf('warning')}]}>
-            Read this first
+            Safety
           </Text>
         </View>
         <Text style={styles.body}>

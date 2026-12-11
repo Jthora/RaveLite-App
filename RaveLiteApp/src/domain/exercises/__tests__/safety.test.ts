@@ -22,15 +22,15 @@ it('knows a safety line from a technique line', () => {
   for (const cue of [
     STOP_LINE,
     'Test the hang point first',
-    'Practice props only; clear space around and above you',
-    'Rise back up on both feet; stop if you feel sharp pain',
-    'Use a quiet street or a painted line; watch for traffic',
+    'Use a practice prop, not a fire prop. Clear space around and above you',
+    'Rise back up on both feet. Stop if you feel sharp pain',
+    'Use a quiet street or a painted line and watch for traffic',
   ]) {
     expect(isSafetyCue(cue)).toBe(true);
   }
   for (const cue of [
     'Stop the clock when your hips drop or rise',
-    'Stop it flat again on the same side; keep each stop level and steady',
+    'Stop it flat again on the same side. Keep each stop level and steady',
     'Use sharp shapes on accents and liquid on smooth parts',
   ]) {
     expect(isSafetyCue(cue)).toBe(false);

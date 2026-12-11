@@ -7,8 +7,8 @@
  *
  * Layout:
  *   ┌─ Element row  (5 pills, one is active)
- *   ├─ Cadence     (preset chips for everyMinutes)
- *   ├─ Max length  (preset chips for maxSeconds + "free")
+ *   ├─ How often   (preset chips for everyMinutes)
+ *   ├─ Max length  (preset chips for maxSeconds + "any")
  *   ├─ Filter tags (expandable; toggle pills for Target values)
  *   └─ Footer      [Delete] [Cancel] [Save]
  */
@@ -107,7 +107,7 @@ export function SlotEditor({slot, isNew, onSave, onDelete, onCancel}: Props) {
   const summary = useMemo(
     () =>
       `Every ${draft.everyMinutes}m · ${
-        draft.maxSeconds ? `≤${draft.maxSeconds}s` : 'free length'
+        draft.maxSeconds ? `≤${draft.maxSeconds}s` : 'any length'
       }${
         tagsCount > 0 ? ` · ${tagsCount} tag${tagsCount === 1 ? '' : 's'}` : ''
       }`,
@@ -123,7 +123,7 @@ export function SlotEditor({slot, isNew, onSave, onDelete, onCancel}: Props) {
       <Text
         accessibilityRole="header"
         style={[styles.eyebrow, {color: accentDim}]}>
-        ▸ {isNew ? 'NEW SLOT' : 'EDIT SLOT'}
+        ▸ {isNew ? 'NEW CHIME' : 'EDIT CHIME'}
       </Text>
       <Text style={styles.summary}>{summary}</Text>
 
@@ -157,7 +157,7 @@ export function SlotEditor({slot, isNew, onSave, onDelete, onCancel}: Props) {
       </Section>
 
       {/* Every N minutes */}
-      <Section label="Cadence">
+      <Section label="How often">
         <View style={styles.row}>
           {EVERY_MIN_PRESETS.map(m => {
             const active = draft.everyMinutes === m;
@@ -189,7 +189,7 @@ export function SlotEditor({slot, isNew, onSave, onDelete, onCancel}: Props) {
         <View style={styles.row}>
           {MAX_SEC_PRESETS.map(sec => {
             const active = (draft.maxSeconds ?? null) === sec;
-            const label = sec === null ? 'free' : `${sec}s`;
+            const label = sec === null ? 'any' : `${sec}s`;
             return (
               <Tap
                 key={label}
@@ -252,7 +252,7 @@ export function SlotEditor({slot, isNew, onSave, onDelete, onCancel}: Props) {
                         fontSize: 11,
                       },
                     ]}>
-                    {tag}
+                    {targetName(tag)}
                   </Text>
                 </Tap>
               );
@@ -261,7 +261,7 @@ export function SlotEditor({slot, isNew, onSave, onDelete, onCancel}: Props) {
         )}
         {tagsExpanded && (
           <Text style={styles.helper}>
-            This slot only chimes for exercises that have every selected tag.
+            This chime only picks drills that have every selected tag.
           </Text>
         )}
       </Section>

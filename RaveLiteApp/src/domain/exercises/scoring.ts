@@ -171,8 +171,8 @@ const varietyPressure: Scorer = (ex, ctx) => {
 /** The morning block is over by then; sweat after it means a wet shirt. */
 const MORNING_BLOCK_ENDS_HOUR = 8;
 
-/** Laundry is limited: after the morning block, sweaty drills sink below
- *  anything dry. */
+/** After the morning block, sweaty drills sink below anything dry, so a
+ *  shirt stays dry through the day. */
 const dryAfterMorning: Scorer = (ex, ctx) =>
   ctx.hour >= MORNING_BLOCK_ENDS_HOUR && isSweaty(ex) ? -6 : 0;
 

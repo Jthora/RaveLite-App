@@ -50,7 +50,7 @@ const TRACK_ATTRS: Record<TrackId, Pair> = {
   stillness: ['focus'],
   pelvis: ['strength', 'mobility'],
   kicks: ['mobility', 'agility'],
-  flow: ['balance', 'dexterity'],
+  flow: ['balance'],
 };
 
 /** Drills whose tags would land them in the wrong seat. */

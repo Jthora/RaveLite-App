@@ -44,7 +44,7 @@ const SHARP_IDS: ReadonlySet<string> = new Set([
 ]);
 
 export const WARM_UP_NOTE =
-  'Warm up for 5 min first: march, leg swings, arm circles';
+  'Warm up for 5 min first: march, leg swings, arm circles.';
 
 export function needsWarmUp(drill: Exercise): boolean {
   if (drill.cues?.some(cue => /^warm up/i.test(cue))) {

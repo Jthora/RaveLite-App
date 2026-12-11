@@ -17,8 +17,8 @@ import {ELEMENTS} from '../../theme/elements';
 import {palette, radius, spacing, type as t} from '../../theme';
 
 const LABEL: Record<Sex, string> = {
-  male: "Men's charts",
-  female: "Women's charts",
+  male: "Men's score charts",
+  female: "Women's score charts",
 };
 
 export function TablePicker({onPick}: {onPick?: () => void}) {
@@ -28,7 +28,7 @@ export function TablePicker({onPick}: {onPick?: () => void}) {
   return (
     <View testID="table-picker" style={styles.root}>
       {table === undefined ? (
-        <Text style={styles.ask}>Which charts grade your tests?</Text>
+        <Text style={styles.ask}>Which score charts grade your tests?</Text>
       ) : null}
       <View style={styles.row}>
         {(['male', 'female'] as const).map(sex => {
@@ -55,7 +55,7 @@ export function TablePicker({onPick}: {onPick?: () => void}) {
         })}
       </View>
       <Text style={styles.note}>
-        {`The app has the charts for ages ${AGE_GROUP} only.`}
+        {`The app has the score charts for ages ${AGE_GROUP} only.`}
       </Text>
     </View>
   );

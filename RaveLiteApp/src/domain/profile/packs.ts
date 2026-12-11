@@ -203,8 +203,7 @@ export const PACKS: readonly Pack[] = [
   {
     id: 'looks',
     name: 'Face and skin',
-    detail:
-      'Puffiness and the face. Short, and honest about what it can and cannot do.',
+    detail: 'Drills for a puffy face and neck, and for water retention.',
     groups: [
       {
         title: 'Face and neck',
@@ -221,7 +220,7 @@ export const PACKS: readonly Pack[] = [
       {
         // It is not fat, it is fluid: a pound of fat is three and a half
         // thousand calories, a pound of water is a salty dinner.
-        title: 'Fluid, not fat',
+        title: 'Water retention',
         ids: [
           'water.calf-pumps',
           'water.legs-up-pump',
@@ -262,7 +261,8 @@ export const PACKS: readonly Pack[] = [
   {
     id: 'military-tests',
     name: 'Military tests',
-    detail: 'USAF, USSF and USMC fitness tests, scored on the official tables.',
+    detail:
+      'Air Force, Space Force and Marine fitness tests, graded on unofficial copies of their score charts.',
     groups: [],
     extras: [
       'fire.pushups',

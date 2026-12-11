@@ -78,7 +78,7 @@ export function PlanRibbon({plan, height = RIBBON_HEIGHT}: Props) {
           </SvgText>
         ))}
       </Svg>
-      <Text style={styles.legend}>24h coverage</Text>
+      <Text style={styles.legend}>Midnight to midnight</Text>
     </View>
   );
 }

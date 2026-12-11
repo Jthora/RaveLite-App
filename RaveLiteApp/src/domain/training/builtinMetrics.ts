@@ -6,7 +6,7 @@ import {METERS_PER_MILE as MI} from '../../lib/constants';
  * use and add custom kinds on top. Ids are stable so old entries keep
  * resolving across versions — relabel freely, never re-id.
  *
- * Tied to the operator's whiteboard (B+ @ 21:00 for 3 mi) and the
+ * Tied to the 3-mile grade table (B+ @ 21:00 for 3 mi) and the
  * USMC "Perfect" reference (3 mi ≤ 18 min, 100 crunches/2 min, 20
  * pullups, 3 min plank stretch goal).
  *
@@ -58,7 +58,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.pushups-amrap',
-    label: 'Pushups — max set',
+    label: 'Push-ups, max set',
     category: 'reps',
     unit: 'reps',
     inputMode: 'integer',
@@ -67,7 +67,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.pushups-2min',
-    label: 'Pushups — 2 min',
+    label: 'Push-ups, 2 min',
     category: 'reps',
     unit: 'reps',
     inputMode: 'integer',
@@ -76,7 +76,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.pushups-1min',
-    label: 'Pushups — 1 min',
+    label: 'Push-ups, 1 min',
     category: 'reps',
     unit: 'reps',
     inputMode: 'integer',
@@ -86,7 +86,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.situps-2min',
-    label: 'Sit-ups — 2 min',
+    label: 'Sit-ups, 2 min',
     category: 'reps',
     unit: 'reps',
     inputMode: 'integer',
@@ -95,7 +95,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.situps-1min',
-    label: 'Sit-ups — 1 min',
+    label: 'Sit-ups, 1 min',
     category: 'reps',
     unit: 'reps',
     inputMode: 'integer',
@@ -105,7 +105,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.pullups-amrap',
-    label: 'Pull-ups — max set',
+    label: 'Pull-ups, max set',
     category: 'reps',
     unit: 'reps',
     inputMode: 'integer',
@@ -115,7 +115,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.burpees-2min',
-    label: 'Burpees — 2 min',
+    label: 'Burpees, 2 min',
     category: 'reps',
     unit: 'reps',
     inputMode: 'integer',
@@ -125,7 +125,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.cft-mtc',
-    label: 'Movement to contact — 880 yd',
+    label: 'Movement to contact, 880 yd',
     category: 'run',
     unit: 'seconds',
     inputMode: 'mmss',
@@ -136,7 +136,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.cft-acl',
-    label: 'Ammo-can lifts — 2 min (30 lb bricks)',
+    label: 'Ammo-can lifts, 2 min (30 lb bricks)',
     category: 'reps',
     unit: 'reps',
     inputMode: 'integer',
@@ -160,28 +160,28 @@ export const BUILTIN_METRICS: MetricKind[] = [
   // ─── AIR — breath, cadence, lightness ────────────────────────────
   {
     id: 'builtin.breath-hold',
-    label: 'Breath hold — max',
+    label: 'Breath hold, max',
     category: 'hold',
     unit: 'seconds',
     inputMode: 'mmss',
     builtIn: true,
     element: 'air',
     notes:
-      'Sit and relax. Breathe normally, inhale, then hold while it stays calm. Never do this in water or while driving.',
+      'Sit and relax. After a normal breath in, hold until the first strong urge to breathe. Never in water or while driving, and never pushed to dizziness.',
   },
   {
     id: 'builtin.exhale-hold',
-    label: 'Exhale hold — max',
+    label: 'Exhale hold, max',
     category: 'hold',
     unit: 'seconds',
     inputMode: 'mmss',
     builtIn: true,
     element: 'air',
-    notes: 'Sit, breathe out fully, then hold. Measures CO2 tolerance.',
+    notes: 'Sit, breathe all the way out, then hold.',
   },
   {
     id: 'builtin.box-breath-2min',
-    label: 'Box breaths — 2 min',
+    label: 'Box breaths, 2 min',
     category: 'reps',
     unit: 'reps',
     inputMode: 'integer',
@@ -191,13 +191,14 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.skipping-2min',
-    label: 'Shadow-rope skips — 2 min',
+    label: 'Shadow-rope skips, 2 min',
     category: 'reps',
     unit: 'reps',
     inputMode: 'integer',
     builtIn: true,
     element: 'air',
-    notes: 'No rope needed. One hop per turn of the imaginary rope.',
+    notes:
+      'No rope. Hop as if skipping for 2 minutes, one hop per turn. Count the hops.',
   },
 
   // ─── EARTH — core, legs, holds, hangs, brick carries ─────────────
@@ -206,7 +207,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   // with them.
   {
     id: 'builtin.crunches-2min',
-    label: 'Crunches — 2 min',
+    label: 'Crunches, 2 min',
     category: 'reps',
     unit: 'reps',
     inputMode: 'integer',
@@ -215,28 +216,28 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.leg-hipup',
-    label: 'Lying Leg-up + Hip-up',
+    label: 'Lying leg-up and hip-up',
     category: 'reps',
     unit: 'reps',
     inputMode: 'integer',
     builtIn: true,
     element: 'earth',
     notes:
-      'Safe for your back. Keep legs straight, lift them to vertical, then push your hips up. Keep your lower back on the floor.',
+      'Lie on your back. Keep your lower back on the floor and lift straight legs to vertical. Then lift your hips off the floor. Count clean reps.',
   },
   {
     id: 'builtin.side-ups-amrap',
-    label: 'Side-ups — max set (weaker side)',
+    label: 'Side-ups, max set (weaker side)',
     category: 'reps',
     unit: 'reps',
     inputMode: 'integer',
     builtIn: true,
     element: 'earth',
-    notes: 'Do both sides; log the lower count.',
+    notes: 'Side-ups to failure on both sides. Log the lower count.',
   },
   {
     id: 'builtin.squats-amrap',
-    label: 'Squats — max set',
+    label: 'Squats, max set',
     category: 'reps',
     unit: 'reps',
     inputMode: 'integer',
@@ -245,7 +246,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.plank',
-    label: 'Plank — max hold',
+    label: 'Plank, max hold',
     category: 'hold',
     unit: 'seconds',
     inputMode: 'mmss',
@@ -254,7 +255,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.side-plank',
-    label: 'Side plank — max hold (weaker side)',
+    label: 'Side plank, max hold (weaker side)',
     category: 'hold',
     unit: 'seconds',
     inputMode: 'mmss',
@@ -263,17 +264,18 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.deadhang',
-    label: 'Dead hang — max',
+    label: 'Dead hang, max',
     category: 'hold',
     unit: 'seconds',
     inputMode: 'mmss',
     builtIn: true,
     element: 'earth',
-    notes: 'Passive hang, shoulders relaxed. Test the hang point first.',
+    notes:
+      'Hang from your hang point with straight arms and relaxed shoulders until the grip goes. Test the hang point first.',
   },
   {
     id: 'builtin.wall-sit',
-    label: 'Wall sit — max',
+    label: 'Wall sit, max',
     category: 'hold',
     unit: 'seconds',
     inputMode: 'mmss',
@@ -282,7 +284,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.farmer-carry',
-    label: 'Brick farmer walk — distance',
+    label: 'Brick farmer walk, distance',
     category: 'custom',
     unit: 'meters',
     inputMode: 'decimal',
@@ -292,7 +294,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.weighted-carry-time',
-    label: 'Brick carry — duration',
+    label: 'Brick carry, duration',
     category: 'hold',
     unit: 'seconds',
     inputMode: 'mmss',
@@ -301,7 +303,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.balance-hold',
-    label: 'Single-leg balance — max',
+    label: 'Single-leg balance, max',
     category: 'hold',
     unit: 'seconds',
     inputMode: 'mmss',
@@ -313,7 +315,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   // ─── CORE — focus ────────────────────────────────────────────────
   {
     id: 'builtin.still-sit',
-    label: 'Still sit — max',
+    label: 'Still sit, max',
     category: 'hold',
     unit: 'seconds',
     inputMode: 'mmss',
@@ -325,7 +327,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   // ─── WATER — flow, fascia, joint glide ───────────────────────────
   {
     id: 'builtin.flow-no-drop',
-    label: 'Staff flow — no-drop time',
+    label: 'Staff flow, no-drop time',
     category: 'hold',
     unit: 'seconds',
     inputMode: 'mmss',
@@ -335,18 +337,18 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.flow-hold',
-    label: 'Fascia hold — max',
+    label: 'Mobility hold, max',
     category: 'hold',
     unit: 'seconds',
     inputMode: 'mmss',
     builtIn: true,
     element: 'water',
     notes:
-      'Hold one deep mobility position. Stop when muscles tense on their own.',
+      'Hold one deep mobility position. Stop when the muscles tense on their own.',
   },
   {
     id: 'builtin.deep-squat-hold',
-    label: 'Deep squat hold — max',
+    label: 'Deep squat hold, max',
     category: 'hold',
     unit: 'seconds',
     inputMode: 'mmss',
@@ -356,7 +358,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.shoulder-cars',
-    label: 'Shoulder CARs — reps',
+    label: 'Shoulder CARs, reps',
     category: 'reps',
     unit: 'reps',
     inputMode: 'integer',
@@ -366,7 +368,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
   },
   {
     id: 'builtin.hip-cars',
-    label: 'Hip CARs — reps',
+    label: 'Hip CARs, reps',
     category: 'reps',
     unit: 'reps',
     inputMode: 'integer',
@@ -456,7 +458,7 @@ export const BUILTIN_METRICS: MetricKind[] = [
     builtIn: true,
     element: 'earth',
     notes:
-      'Measure around the navel, relaxed, after a normal breath out. Same time of day, before eating. Day to day this moves with fluid, not fat — read the fortnight, not the morning. Goals shows it as waist-to-height.',
+      'Measure around the navel, relaxed, after a normal breath out. Keep the tape snug but not pressing in. Measure at the same time of day, before eating. It changes day to day with water, so compare the two-week trend. Goals shows it as waist-to-height.',
   },
 ];
 

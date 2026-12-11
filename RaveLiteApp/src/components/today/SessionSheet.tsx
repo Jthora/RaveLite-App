@@ -145,8 +145,9 @@ export function SessionSheet({
               <Text style={styles.primaryText}>Start</Text>
             </Tap>
             <Text style={styles.caption}>
-              Play videos on another device. RaveLite keeps the time. Sessions
-              under {MIN_SESSION_SECONDS / 60} minute are not logged.
+              RaveLite times the session. If you follow a video, play it on
+              another device. Sessions under {MIN_SESSION_SECONDS / 60} minute
+              are not logged.
             </Text>
           </View>
         )}

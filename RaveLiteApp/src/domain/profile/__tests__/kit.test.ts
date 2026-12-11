@@ -150,7 +150,7 @@ describe('a program for a room that is not the author', () => {
     // It stands in at the *same step of the ladder*, so a room without a
     // bar gets the substitute for porch pull-ups — which is where the
     // program starts because that is where its author stands. Starting
-    // rungs that suit the person arrive with setup (see docs/public-beta.md).
+    // rungs that suit the person arrive with setup (docs/architecture.md#starting-point).
     expect(pull?.label).toBe('Feet-up towel rows');
     expect(pull?.exerciseId).toBe('fire.feet-up-towel-row');
     // Stepping down the ladder gives the easier stand-ins.

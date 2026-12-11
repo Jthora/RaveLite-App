@@ -12,10 +12,7 @@ import {ElementId} from '../../theme/elements';
  * Slice 1 (this file) defines the data shape and the active-hours
  * model. The state machine that drives transitions lands in Slice 2.
  *
- * See:
- *  - `docs/always-on-screen/initial-development/03-architecture/data-model.md`
- *  - `docs/always-on-screen/initial-development/01-requirements/active-hours.md`
- *  - `docs/always-on-screen/initial-development/01-requirements/interaction-states.md`
+ * See docs/architecture.md: The chime lifecycle, My day, Records.
  */
 
 import {SuppressionReason} from '../journal/types';
@@ -80,7 +77,7 @@ export interface ActiveHours {
 }
 
 /**
- * Default "My day": 05:00–21:00 (the operator winds down at 21:00), all 7 days. The one window for chimes,
+ * Default "My day": 05:00–21:00, all 7 days. The one window for chimes,
  * for spreading Daily Sets rounds, and for when the screen dims at night.
  */
 export const DEFAULT_ACTIVE_HOURS: ActiveHours = {

@@ -55,7 +55,7 @@ export function describe(error: unknown): {what: string; stack?: string} {
   try {
     return {what: clip(JSON.stringify(error) ?? String(error), 200)};
   } catch {
-    return {what: 'an error that could not be described'};
+    return {what: 'Unknown error with no readable message'};
   }
 }
 

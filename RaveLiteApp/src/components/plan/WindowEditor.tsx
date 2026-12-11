@@ -122,15 +122,15 @@ export function WindowEditor({
       <Text
         accessibilityRole="header"
         style={[styles.eyebrow, {color: accentDim}]}>
-        ▸ {isNew ? 'NEW WINDOW' : 'EDIT WINDOW'}
+        ▸ {isNew ? 'NEW GROUP' : 'EDIT GROUP'}
       </Text>
 
       {/* Label */}
-      <Section label="Label">
+      <Section label="Name">
         <TextInput
           value={draft.label}
           onChangeText={setLabel}
-          placeholder="Window name"
+          placeholder="Group name"
           placeholderTextColor={palette.textFaint}
           style={[styles.input, {borderColor: palette.border}]}
         />
@@ -157,7 +157,7 @@ export function WindowEditor({
 
       {/* Slots */}
       <Section
-        label={`Slots (${draft.slots.length})`}
+        label={`Chimes (${draft.slots.length})`}
         right={
           <Tap
             variant="plain"
@@ -174,9 +174,7 @@ export function WindowEditor({
           />
         ))}
         {draft.slots.length === 0 && (
-          <Text style={styles.emptyText}>
-            No slots. Tap + add to schedule one.
-          </Text>
+          <Text style={styles.emptyText}>No chimes. Tap + add to add one.</Text>
         )}
       </Section>
 
@@ -198,9 +196,9 @@ export function WindowEditor({
             {draft.exclusive && <Text style={styles.checkMark}>✓</Text>}
           </View>
           <View style={{flex: 1}}>
-            <Text style={styles.checkLabel}>Exclusive window</Text>
+            <Text style={styles.checkLabel}>Only this group</Text>
             <Text style={styles.checkHelp}>
-              While this window is active, other windows send no chimes.
+              During these hours, other groups send no chimes.
             </Text>
           </View>
         </Tap>
@@ -258,7 +256,11 @@ function SlotRow({slot, onPress}: SlotRowProps) {
       <Text style={styles.slotMeta}>
         every {slot.everyMinutes}m
         {slot.maxSeconds ? ` · ≤${slot.maxSeconds}s` : ''}
-        {slot.requiredTags?.length ? ` · ${slot.requiredTags.length} tag` : ''}
+        {slot.requiredTags?.length
+          ? ` · ${slot.requiredTags.length} tag${
+              slot.requiredTags.length === 1 ? '' : 's'
+            }`
+          : ''}
       </Text>
       <Text style={[styles.chevron, {color: c}]}>›</Text>
     </Tap>

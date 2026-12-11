@@ -68,9 +68,9 @@ it('describes the program somebody is actually on', () => {
   applyArchetype('monk');
   __resetProfileCache();
   const program = find('Program').value;
-  expect(program).toContain('monk');
-  expect(program).toContain('office');
-  expect(program).toContain('1 packs');
+  expect(program).toContain('The Monk');
+  expect(program).toContain('In an office');
+  expect(program).toContain('1 pack');
 });
 
 it('notices a place once there is one', () => {

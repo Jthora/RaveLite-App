@@ -52,7 +52,7 @@ it('adds what only the native module knows', async () => {
   expect(deviceLine(facts)).toBe(
     'Xiaomi 2312CRNCCL · Android 16 (API 36) · MIUI/HyperOS V140 (V816.0.5.0.WGRMIXM) · armeabi-v7a · low-RAM device',
   );
-  expect(standbyLine(facts)).toEqual({value: 'active', concern: false});
+  expect(standbyLine(facts)).toEqual({value: 'normal', concern: false});
 });
 
 it('says plainly when the phone will not let chimes fire', async () => {
@@ -69,7 +69,7 @@ it('says plainly when the phone will not let chimes fire', async () => {
     .spyOn(native, 'getDeviceInfo')
     .mockResolvedValue(phone({backgroundRestricted: true}));
   expect(standbyLine(await loadDeviceFacts())).toEqual({
-    value: 'background restricted — chimes will not fire',
+    value: 'restricted by battery settings, so chimes will not sound',
     concern: true,
   });
 });
@@ -92,5 +92,5 @@ it('carries the phone into the report a tester pastes', async () => {
   const text = diagnosticsText();
   expect(text).toContain('Phone: motorola moto g54 · Android 14 (API 34)');
   expect(text).toContain('Screen: ');
-  expect(text).toContain('Background: working set');
+  expect(text).toContain('Background: normal');
 });

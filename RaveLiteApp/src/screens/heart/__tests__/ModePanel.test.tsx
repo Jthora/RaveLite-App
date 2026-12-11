@@ -34,7 +34,7 @@ it('asks where, says when to see someone, and offers a neck', () => {
   expect(panel.text()).toContain(SEE_SOMEONE);
   panel.press('region-neck');
   expect(loadInjured()).toBe('neck');
-  expect(panel.text()).toContain('Hurt · neck');
+  expect(panel.text()).toContain('Hurt neck');
 });
 
 it('lets a day off sit on top of an injury, and ends each on its own', () => {

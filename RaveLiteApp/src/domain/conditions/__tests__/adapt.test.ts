@@ -73,7 +73,7 @@ describe('adaptDrill', () => {
     expect(out.swapped).toBe(true);
     expect(out.drill.element).toBe('fire');
     expect(out.drill.targets).toContain('Conditioning');
-    expect(out.note).toBe(`Rain 80% — ${out.drill.name} inside instead`);
+    expect(out.note).toBe(`Rain 80%. Do ${out.drill.name} inside instead.`);
 
     const flow = adaptDrill(staff, wet, prefs, seed);
     expect(flow.swapped).toBe(true);
@@ -85,7 +85,7 @@ describe('adaptDrill', () => {
     const wet = {...clear, rain: true, rainChance: 80};
     expect(adaptDrill(stretch, wet, prefs, seed)).toEqual({
       drill: stretch,
-      note: 'Rain 80% — do it inside',
+      note: 'Rain 80%. Do it inside.',
       swapped: false,
     });
     const hang = drill('earth.porch-dead-hang');
@@ -104,11 +104,11 @@ describe('adaptDrill', () => {
     const out = adaptDrill(run, dark, prefs, seed);
     expect(out.swapped).toBe(true);
     expect(out.note).toBe(
-      `Dark till 06:12 — ${out.drill.name} inside; run after first light`,
+      `Dark till 06:12. Do ${out.drill.name} inside. Run after first light.`,
     );
     expect(adaptDrill(run, dark, {...prefs, runInDark: true}, seed)).toEqual({
       drill: run,
-      note: 'Dark till 06:12 — headlamp and reflective gear',
+      note: 'Dark till 06:12. Wear a headlamp and reflective gear.',
       swapped: false,
     });
     expect(adaptDrill(staff, dark, prefs, seed).note).toBeUndefined();
@@ -117,10 +117,10 @@ describe('adaptDrill', () => {
   it('bugs: static work goes inside, the run stays out with repellent', () => {
     const buggy = {...clear, bugs: 'high' as const};
     expect(adaptDrill(stretch, buggy, prefs, seed).note).toBe(
-      'Bugs likely — do it inside',
+      'Bugs likely. Do it inside.',
     );
     expect(adaptDrill(run, buggy, prefs, seed).note).toBe(
-      'Bugs likely — repellent first',
+      'Bugs likely. Put on repellent first.',
     );
     expect(
       adaptDrill(stretch, buggy, {...prefs, bugsMoveInside: false}, seed).note,
@@ -130,10 +130,10 @@ describe('adaptDrill', () => {
   it('heat: easy pace in caution, indoors in danger; cold and ice', () => {
     const warm = {...clear, heat: 'caution' as const, feelsC: 34};
     expect(adaptDrill(run, warm, prefs, seed).note).toBe(
-      'Feels 34° — easy pace, drink first',
+      'Feels 34°. Keep an easy pace and drink first.',
     );
     expect(adaptDrill(run, warm, {...prefs, units: 'F'}, seed).note).toBe(
-      'Feels 93° — easy pace, drink first',
+      'Feels 93°. Keep an easy pace and drink first.',
     );
     const hot = adaptDrill(
       run,
@@ -142,13 +142,13 @@ describe('adaptDrill', () => {
       seed,
     );
     expect(hot.swapped).toBe(true);
-    expect(hot.note).toMatch(/^Feels 40° — .+ inside instead$/);
+    expect(hot.note).toMatch(/^Feels 40°\. Do .+ inside instead\.$/);
     expect(
       adaptDrill(run, {...clear, cold: true, feelsC: -3}, prefs, seed).note,
-    ).toBe('Feels -3° — warm up inside first');
+    ).toBe('Feels -3°. Warm up inside first.');
     const icy = adaptDrill(run, {...clear, cold: true, icy: true}, prefs, seed);
     expect(icy.swapped).toBe(true);
-    expect(icy.note).toMatch(/^Icy out — /);
+    expect(icy.note).toMatch(/^Icy out\. /);
   });
 
   it('the same chime always gets the same stand-in', () => {
@@ -167,7 +167,7 @@ describe('training in the rain, by choice', () => {
     const out = adaptDrill(run, wet, runs, seed);
     expect(out.drill.id).toBe(run.id);
     expect(out.note).toBe(
-      'Rain 80% — take shorter strides, wear something bright',
+      'Rain 80%. Take shorter strides and wear something bright.',
     );
     expect(adaptDrill(staff, wet, runs, seed).drill.id).not.toBe(staff.id);
   });
@@ -177,7 +177,7 @@ describe('training in the rain, by choice', () => {
     expect(adaptDrill(run, wet, train, seed).drill.id).toBe(run.id);
     const flow = adaptDrill(staff, wet, train, seed);
     expect(flow.drill.id).toBe(staff.id);
-    expect(flow.note).toContain('watch your footing');
+    expect(flow.note).toContain('Watch your footing');
   });
 
   it('thunder sends everybody in, whatever they chose', () => {
@@ -185,7 +185,7 @@ describe('training in the rain, by choice', () => {
     const storm = {...wet, storm: true};
     const out = adaptDrill(run, storm, train, seed);
     expect(out.drill.id).not.toBe(run.id);
-    expect(out.note).toMatch(/^Thunder — /);
+    expect(out.note).toMatch(/^Thunder\. /);
   });
 
   it('still waits for light on a dark wet morning, unless you run in the dark', () => {

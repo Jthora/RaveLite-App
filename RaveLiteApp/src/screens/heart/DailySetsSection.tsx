@@ -182,7 +182,7 @@ export function DailySetsSection({
           accessibilityRole="header"
           style={[styles.eyebrow, {color: accent}]}>
           ▸ WEEK {week} ·{' '}
-          {phase === 'deload' ? 'EASY WEEK + MAX TESTS' : 'BUILD'}
+          {phase === 'deload' ? 'EASY WEEK + MAX TESTS' : 'NORMAL WEEK'}
         </Text>
         <Text style={styles.subtitle}>
           {setsDone} of {setsTotal} sets · chimes {formatClockHHMM(myDay.start)}
@@ -256,7 +256,7 @@ export function DailySetsSection({
       <WeekFocus days={focusDays} />
 
       <Text accessibilityRole="header" style={styles.section}>
-        Tracks
+        All tracks
       </Text>
       {TRACKS.map(tr => {
         const state = program.tracks[tr.id];
@@ -570,15 +570,15 @@ export function reviewLine(review: TrackReview): string {
     case 'new':
       return `Starting at ${sets}. Do ${upAt} or more for a week to add a set.`;
     case 'up':
-      return `Up to ${sets}: ${pct} of last week's sets done.`;
+      return `Up to ${sets}. You did ${pct} of last week's sets.`;
     case 'down':
-      return `Down to ${sets}: ${pct} of last week's sets done. Do ${upAt} for a week to add one back.`;
+      return `Down to ${sets}. You did ${pct} of last week's sets. Do ${upAt} for a week to add one back.`;
     case 'top':
-      return `At the maximum: ${sets}. A new max test makes each set bigger.`;
+      return `${sets} is the most for this track. A new max test makes each set bigger.`;
     case 'rebuild':
       return `Back from a break at ${sets}. One more set every 3 good days.`;
     case 'deload':
-      return 'Easy week: lighter sets on purpose. They go back up after it.';
+      return 'Easy week. Sets are lighter this week, then go back up.';
     case 'paused':
       return `Held at ${sets} while a mode is on. These days don't count.`;
     case 'hold':
@@ -586,8 +586,8 @@ export function reviewLine(review: TrackReview): string {
         return `Holding at ${sets} until there are a few days of results.`;
       }
       return review.ratio >= UP_AT
-        ? `Holding at ${sets}: ${pct} last week. A set is added a week after the last increase.`
-        : `Holding at ${sets}: ${pct} of last week's sets done. Do ${upAt} to add a set.`;
+        ? `Holding at ${sets}. You did ${pct} last week. A set is added a week after the last increase.`
+        : `Holding at ${sets}. You did ${pct} of last week's sets. Do ${upAt} to add a set.`;
   }
 }
 

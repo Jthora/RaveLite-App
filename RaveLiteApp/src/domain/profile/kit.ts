@@ -293,7 +293,7 @@ export const KIT_NOTES: Readonly<Partial<Record<KitItem, string>>> = {
   frame: 'Monkey bars and parallel bars.',
   mirror: 'Full-length, or big enough to see yourself move in.',
   jugs: 'Full ones, with handles. About 4 kg (9 lb) each.',
-  bricks: 'Or books in a backpack — anything heavy you can carry.',
+  bricks: 'Or books in a backpack. Anything heavy you can carry.',
   gloves: 'LED gloves. Gloving needs no room, so you can do it at a desk.',
   staff: 'Any staff you spin: a bo, a contact staff, a light-up staff.',
 };

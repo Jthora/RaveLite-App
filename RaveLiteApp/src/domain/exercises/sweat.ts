@@ -2,8 +2,8 @@ import {moveForExercise, type MoveId} from './moves';
 import type {Exercise} from './types';
 
 /**
- * Sweat — which drills soak a shirt. Laundry is limited, so these belong
- * in the morning block, before the shower; Daily Sets rounds and daytime
+ * Sweat — which drills soak a shirt. These belong in the morning block,
+ * before the shower; Daily Sets rounds and daytime
  * suggestions stay dry.
  */
 

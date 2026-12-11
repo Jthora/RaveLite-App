@@ -17,6 +17,7 @@ import {
   STARTING_POINTS,
   type StartingPoint,
 } from '../../domain/profile/starting';
+import {DOWN_BELOW, UP_AT} from '../../domain/program/adapt';
 import {loadStarting} from '../../domain/profile/repository';
 import {chooseStarting} from '../../domain/profile/setup';
 import {Symbol, hueOf, type SymbolName} from '../../components/icons/Symbol';
@@ -47,12 +48,11 @@ export function StartingPanel() {
 
   return (
     <View style={styles.root}>
-      <Text accessibilityRole="header" style={styles.eyebrow}>
-        WHERE YOU'RE STARTING
-      </Text>
       <Text style={styles.caption}>
         This only sets your first numbers. After that, the app adjusts to what
-        you do. A wrong pick costs about a week.
+        you do. If you do {Math.round(UP_AT * 100)}% of a week's sets, it adds
+        one set a day. If you do under {Math.round(DOWN_BELOW * 100)}%, it takes
+        one away.
       </Text>
       {STARTING_POINTS.map(option => {
         const on = chosen === option.id;
@@ -97,7 +97,7 @@ export function StartingPanel() {
       {settled ? (
         <Text testID="starting-settled" style={styles.caption}>
           You have already logged training, so your numbers now come from that.
-          Take a max test to set one exactly.
+          Take a max test to change one.
         </Text>
       ) : null}
     </View>
@@ -108,11 +108,6 @@ const styles = StyleSheet.create({
   root: {
     gap: spacing.sm,
     marginTop: spacing.lg,
-  },
-  eyebrow: {
-    ...t.caption,
-    color: palette.textDim,
-    letterSpacing: 1.5,
   },
   caption: {
     ...t.caption,

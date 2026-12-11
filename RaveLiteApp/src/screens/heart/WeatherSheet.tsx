@@ -355,7 +355,7 @@ export function WeatherPanel() {
         />
         <Toggle
           title="Move outdoor work inside when buggy"
-          detail="Stretches and balance move inside. Runs and staff flow stay out: use repellent."
+          detail="Stretches and balance move inside. Runs and staff flow stay outside, so use repellent."
           on={prefs.bugsMoveInside}
           onPress={() =>
             setWeatherPrefs({bugsMoveInside: !prefs.bugsMoveInside})
@@ -366,8 +366,8 @@ export function WeatherPanel() {
           title="Central air"
           detail={
             prefs.airConditioned
-              ? 'On: hot days add water only for time spent outside.'
-              : 'Off: hot days add water all day. The house is hot too.'
+              ? 'Hot days add water only for time spent outside.'
+              : 'Hot days add water all day, because the house is hot too.'
           }
           on={prefs.airConditioned}
           onPress={() =>
@@ -407,8 +407,8 @@ export function WeatherPanel() {
           title="Run in the dark"
           detail={
             prefs.runInDark
-              ? 'On: dark runs stay, with a headlamp and reflective gear reminder.'
-              : 'Off: runs before first light become indoor Fire work.'
+              ? 'Dark runs stay, with a note to wear a headlamp and reflective gear.'
+              : 'Runs before first light become indoor Fire work.'
           }
           on={prefs.runInDark}
           onPress={() => setWeatherPrefs({runInDark: !prefs.runInDark})}
@@ -429,10 +429,11 @@ export function WeatherPanel() {
         Thunder, ice and dangerous heat always move outdoor work inside, or swap
         it for indoor drills that fit your indoor places. Rain does too, unless
         you choose to train in it. Runs, carries and staff flow are never moved
-        indoors; jumps and kicks only where the ceiling is high enough. Hot days
-        add hourly water reminders and raise the Drink target. The bug level is
-        estimated from warmth, humidity, wind, recent rain and dawn or dusk.
-        Your place is sent only to Open-Meteo, rounded to about 10 km.
+        indoors. Jumps and kicks move indoors only where the ceiling is high
+        enough. Hot days add hourly water chimes and raise the Drink target. The
+        bug level is estimated from warmth, humidity, wind, recent rain and dawn
+        or dusk. The app sends Open-Meteo a location rounded to about 10 km, or
+        the town name you type, to get the forecast.
       </Text>
     </View>
   );

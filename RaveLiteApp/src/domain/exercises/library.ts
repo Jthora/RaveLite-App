@@ -46,7 +46,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'air.eye-break',
     element: 'air',
     name: 'Eye Break',
-    purpose: 'Rests your eyes from the screen. Comes with every water call.',
+    purpose: 'Rests your eyes from the screen, with every water chime.',
     dose: '20 sec',
     cues: [
       'Look at something at least 6 m (20 ft) away',
@@ -76,8 +76,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'air.wall-angels',
     element: 'air',
     name: 'Wall Angels',
-    purpose:
-      'Corrects rounded shoulders and strengthens the mid and lower trapezius.',
+    purpose: 'Strengthens the mid and lower trapezius, for rounded shoulders.',
     dose: '2 × 10 slow reps',
     cues: [
       'Heels, butt, upper back and head touch the wall',
@@ -111,7 +110,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '60 sec',
     cues: [
       'Stand tall, hands on your lower belly and lower back',
-      'Let your belly move out as you breathe in; do not suck it in',
+      'Let your belly move out, not in, as you breathe in',
       'Breathe in for 4 and out for 6, through the nose',
     ],
     targets: ['Hourglass', 'Breath', 'NoFloor'],
@@ -152,7 +151,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'air.box-breath',
     element: 'air',
     name: 'Box Breathing',
-    purpose: 'Calms you between focus blocks. The Train log counts these.',
+    purpose: 'Calms you between focus blocks, and the log counts each one.',
     dose: '2 min (4-4-4-4)',
     cues: [
       'Breathe in through the nose for 4',
@@ -188,7 +187,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Hold one brick by both ends at chest height',
       'Circle it close around your head, elbows slightly bent',
-      'Ribs down and glutes tight; keep the lower back still',
+      'Keep your ribs down, glutes tight and lower back still',
       'If the brick is too heavy, use a full water bottle',
     ],
     targets: ['UCS', 'Mobility', 'Strength', 'NoFloor'],
@@ -205,7 +204,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Start on all fours on the mat',
       'Slide one arm under the body until shoulder and temple rest down',
-      'Then reach that arm straight up; follow the hand with your eyes',
+      'Then reach that arm straight up and follow the hand with your eyes',
       'Breathe out as you turn',
     ],
     targets: ['UCS', 'Mobility'],
@@ -236,7 +235,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Turn your wrists as if holding a rope',
       'Make small hops on the balls of your feet',
-      'Let your heels touch down lightly; never slam them',
+      'Let your heels touch down lightly',
       'Stay tall and breathe through your nose as long as you can',
     ],
     targets: ['Agility', 'Conditioning', 'Coordination', 'NoFloor'],
@@ -270,7 +269,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Hold a wall or something sturdy for balance',
       'Swing front to back first, then across and out to the side',
-      'Make each swing a little bigger; never kick hard',
+      'Make each swing a little bigger. Never kick hard',
       'Stand tall, hips square, standing knee slightly bent',
     ],
     targets: ['Mobility', 'Agility', 'NoFloor'],
@@ -302,8 +301,8 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '5 catches each hand',
     cues: [
       'Hold a ruler or a pen above your open hand, then let it go',
-      'Catch it as soon as it moves; do not guess when',
-      'Swap hands; your other hand will be slower at first',
+      'Catch it as soon as it moves. Do not guess when',
+      'Then swap hands',
       'Use the same starting height each time',
     ],
     targets: ['Coordination', 'NoFloor'],
@@ -317,7 +316,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     purpose: 'Trains eye, hand and foot coordination and reaction.',
     dose: '2 × 30 sec',
     cues: [
-      'Stand two steps from a wall; throw underhand and catch',
+      'Stand two steps from a wall, then throw underhand and catch',
       'Alternate hands, then use your weaker hand only',
       'Keep your knees bent and move your feet to the ball',
       'Do this outside or with nothing breakable behind you',
@@ -367,7 +366,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Tuck your tailbone before you lift',
       'Push up through your heels',
-      'Keep your ribs down; do not arch at the top',
+      'Keep your ribs down so your back does not arch at the top',
       'Squeeze your glutes hard and hold 2 sec at the top',
     ],
     targets: ['APT', 'Strength'],
@@ -384,7 +383,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       'Back shin up against a wall or couch, front foot flat',
       'Squeeze the back glute and tuck your tailbone',
       'Feel the stretch at the front of the hip',
-      'Keep your torso tall; do not lean forward',
+      'Keep your torso tall, not leaning forward',
     ],
     targets: ['APT', 'Mobility'],
     venues: ['wall', 'mat'],
@@ -399,7 +398,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Stand on one leg and hinge forward, free leg reaching back',
       'Slowly turn your pelvis open, then closed',
-      'Standing knee slightly bent; press heel, big toe and little toe down',
+      'Keep the standing knee slightly bent. Press heel, big toe and little toe down',
     ],
     targets: ['APT', 'Coordination', 'NoFloor'],
     venues: ['standing', 'yard'],
@@ -415,7 +414,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       'Keep your lower back pressed to the floor',
       'If it lifts, make the movement smaller',
       'Breathe out as you reach',
-      'Brace your belly gently; do not grip it',
+      'Brace your belly gently without gripping it',
     ],
     targets: ['APT', 'Hourglass', 'Strength'],
     venues: ['mat'],
@@ -430,9 +429,9 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Knees bent, feet flat, fingertips lightly behind the ears',
       'Breathe out and curl up until your shoulder blades leave the mat',
-      'Keep a fist of space under your chin; never pull on your head',
+      'Keep a fist of space under your chin. Never pull on your head',
       'Lower for 2 sec',
-      'Keep your belly firm; do not suck it in',
+      'Keep your belly firm without sucking it in',
     ],
     targets: ['Core', 'Strength'],
     venues: ['mat'],
@@ -442,8 +441,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'earth.leg-raise',
     element: 'earth',
     name: 'Leg Raises (Leg-Ups)',
-    purpose:
-      'Strengthens the lower abs to help correct a forward-tilted pelvis.',
+    purpose: 'Strengthens the lower abs, for a forward-tilted pelvis.',
     dose: '3 × 10',
     cues: [
       'Lie flat on the mat, hands under the tailbone',
@@ -482,7 +480,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Elbows under shoulders, body in one line',
       'Tuck the tailbone slightly and squeeze the glutes',
-      'Breathe steadily; stop when your hips sag',
+      'Breathe steadily. Stop when your hips sag',
     ],
     targets: ['Core', 'APT', 'Strength'],
     venues: ['mat'],
@@ -498,7 +496,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Elbow under shoulder, hips stacked',
       'Push the floor away and lift the hips into a straight line',
-      'Bottom knee down is fine; keep the body straight',
+      'To make it easier, put the bottom knee down and keep the body straight',
     ],
     targets: ['Core', 'Strength'],
     venues: ['mat'],
@@ -559,7 +557,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       'Builds side-to-side leg strength and inner-thigh mobility for kicks.',
     dose: '2 × 6 each side',
     cues: [
-      'Wide stance; sit onto one bent leg, the other straight with toes up',
+      'Take a wide stance, then sit onto one bent leg, the other straight with toes up',
       'Keep the heel down and chest up',
       'Hold a brick at your chest to help you balance',
       'Go only as deep as you can control',
@@ -587,7 +585,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'earth.porch-dead-hang',
     element: 'earth',
     name: 'Dead Hang',
-    purpose: 'Builds grip, keeps shoulders healthy and stretches the spine.',
+    purpose: 'Builds grip and stretches the shoulders and spine.',
     dose: '3 × 20–40 sec',
     cues: [
       'Test the hang point each session: load it with feet on the ground',
@@ -638,7 +636,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '1 set at about half your max',
     cues: [
       'Squat as low as you can control',
-      'Hold for 3 seconds; stay tight and keep breathing',
+      'Hold for 3 seconds. Stay tight and keep breathing',
       'Push up through the whole foot',
     ],
     targets: ['Strength', 'Mobility', 'NoFloor'],
@@ -713,7 +711,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'earth.hanging-leg-raise',
     element: 'earth',
     name: 'Hanging Leg Raises',
-    purpose: 'The hardest leg raise, building ab strength for flips.',
+    purpose: 'Raises straight legs from a hang to build ab strength for flips.',
     dose: '1 set at about half your max',
     cues: [
       'Test the hang point first',
@@ -736,7 +734,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       'Tuck your toes under a couch if needed',
       'Cross your arms on your chest',
       'Breathe out and roll up one vertebra at a time',
-      'Lower slowly; do not drop back',
+      'Lower slowly',
     ],
     targets: ['Core', 'Strength', 'PFT-Situps'],
     venues: ['mat'],
@@ -793,12 +791,12 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'earth.active-hang',
     element: 'earth',
     name: 'Active Hang',
-    purpose: 'Builds strong, safe shoulders for hanging and pulling.',
+    purpose: 'Builds shoulder strength for hanging and pulling.',
     dose: '1 hold at about half your max',
     cues: [
       'Test the hang point first',
       'From a dead hang, pull the shoulders away from the ears',
-      'Keep your arms straight; your body rises about an inch',
+      'Keep your arms straight. Your body rises about an inch',
       'Hold and breathe',
     ],
     targets: ['Grip', 'Strength', 'UCS'],
@@ -813,7 +811,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '1 hold each arm at about half your max',
     cues: [
       'Test the hang point first',
-      'Hang from one hand; two fingers of the other rest on the edge',
+      'Hang from one hand, with two fingers of the other on the edge',
       'Keep that shoulder pulled down, not loose',
       'Switch arms',
     ],
@@ -848,8 +846,8 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       STOP_LINE,
       'About 6 bricks in a strong bag make roughly 30 lb',
-      'Do this outside; indoor ceilings are too low',
-      'Press from the shoulders to straight arms; ribs down, glutes tight',
+      'Do this outside, because indoor ceilings are too low',
+      'Press from the shoulders to straight arms, ribs down and glutes tight',
       'Log the count in Goals',
     ],
     targets: ['Test', 'Strength', 'Conditioning'],
@@ -883,8 +881,8 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Feet about twice shoulder width, toes forward',
       'Sit low, knees pushed out over your toes',
-      'Tuck your tailbone and lift your chest; do not arch your lower back',
-      'Breathe slowly; stand up before your form slips',
+      'Tuck your tailbone and lift your chest without arching your lower back',
+      'Breathe slowly. Stand up before your form slips',
     ],
     targets: ['Strength', 'Coordination', 'NoFloor'],
     venues: ['standing', 'yard'],
@@ -900,7 +898,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Touch heel to toe with each step, arms low and still',
       'Look at a fixed point ahead, not at your feet',
-      'Turn around without stepping off; wobbling is normal',
+      'Turn around without stepping off',
       'A curb or a painted line both work',
     ],
     targets: ['Coordination', 'Agility', 'NoFloor'],
@@ -915,7 +913,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '3 × 10 each leg',
     cues: [
       'Put your whole foot on the step, knee over the middle toes',
-      'Stand up using the top leg; the back foot only taps',
+      'Stand up using the top leg and let the back foot only tap',
       'Lower slowly enough to make no sound',
       'The bottom stair is high enough',
     ],
@@ -932,9 +930,9 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '3 trips up',
     cues: [
       'A brick in each hand, arms long, shoulders down and back',
-      'Stand tall; do not let the load round your back',
+      'Stand tall so the load does not round your back',
       'On steep stairs, hold the rail and carry one brick',
-      'Set the bricks down at the top; do not drop them',
+      'Set the bricks down at the top',
     ],
     targets: ['Grip', 'Strength', 'Core'],
     venues: ['house'],
@@ -950,7 +948,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       'Hands on a sturdy chair or a step, fingers forward',
       'Bend your elbows straight back, not out to the sides',
       'Go only as deep as your shoulders stay comfortable',
-      'Feet closer is easier; feet further out is harder',
+      'Move your feet closer to make it easier, further out to make it harder',
     ],
     targets: ['Strength'],
     venues: ['house'],
@@ -1013,8 +1011,8 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     purpose: 'A short, hard plank with every muscle squeezed at once.',
     dose: '3 × 20 sec',
     cues: [
-      'Pull your elbows toward your toes; squeeze glutes and quads hard',
-      'Ribs down, tailbone tucked; breathe short and shallow',
+      'Pull your elbows toward your toes and squeeze glutes and quads hard',
+      'Ribs down and tailbone tucked. Breathe short and shallow',
       'If you could hold it another minute, squeeze harder',
     ],
     targets: ['Core', 'Strength'],
@@ -1025,14 +1023,13 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'earth.copenhagen-plank',
     element: 'earth',
     name: 'Copenhagen Plank',
-    purpose:
-      'Strengthens the inner thigh to help protect the hips when kicking.',
+    purpose: 'Strengthens the inner thigh for kicking.',
     dose: '20 sec each side',
     cues: [
       'Side plank with your top shin resting on a chair or a step',
       'Lift the hips so the body is one line',
-      'Bend the bottom leg and keep it down at first; straighten it later',
-      'Keep holds short; this gets sore fast',
+      'Bend the bottom leg and keep it down at first, then straighten it later',
+      'Keep holds short, because this gets sore fast',
     ],
     targets: ['Core', 'Strength'],
     venues: ['mat', 'house'],
@@ -1062,7 +1059,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       'Carrying a load on one side trains your core to keep you upright.',
     dose: '40 m each side',
     cues: [
-      'Hold bricks in one hand; walk tall and level',
+      'Hold bricks in one hand and walk tall and level',
       'Do not lean away from the load or toward it',
       'Shoulders square, ribs down, breathe normally',
       'Swap hands and walk the same distance',
@@ -1079,9 +1076,9 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '3 × 8',
     cues: [
       'On your back, arms wide, knees up over the hips',
-      'Slowly lower your knees to one side; stop before a shoulder lifts',
+      'Slowly lower your knees to one side. Stop before a shoulder lifts',
       'Keep both shoulders on the mat',
-      'Start with bent knees; straighten your legs as it gets easier',
+      'Start with bent knees, then straighten your legs as it gets easier',
     ],
     targets: ['Core', 'Mobility'],
     venues: ['mat'],
@@ -1091,13 +1088,13 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'earth.dragon-flag-negative',
     element: 'earth',
     name: 'Dragon Flag Negatives',
-    purpose: 'The hardest bodyweight core exercise, done as slow lowers.',
+    purpose: 'Trains the whole core by lowering your straight body slowly.',
     dose: '3 × 5',
     cues: [
       'Lie down, grip something solid behind your head',
-      'Keep your shoulders down; lift your body straight up in one line',
+      'Keep your shoulders down and lift your body straight up in one line',
       'Lower as slowly as you can without your hips sagging',
-      'Bend your knees to start; the tucked version counts',
+      'Bend your knees to start',
     ],
     targets: ['Core', 'Strength'],
     venues: ['mat'],
@@ -1108,7 +1105,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     element: 'earth',
     name: 'Tucked L-sit',
     purpose:
-      'Trains core, hip flexors and shoulders; the first step to an L-sit.',
+      'Trains the core, hip flexors and shoulders as the first step to an L-sit.',
     dose: '3 × 15 sec',
     cues: [
       'Hands on the floor or on two bricks',
@@ -1148,7 +1145,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       'Test the hang point before you load it',
       'Hang, then move your hands along the edge and back',
       'Keep your shoulders pulled down',
-      'Move one hand at a time; stop before your grip fails',
+      'Move one hand at a time. Stop before your grip fails',
     ],
     targets: ['Grip', 'Strength'],
     venues: ['porch'],
@@ -1177,10 +1174,10 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     purpose: 'A held squat with arms overhead for legs, core and shoulders.',
     dose: '3 × 30 sec',
     cues: [
-      'Feet together; sit back as if into a chair',
+      'Feet together, then sit back as if into a chair',
       'Weight in the heels, knees behind the toes',
       'Arms up by your ears, ribs down',
-      'Breathe slowly; leg shaking is normal',
+      'Breathe slowly',
     ],
     targets: ['Strength', 'NoFloor'],
     venues: ['mat', 'standing', 'house'],
@@ -1190,12 +1187,13 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'earth.tree-pose',
     element: 'earth',
     name: 'Tree Pose',
-    purpose: 'A one-leg balance with the hip open; shows which side is weaker.',
+    purpose:
+      'A one-leg balance with the hip open that shows which side is weaker.',
     dose: '45 sec each leg',
     cues: [
       'Place your foot on the ankle, calf or inner thigh, never the knee',
       'Press the foot and the leg into each other',
-      'Keep your hips level; look at one still point',
+      'Keep your hips level and look at one still point',
       'Once steady, try it with your eyes closed',
     ],
     targets: ['Coordination', 'Mobility', 'NoFloor'],
@@ -1210,8 +1208,8 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '5 × 5 sec',
     cues: [
       'Squat down, hands flat, knees high on the back of the arms',
-      'Look forward, not down; looking down tips you over',
-      'Lean until the feet get light; lift one foot, then both',
+      'Look forward, not down, because looking down tips you over',
+      'Lean until the feet get light, then lift one foot, then both',
       'Warm up your wrists and put a cushion in front of your head',
     ],
     targets: ['Strength', 'Coordination', 'Core'],
@@ -1225,7 +1223,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     purpose: 'Trains grip and back muscles when there is nowhere to hang.',
     dose: '3 × 20 sec',
     cues: [
-      'Sit under a sturdy table you have tested; grip the edge above',
+      'Sit under a sturdy table you have tested and grip the edge above',
       'Pull down and in as if lifting yourself, heels on the floor',
       'Keep your shoulders down, away from your ears',
       'Stop before your grip fails',
@@ -1242,9 +1240,9 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '3 × 30 sec each hand',
     cues: [
       'Fold a towel to a thick pad and pinch it between fingers and thumb',
-      'Arm straight down, shoulder set; squeeze hard',
+      'Arm straight down and shoulder set, then squeeze hard',
       'Swap hands and hold for the same time',
-      'Thicker folds are harder; start where you can hold thirty seconds',
+      'Thicker folds are harder. Start with one you can hold for thirty seconds',
     ],
     targets: ['Grip', 'Strength', 'NoFloor'],
     venues: ['standing', 'desk', 'house'],
@@ -1258,7 +1256,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '3 × 12',
     cues: [
       'On your back, knees over hips, low back pressed into the mat',
-      'Curl your pelvis toward your ribs; do not swing your legs',
+      'Curl your pelvis toward your ribs without swinging your legs',
       'Lower slowly without your back arching off the floor',
       'Keep your hands by your sides',
     ],
@@ -1277,7 +1275,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       STOP_LINE,
       'Hands shoulder-width, body in one line, ribs down',
       'Chest down to fist height, then arms fully straight',
-      'Keep a smooth pace; do not rush reps and lose form',
+      'Keep a smooth pace. Do not rush reps and lose form',
     ],
     targets: ['PFT-Pushups', 'Strength'],
     venues: ['standing', 'yard'],
@@ -1291,8 +1289,8 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '1 min, as many as you can',
     cues: [
       STOP_LINE,
-      'Breathe out on the way up; do not suck in your belly',
-      'Hands crossed on your chest; elbows touch your thighs',
+      'Breathe out on the way up without sucking in your belly',
+      'Hands crossed on your chest. Elbows touch your thighs',
       'Keep your heels on the floor',
     ],
     targets: ['PFT-Situps', 'Strength'],
@@ -1303,13 +1301,14 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'fire.run-1.5',
     element: 'fire',
     name: '1.5 Mile Run',
-    purpose: 'The USSF PFT run. Build endurance before you push the pace.',
+    purpose:
+      'The USSF PFT run, for building endurance before you push the pace.',
     dose: '1.5 mi for time',
     cues: [
       STOP_LINE,
       'Warm up first: 5 min easy and 4 strides',
-      'Run an even pace; the first half should feel comfortable',
-      'Nose breathing in zone 2; mouth and nose at tempo pace',
+      'Run an even pace. The first half should feel comfortable',
+      'At an easy pace, breathe through your nose. At a hard pace, use mouth and nose',
     ],
     targets: ['PFT-Run'],
     venues: ['yard'],
@@ -1339,7 +1338,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Pivot on your standing foot',
       'Lift the knee first, extend the kick, then pull the foot back',
-      'Stay tall; do not drop your hip on the kicking side',
+      'Stay tall. Do not drop your hip on the kicking side',
     ],
     targets: ['Strength', 'Coordination'],
     venues: ['yard'],
@@ -1350,7 +1349,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     element: 'fire',
     name: 'Pull-Ups',
     purpose: 'Builds back and arm strength by pulling your body up.',
-    dose: '4 × max clean reps (leave 1–2 in the tank)',
+    dose: '4 × clean reps (stop 1–2 reps short of your max)',
     cues: [
       'Test the hang point each session: load it with feet on the ground',
       'Start from a dead hang',
@@ -1384,11 +1383,11 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     element: 'fire',
     name: 'Scap Pulls',
     purpose:
-      'Trains the start of a pull-up and helps correct rounded shoulders.',
+      'Trains the start of a pull-up by pulling the shoulder blades down and back.',
     dose: '2 × 8',
     cues: [
       'Test the hang point first',
-      'Start from a dead hang; keep your arms straight the whole time',
+      'Start from a dead hang and keep your arms straight the whole time',
       'Pull the shoulder blades down and back so the body rises an inch',
       'Pause 2 sec, then lower slowly',
     ],
@@ -1399,8 +1398,8 @@ export const AUTHOR_LIBRARY: Exercise[] = [
   {
     id: 'fire.pushup-groove',
     element: 'fire',
-    name: 'Push-Ups — Grease the Groove',
-    purpose: 'Frequent easy sets build pushing strength fast without soreness.',
+    name: 'Push-Ups, Easy Sets All Day',
+    purpose: 'Builds push-up strength with easy sets spread through the day.',
     dose: '1 set at about half your max',
     cues: [
       'Hands under shoulders, body in one line, ribs down',
@@ -1437,7 +1436,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '3 × 8',
     cues: [
       'Squat, hands down, step or hop back to a plank',
-      'Chest to the mat is optional; keep a strong plank',
+      'Keep a strong plank. Chest to the mat is optional',
       'Step or hop the feet in, stand tall, finish with a small jump',
       'Keep a steady pace and smooth reps',
     ],
@@ -1454,7 +1453,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Strong plank, hands under shoulders',
       'Drive the knees toward the chest, alternating at a steady rhythm',
-      'Keep your hips level; do not lift them',
+      'Keep your hips level, not lifted',
       'Match the tempo of the music',
     ],
     targets: ['Conditioning', 'Core'],
@@ -1468,7 +1467,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     purpose: 'Short fast runs that build speed and stamina.',
     dose: '6 × 15 sec fast, walk back',
     cues: [
-      'Jog easy for 5 min first; never sprint without warming up',
+      'Jog easy for 5 min first. Never sprint without warming up',
       'Run at about 80% effort: fast, relaxed and tall',
       'Walk back to the start to recover',
       'If a hamstring twinges, stop for the day',
@@ -1485,7 +1484,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '20–40 min',
     cues: [
       'You should be able to talk in full sentences',
-      'Walk breaks are fine; keep moving for the full time',
+      'Take walk breaks if you need them, and keep moving for the full time',
       'Log the run when you get back',
     ],
     targets: ['Conditioning', 'PFT-Run'],
@@ -1499,8 +1498,8 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     purpose: 'Four minutes of hard intervals.',
     dose: '8 rounds: squats → climbers → push-ups → shadow boxing, twice through',
     cues: [
-      '20 sec hard, 10 sec rest; rotate through the moves',
-      'Play a DnB track at 170+ BPM and keep to the beat',
+      '20 sec hard, 10 sec rest, then the next move',
+      'Play a DnB song at 170+ BPM and keep to the beat',
       'If your form slips, slow down for the rest of the round',
     ],
     targets: ['Conditioning', 'Strength', 'Core'],
@@ -1513,12 +1512,12 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     name: 'Kick-Flip Foundations',
     purpose:
       'Builds jump height, spin control and hip power before you try flips.',
-    dose: '3 rounds: 5 tuck jumps · 5 skip-kicks each leg · 3 spin-jumps each way',
+    dose: '3 rounds: 5 tuck jumps, 5 skip-kicks each leg, 3 spin-jumps each way',
     cues: [
       'Only on grass, after a full warm-up',
       'Tuck jumps: bring the knees up, land softly and quietly',
       'Skip-kicks: skip forward, snap the kick at the top of the skip',
-      'Spin-jumps: 180 first, then 360; land balanced before adding more',
+      'Spin-jumps: 180 first, then 360. Land balanced before adding more',
       'Try real flips only later, with a soft landing surface and a spotter',
     ],
     targets: ['Agility', 'Coordination', 'Strength'],
@@ -1535,7 +1534,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Hands shoulder-width on a sturdy table edge or counter',
       'Body in one line from head to heels, ribs down',
-      'Lower your chest to the edge; straighten your arms fully at the top',
+      'Lower your chest to the edge, then straighten your arms fully at the top',
       'Use a lower surface as it gets easy',
     ],
     targets: ['Strength', 'PFT-Pushups', 'NoFloor'],
@@ -1567,7 +1566,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '1 set at about half your max',
     cues: [
       'Feet on a sturdy step or chair seat, hands on the mat',
-      'Keep your body in one line; do not let your hips sag',
+      'Keep your body in one line without letting your hips sag',
       'Lower your chest to fist height, then straighten your arms fully',
       'Higher feet make it harder',
     ],
@@ -1579,7 +1578,8 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'fire.archer-pushup',
     element: 'fire',
     name: 'Archer Push-Ups',
-    purpose: 'One arm does most of the work; a step toward one-arm push-ups.',
+    purpose:
+      'Puts most of the work on one arm, as a step toward one-arm push-ups.',
     dose: '1 set at about half your max (each side)',
     cues: [
       'Hands very wide, fingers turned out',
@@ -1628,13 +1628,14 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'fire.table-row',
     element: 'fire',
     name: 'Table Rows',
-    purpose: 'The hardest row at home, done lying under a heavy table.',
+    purpose:
+      'Trains the back and arms by pulling your chest up to a heavy table.',
     dose: '1 set at about half your max',
     cues: [
       'Use only a heavy, solid table that cannot tip',
       'Test it with a hard pull first',
       'Lie under the edge, grip it shoulder-width, heels on the floor',
-      'Keep your body straight; pull your chest to the edge',
+      'Keep your body straight and pull your chest to the edge',
       'Bend the knees to make it easier',
     ],
     targets: ['Strength', 'UCS', 'Grip'],
@@ -1649,9 +1650,9 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       'Pull-ups with bricks in a backpack, once bodyweight reps are easy.',
     dose: '1 set at about half your max',
     cues: [
-      'Test the hang point first; it must hold you plus the bricks',
-      'Start with one brick; strap the pack tight and high',
-      'Pull from a dead hang to chin over the edge; lower with control',
+      'Test the hang point first. It must hold you plus the bricks',
+      'Start with one brick and strap the pack tight and high',
+      'Pull from a dead hang to chin over the edge, then lower with control',
       'Add a brick only when every set feels easy',
     ],
     targets: ['Strength', 'Grip'],
@@ -1669,7 +1670,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       STOP_LINE,
       'Test the hang point first',
       'Warm up with scap pulls and 2 easy pull-ups, then rest 2 min',
-      'From straight arms, pull your chin over the edge; no swing or kip',
+      'From straight arms, pull your chin over the edge without swinging',
       'Log the count in Goals',
     ],
     targets: ['Test', 'Strength', 'Grip'],
@@ -1702,7 +1703,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       STOP_LINE,
       'Warm up: 5 min easy jog and 4 strides',
       'Start at goal pace, not faster: 7:00 a mile is a 21:00 finish',
-      'A loop a little over 3 miles also works; it counts at the same pace',
+      'A loop a little over 3 miles also works and counts at the same pace',
       'Log the time and distance in Goals when you get back',
     ],
     targets: ['Test', 'PFT-Run', 'Conditioning'],
@@ -1719,7 +1720,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       STOP_LINE,
       'Mark out a half-mile course first',
       'Warm up: 5 min easy jog and 3 strides',
-      'Run fast but even; do not slow down in the second half',
+      'Run fast but even, without slowing in the second half',
       'Log the time in Goals',
     ],
     targets: ['Test', 'Conditioning', 'PFT-Run', 'Agility'],
@@ -1749,12 +1750,12 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     element: 'fire',
     name: 'Run Intervals',
     purpose:
-      'Repeats at your next checkpoint pace, for faster 2- and 3-mile runs.',
+      'Repeats at the pace your run plan sets, for faster 2- and 3-mile runs.',
     dose: 'Reps and times from the run plan',
     cues: [
       'Warm up with 10 min of easy jogging first',
-      'Hit each rep time; keep the reps even',
-      'Jog or walk the recovery; start the next rep when breathing settles',
+      'Hit each rep time and keep the reps even',
+      'Jog or walk the recovery, then start the next rep when breathing settles',
       'Stop the session if form falls apart or something hurts',
     ],
     targets: ['Conditioning', 'PFT-Run', 'Agility'],
@@ -1769,7 +1770,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: 'Minutes and pace from the run plan',
     cues: [
       'Jog easy for 10 min first',
-      'Comfortably hard: you can say a few words; never sprint',
+      'Comfortably hard: you can say a few words. Never sprint',
       'Hold the pace even from start to finish',
       'Finish with 5 min easy',
     ],
@@ -1782,8 +1783,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'fire.hill-sprints',
     element: 'fire',
     name: 'Hill Sprints',
-    purpose:
-      'Builds leg power. The hill limits your speed, which protects your legs.',
+    purpose: 'Builds leg power, with the hill keeping your top speed down.',
     dose: '6 × 10 sec, walk down',
     cues: [
       'Find a hill you can run up for about ten seconds',
@@ -1802,7 +1802,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     purpose: 'An easy run around the block when a full run is too much.',
     dose: '10–20 min',
     cues: [
-      'Run or run-walk; breathe through your nose if you can',
+      'Run or run-walk, and breathe through your nose if you can',
       'Use the same loop each time so you can compare your pace',
       'Stop while you still feel you could do another lap',
     ],
@@ -1818,9 +1818,9 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '3 × 1 min',
     cues: [
       'Stay light on your feet, hands up, chin behind the shoulder',
-      'Turn your hip into every strike; move the arm last',
+      'Turn your hip into every strike and move the arm last',
       'Never lock your elbow',
-      'Breathe out on each strike; do not hold your breath',
+      'Breathe out on each strike',
     ],
     targets: ['Conditioning', 'Coordination', 'Agility', 'NoFloor'],
     venues: ['yard', 'standing', 'house'],
@@ -1847,7 +1847,8 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'fire.front-kick',
     element: 'fire',
     name: 'Front Kick',
-    purpose: 'The first kick to learn; its knee lift starts most other kicks.',
+    purpose:
+      'The first kick to learn, because its knee lift starts most other kicks.',
     dose: '10 each leg',
     cues: [
       'Lift your knee toward the target first, then extend the leg',
@@ -1896,7 +1897,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     element: 'fire',
     name: 'Back Kick',
     purpose:
-      'Kicks straight back. Trains half of the spinning back kick safely.',
+      'Kicks straight back, training the spinning back kick without the spin.',
     dose: '8 each leg',
     cues: [
       'Look over your shoulder first, then push your heel straight back',
@@ -1915,10 +1916,10 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     purpose: 'A kick that hits on the way back, training leg control.',
     dose: '8 each leg',
     cues: [
-      'Lift your knee as for a side kick; extend past the target',
-      'Pull the heel back across the target; finish with the knee bent',
+      'Lift your knee as for a side kick, then extend past the target',
+      'Pull the heel back across the target and finish with the knee bent',
       'Pivot the standing heel so the hip can turn',
-      'Control the return; this trains the hamstrings',
+      'Control the return to train the hamstrings',
     ],
     targets: ['Agility', 'Coordination', 'Mobility', 'NoFloor'],
     venues: ['yard', 'standing'],
@@ -1933,8 +1934,8 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Lift your leg straight up, knee slightly bent, then drop the heel',
       'Kick only as high as your hamstrings allow today',
-      'Stand tall; do not lean back for extra height',
-      'Control the drop with your hip; do not let it slam',
+      'Stand tall without leaning back for extra height',
+      'Control the drop with your hip so the heel does not slam',
       'Warm up your hamstrings first',
     ],
     targets: ['Agility', 'Mobility', 'NoFloor'],
@@ -1945,13 +1946,12 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'fire.crescent-kick',
     element: 'fire',
     name: 'Crescent Kicks',
-    purpose:
-      'Inside and outside arc kicks; a good warm-up for kicking sessions.',
+    purpose: 'Inside and outside arc kicks, to warm up for a kicking session.',
     dose: '8 each way, each leg',
     cues: [
       'Inside: swing from outside in, sole of the foot leading',
       'Outside: swing from inside out, outer edge of the foot leading',
-      'Keep your hips facing forward; only the leg moves',
+      'Keep your hips facing forward and move only the leg',
       'Start at waist height and go higher over time',
     ],
     targets: ['Agility', 'Mobility', 'NoFloor'],
@@ -1968,7 +1968,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       'Pull down with both hands as your knee drives up',
       'Push your hips forward at the top',
       'Learn the straight knee first, the diagonal one later',
-      'Stay tall; do not bend forward',
+      'Stay tall without bending forward',
     ],
     targets: ['Conditioning', 'Coordination', 'NoFloor'],
     venues: ['yard', 'standing', 'house'],
@@ -2015,9 +2015,9 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '3 × 20',
     cues: [
       'Chin down, hands high, elbows in',
-      'Jab with the lead hand without leaning; bring it straight back',
-      'On the cross, turn your back heel and hip; the arm moves last',
-      'Breathe out sharply on each one; never lock the elbow',
+      'Jab with the lead hand without leaning, then bring it straight back',
+      'On the cross, turn your back heel and hip, and move the arm last',
+      'Breathe out sharply on each one. Never lock the elbow',
     ],
     targets: ['Conditioning', 'Coordination', 'NoFloor'],
     venues: ['yard', 'standing', 'house'],
@@ -2033,7 +2033,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       'Hook: elbow at shoulder height, turn the whole side of the body',
       'Uppercut: bend your knees, then drive up through the legs',
       'Keep the other hand against your cheek',
-      'Keep them short; do not reach',
+      'Keep them short. Do not reach',
     ],
     targets: ['Conditioning', 'Coordination', 'NoFloor'],
     venues: ['yard', 'standing', 'house'],
@@ -2081,7 +2081,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       'Slip: bend your knees and move your head to the side, eyes forward',
       'Parry: tap across briefly, then bring the hand straight back',
       'Move your whole body, not just your neck',
-      'Alternate sides in rhythm; stay light on the feet',
+      'Alternate sides in rhythm and stay light on the feet',
     ],
     targets: ['Agility', 'Coordination', 'NoFloor'],
     venues: ['standing', 'house', 'yard'],
@@ -2095,7 +2095,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '3 × 30 sec',
     cues: [
       'Two strikes, one block, one kick, then repeat on the other side',
-      'Keep moving between them; do not stop',
+      'Keep moving between them',
       'Go slowly and keep your form clean',
       'Repeat the same four moves until they feel automatic',
     ],
@@ -2107,13 +2107,13 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'fire.tuck-jump',
     element: 'fire',
     name: 'Tuck Jumps',
-    purpose: 'Builds jumping power and soft landings that protect the knees.',
+    purpose: 'Builds jumping power and trains soft landings.',
     dose: '3 × 8',
     cues: [
       'Dip, swing the arms, jump and pull both knees to the chest',
       'Land quietly on the whole foot, hips back',
-      'Reset between reps; do not bounce',
-      'Jump on grass; stop the set when your landings get loud',
+      'Reset between reps instead of bouncing',
+      'Jump on grass. Stop the set when your landings get loud',
     ],
     targets: ['Agility', 'Conditioning'],
     venues: ['yard'],
@@ -2127,7 +2127,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '3 × 10 each side',
     cues: [
       'Push off one leg, land on the other, and hold for a beat',
-      'Keep your knee over your foot; bend at the hip to land',
+      'Keep your knee over your foot and bend at the hip to land',
       'Land quietly first, then add distance, then speed',
       'Swing your arms across to help',
     ],
@@ -2139,10 +2139,10 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'fire.pogo-hops',
     element: 'fire',
     name: 'Pogo Hops',
-    purpose: 'Builds springy ankles for skipping and safer landings.',
+    purpose: 'Builds springy ankles for skipping and landing.',
     dose: '3 × 20',
     cues: [
-      'Keep your knees almost straight; bounce on the balls of your feet',
+      'Keep your knees almost straight and bounce on the balls of your feet',
       'Touch the ground as briefly as you can',
       'Stay in one spot and stand tall',
     ],
@@ -2154,7 +2154,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'fire.vertical-jump',
     element: 'fire',
     name: 'Vertical Jump',
-    purpose: 'Measures standing power. Test it the same way every month.',
+    purpose: 'Measures standing power, tested the same way every month.',
     dose: '5 jumps, full rest',
     cues: [
       'Stand side-on to a wall, reach up and mark the height',
@@ -2190,7 +2190,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '3 × 8',
     cues: [
       'Test the hang point before you load it',
-      'Knees bent, toes on the ground; push with them only as needed',
+      'Knees bent and toes on the ground. Push with them only as needed',
       'Chin over the edge, then lower for three full seconds',
       'Use a little less help each week',
     ],
@@ -2207,9 +2207,9 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '3 × 10 sec',
     cues: [
       'Test the hang point before you load it',
-      'Get to the top any way you can; using your feet is fine',
+      'Get to the top any way you can, using your feet if you need to',
       'Chin above the edge, chest close, shoulders down',
-      'Lower slowly; do not drop',
+      'Lower slowly',
     ],
     targets: ['Strength', 'Grip'],
     venues: ['porch'],
@@ -2268,7 +2268,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'water.figure-8',
     element: 'water',
     name: 'Staff Figure-8 (each hand)',
-    purpose: 'Foundation flow shape. Builds wrist + grip endurance.',
+    purpose: 'The basic flow shape, for wrist and grip endurance.',
     dose: '60 sec each hand',
     cues: [
       'Lead with the wrist, not the elbow',
@@ -2284,11 +2284,11 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     element: 'water',
     name: 'Beat Locks',
     purpose: 'Match a flow shape to the kick drum to train timing.',
-    dose: '1 song',
+    dose: '1 song (3–5 min)',
     cues: [
       'Pick a song with a clear 4-on-the-floor pattern',
-      'Do one set shape per kick; do not improvise yet',
-      'Relax your eyes; do not watch the staff',
+      'Do one set shape per kick. Do not improvise yet',
+      'Relax your eyes and do not watch the staff',
     ],
     targets: ['Flow', 'Coordination', 'Presence'],
     venues: ['yard'],
@@ -2302,8 +2302,8 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       'Trains the free hand to move on its own, for posture and balance.',
     dose: '3 passes',
     cues: [
-      'Keep at least one hand moving; the free hand balances the sword',
-      'Circle the wrist between cuts; do not pause',
+      'Keep at least one hand moving, and use the free hand to balance the sword',
+      'Circle the wrist between cuts without pausing',
       'Go at half speed first, then double, then on the beat',
     ],
     targets: ['Flow', 'Coordination'],
@@ -2315,10 +2315,10 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     element: 'water',
     name: 'No-Drop Album',
     purpose: 'Endurance test: flow for a whole album without a drop.',
-    dose: '1 album',
+    dose: '1 album (about 40 min)',
     cues: [
-      'Pick the album beforehand; do not change it during the flow',
-      'Use easy shapes between hard combos to recover; keep moving',
+      'Pick the album beforehand and do not change it during the flow',
+      'Use easy shapes between hard combos to recover without stopping',
       'If the staff drops, log it and keep going',
     ],
     targets: ['Flow', 'Coordination', 'Presence'],
@@ -2328,8 +2328,9 @@ export const AUTHOR_LIBRARY: Exercise[] = [
   {
     id: 'water.sip',
     element: 'water',
-    name: 'Water Call',
-    purpose: 'Drink a full glass now. Small drinks through the day work best.',
+    name: 'Glass of Water',
+    purpose:
+      'Drink a full glass now, one of several small drinks through the day.',
     dose: '1 glass (~250 ml)',
     cues: [
       'Stand up to get it',
@@ -2378,9 +2379,9 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '2 × 60 sec',
     cues: [
       'Feet shoulder-width, heels down',
-      'At first, a brick under the heels is fine',
-      'Press your knees out with your elbows; lift your chest',
-      'Breathe into the lower back; rock gently side to side',
+      'At first, put a brick under the heels if you need one',
+      'Press your knees out with your elbows and lift your chest',
+      'Breathe into the lower back and rock gently side to side',
     ],
     targets: ['Mobility', 'APT', 'NoFloor'],
     venues: ['desk', 'standing', 'yard'],
@@ -2395,7 +2396,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Cross one foot behind the other',
       'Reach the same-side arm up and over',
-      'Push your hip out; feel the stretch from ankle to hand',
+      'Push your hip out and feel the stretch from ankle to hand',
     ],
     targets: ['Mobility', 'NoFloor'],
     venues: ['desk', 'standing'],
@@ -2420,12 +2421,12 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'water.calf-wall-stretch',
     element: 'water',
     name: 'Calf & Achilles Stretch',
-    purpose: 'Keeps the calves and Achilles healthy for running and dancing.',
+    purpose: 'Stretches the calves and Achilles for running and dancing.',
     dose: '30 sec each leg, straight knee then bent',
     cues: [
       'Hands on the wall, one leg back, heel down',
-      'Straight knee stretches the calf; bend it to reach the Achilles',
-      'Ease in slowly; do not bounce',
+      'A straight knee stretches the calf. Bend it to reach the Achilles',
+      'Ease in slowly without bouncing',
     ],
     targets: ['Mobility', 'NoFloor'],
     venues: ['wall'],
@@ -2499,13 +2500,13 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     element: 'water',
     name: 'Front Split Progression',
     purpose:
-      'Slowly builds front split range for kicks and flips. Never force it.',
+      'Slowly builds front split range for kicks and flips, never forced.',
     dose: '60 sec each side',
     cues: [
       'Half-kneeling lunge on the mat, hands on bricks for support',
       'Slide the front heel forward, hips square',
       'Stop at a 6/10 stretch',
-      'Expect progress weekly, not daily',
+      'Check your progress weekly, not daily',
     ],
     targets: ['Mobility', 'Agility'],
     venues: ['mat'],
@@ -2516,12 +2517,12 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     element: 'water',
     name: 'Beat-Step Footwork',
     purpose: 'Dance footwork on the beat that also builds stamina.',
-    dose: '2 tracks',
+    dose: '2 songs (6–10 min)',
     cues: [
-      'Pick a breakbeat or DnB track',
+      'Pick a breakbeat or DnB song',
       'Step on the kick drum, accent the snare, stay light on your feet',
       'Add a turn or level change every 16 bars',
-      'No staff yet; focus on the feet',
+      'Leave the staff out and focus on the feet',
     ],
     targets: ['Flow', 'Agility', 'Conditioning', 'Coordination'],
     venues: ['yard', 'standing'],
@@ -2537,8 +2538,8 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Clear a space one staff length around you, plus a step',
       'Strike on the kick, spin on the snare, block on the drop',
-      'Turn from your hips; let your arms follow',
-      'Stay loose; tension hurts your wrists and your flow',
+      'Turn from your hips and let your arms follow',
+      'Stay loose, because tension hurts your wrists and your flow',
     ],
     targets: ['Flow', 'Coordination', 'Conditioning', 'Agility'],
     venues: ['yard'],
@@ -2567,14 +2568,14 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     element: 'water',
     name: 'Side Split Progression',
     purpose:
-      'Slowly builds straddle range for side and round kicks. Never force it.',
+      'Slowly builds straddle range for side and round kicks, never forced.',
     dose: '60 sec',
     cues: [
       'Wide straddle on the mat, hands on bricks in front for support',
       'Toes up, knees pointing at the ceiling',
       'Lower your hips a little each time you breathe out',
       'Stop at a 6/10 stretch',
-      'Expect progress weekly, not daily',
+      'Check your progress weekly, not daily',
     ],
     targets: ['Mobility', 'Agility'],
     venues: ['mat'],
@@ -2603,10 +2604,10 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     element: 'water',
     name: 'Off-hand Task',
     purpose: 'Do an everyday task with your weaker hand to build dexterity.',
-    dose: '1 task',
+    dose: '1 task (about 2 min)',
     cues: [
       'Brush your teeth, pour a drink or use the mouse with the other hand',
-      'Go slowly; clumsiness is normal',
+      'Go slowly',
       'Stick with one task until it feels normal',
     ],
     targets: ['Coordination', 'NoFloor'],
@@ -2637,7 +2638,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Stand and roll the sole over a ball, heel to toes',
       'Stop on the sore spots and breathe for a few seconds',
-      'Use pressure you could hold for a minute; it should not hurt',
+      'Use pressure you could hold for a minute. It should not hurt',
       'Check your toe-touch before and after',
     ],
     targets: ['Mobility', 'NoFloor'],
@@ -2651,9 +2652,9 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     purpose: 'Slow, controlled hip circles to maintain your hip range.',
     dose: '3 circles each way, each leg',
     cues: [
-      'Stand tall, hand on a wall; brace your core so only the hip moves',
+      'Stand tall with a hand on a wall, and brace your core so only the hip moves',
       'Knee up, out, around and back, as slowly as you can',
-      'Stay within the range you can control; do not swing',
+      'Stay within the range you can control, without swinging',
       'If your back moves, make the circle smaller',
     ],
     targets: ['Mobility', 'Coordination', 'NoFloor'],
@@ -2669,8 +2670,8 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '3 circles each way, each arm',
     cues: [
       'Arm forward, thumb up, then make the biggest circle you can control',
-      'Keep your ribs down and your body still; only the shoulder moves',
-      'Go slowly; the last quarter of the circle is the hardest',
+      'Keep your ribs down and your body still so only the shoulder moves',
+      'Go slowly, most of all in the last quarter of the circle',
     ],
     targets: ['Mobility', 'UCS', 'NoFloor'],
     venues: ['standing', 'desk', 'house'],
@@ -2684,7 +2685,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '8 counts each part',
     cues: [
       'Move your head side to side, shoulders still',
-      'Move your ribcage forward, back, left and right; keep hips still',
+      'Move your ribcage forward, back, left and right, hips still',
       'Then your hips, with your ribcage still',
       'Go slowly to the count before adding speed',
     ],
@@ -2718,7 +2719,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       'Move fingers, wrist, elbow, then shoulder, one after another',
       'Carry it across your chest and out the other arm',
       'Keep your shoulders level and your body still',
-      'Go both directions; start with the weaker hand every other set',
+      'Go both directions, starting with the weaker hand every other set',
     ],
     targets: ['Flow', 'Coordination', 'NoFloor'],
     venues: ['house', 'standing', 'desk'],
@@ -2799,7 +2800,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       'Pick a point at eye height and keep your eyes on it as you turn',
       'Turn your head last and bring it back to the point first',
       'Turn on the ball of one foot, arms pulled in',
-      'Turn both directions; dizziness fades with practice',
+      'Turn both directions',
     ],
     targets: ['Flow', 'Coordination', 'NoFloor'],
     venues: ['house', 'yard', 'standing'],
@@ -2879,7 +2880,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '2 min',
     cues: [
       'Shift your weight fully to one foot before the hands move',
-      'Turn from the waist to move the arms; keep shoulders relaxed',
+      'Turn from the waist to move the arms, shoulders relaxed',
       'Hands pass the centre at eye and belly height, palms turning over',
       'Move slowly and evenly, without stopping',
     ],
@@ -2923,12 +2924,12 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     id: 'water.tai-chi-walk',
     element: 'water',
     name: 'Tai Chi Walking',
-    purpose: 'Slow, deliberate tai chi walking for balance.',
+    purpose: 'Slow tai chi walking for balance.',
     dose: '2 min',
     cues: [
       'Put all your weight on one leg before the other foot moves',
       'Place the heel down with no weight, then roll your weight onto it',
-      'Keep your body level; do not rise between steps',
+      'Keep your body level without rising between steps',
       'Walk forward the length of the room, then backward',
     ],
     targets: ['Coordination', 'Flow', 'NoFloor'],
@@ -2959,8 +2960,8 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '90 sec',
     cues: [
       'Stand at a mirror and look yourself in the eye',
-      'Relax your jaw and belly; stand tall',
-      'No phone or music; just look',
+      'Relax your jaw and belly and stand tall',
+      'No phone or music. Just look',
     ],
     targets: ['Presence', 'NoFloor'],
     venues: ['standing'],
@@ -2975,7 +2976,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     cues: [
       'Sit still for three minutes first, breathing slowly',
       'Then say or write three sentences: done, skipped, tomorrow',
-      'Do not judge yourself; just note what happened',
+      'Note what happened without judging yourself',
       'Choose the element that leads tomorrow before you sleep',
     ],
     targets: ['Presence'],
@@ -3005,7 +3006,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '90 sec',
     cues: [
       'Pick one small point at eye level, a metre or two away',
-      'Rest your gaze on it; blink when you need to',
+      'Rest your gaze on it and blink when you need to',
       'Each time attention drifts, bring it back to the point',
     ],
     targets: ['Presence', 'NoFloor'],
@@ -3115,7 +3116,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
       'Feet shoulder width, knees slightly bent, weight mid-foot',
       'Arms rounded in front of the chest as if holding a large ball',
       'Shoulders down, breathe into your belly, eyes relaxed or closed',
-      'Shaking is normal; stop before you lose the position',
+      'Stop before you lose the position',
     ],
     targets: ['Presence', 'Strength', 'NoFloor'],
     venues: ['standing', 'house', 'yard'],
@@ -3129,7 +3130,7 @@ export const AUTHOR_LIBRARY: Exercise[] = [
     dose: '2 min',
     cues: [
       'Pick a flow you know: staff, dance or a form',
-      'Start and finish on purpose; do not trail off',
+      'Start and finish on purpose, without trailing off',
       'Eyes up, chest open, facing out',
       'Record it sometimes and watch it back',
     ],
@@ -3162,7 +3163,7 @@ const GAP_DRILLS: Exercise[] = [
     cues: [
       'Run on the spot, driving each knee to hip height',
       'Stay on the balls of the feet, quiet landings',
-      'Keep the chest tall; do not lean back to lift the knees',
+      'Keep the chest tall without leaning back to lift the knees',
     ],
     targets: ['Conditioning', 'Agility', 'NoFloor'],
     venues: ['standing', 'yard', 'house'],
@@ -3186,7 +3187,7 @@ const GAP_DRILLS: Exercise[] = [
   {
     id: 'fire.skater-hops',
     element: 'fire',
-    name: 'Skater Hops',
+    name: 'Skater Hop and Hold',
     purpose: 'Builds sideways power and the ankle control to land on one leg.',
     dose: '3 × 10 each side',
     cues: [
@@ -3201,8 +3202,8 @@ const GAP_DRILLS: Exercise[] = [
   {
     id: 'fire.lateral-bounds',
     element: 'fire',
-    name: 'Lateral Bounds',
-    purpose: 'Trains the hip to push you sideways, which running never does.',
+    name: 'Lateral Bounds for Distance',
+    purpose: 'Trains the hip to push you sideways.',
     dose: '3 × 8 each way',
     cues: [
       'Push off the outside foot and travel as far sideways as you can',
@@ -3217,12 +3218,12 @@ const GAP_DRILLS: Exercise[] = [
     id: 'fire.line-hops',
     element: 'fire',
     name: 'Line Hops',
-    purpose: 'Quick feet and stiff ankles, in the smallest space there is.',
+    purpose: 'Trains quick feet and stiff ankles in a small space.',
     dose: '4 × 20 sec',
     cues: [
       'Pick a line on the floor: a tile edge, a crack, a bit of tape',
       'Hop both feet over and back as fast as you can stay neat',
-      'Stay on the balls of the feet; the heels never touch down',
+      'Stay on the balls of the feet, heels off the floor',
     ],
     targets: ['Agility', 'Conditioning', 'NoFloor'],
     venues: ['standing', 'house', 'yard'],
@@ -3248,7 +3249,7 @@ const GAP_DRILLS: Exercise[] = [
     id: 'fire.star-jumps',
     element: 'fire',
     name: 'Star Jumps',
-    purpose: 'A harder jumping jack: more power from the hips each rep.',
+    purpose: 'A harder jumping jack that trains power from the hips.',
     dose: '3 × 10',
     cues: [
       'Start in a quarter squat with the hands near the shins',
@@ -3263,12 +3264,12 @@ const GAP_DRILLS: Exercise[] = [
     id: 'fire.squat-thrusts',
     element: 'fire',
     name: 'Squat Thrusts',
-    purpose: 'A burpee without the jump: conditioning that stays quiet.',
+    purpose: 'Trains conditioning like a burpee, without the jump.',
     dose: '3 × 10',
     cues: [
       'Squat, hands to the floor outside the feet',
       'Step or hop both feet back to a strong plank',
-      'Step or hop them in and stand up; no jump at the top',
+      'Step or hop them in and stand up without jumping',
     ],
     targets: ['Conditioning', 'Core', 'Strength'],
     venues: ['mat', 'yard', 'house'],
@@ -3278,7 +3279,7 @@ const GAP_DRILLS: Exercise[] = [
     id: 'fire.sprawls',
     element: 'fire',
     name: 'Sprawls',
-    purpose: 'Gets you to the floor and back up fast, which is a skill.',
+    purpose: 'Trains getting to the floor and back up fast.',
     dose: '3 × 8',
     cues: [
       'Drop the hands down and kick both legs back, hips to the floor',
@@ -3293,7 +3294,8 @@ const GAP_DRILLS: Exercise[] = [
     id: 'fire.sit-outs',
     element: 'fire',
     name: 'Sit-Outs',
-    purpose: 'Rotation through the hips and shoulders under your own weight.',
+    purpose:
+      'Trains rotation through the hips and shoulders under your own weight.',
     dose: '3 × 10 each side',
     cues: [
       'Start on hands and toes with the knees just off the floor',
@@ -3324,7 +3326,7 @@ const GAP_DRILLS: Exercise[] = [
     id: 'fire.pike-pushups',
     element: 'fire',
     name: 'Pike Push-Ups',
-    purpose: 'Builds the overhead press with nothing but the floor.',
+    purpose: 'Builds overhead pressing strength with no equipment.',
     dose: '3 × 6',
     cues: [
       'From a plank, walk the feet in and lift the hips into an upside-down V',
@@ -3339,12 +3341,12 @@ const GAP_DRILLS: Exercise[] = [
     id: 'fire.wall-handstand',
     element: 'fire',
     name: 'Wall Handstand Hold',
-    purpose: 'Shoulder strength and the nerve to be upside down.',
+    purpose: 'Builds shoulder strength and gets you used to being upside down.',
     dose: '3 × 20 sec',
     cues: [
       'Face away from the wall, hands a palm-length from it',
       'Walk the feet up until your hips stack over your shoulders',
-      'Push the floor away and keep the ribs down; come down before you wobble',
+      'Push the floor away and keep the ribs down. Come down before you wobble',
     ],
     targets: ['Strength', 'Coordination'],
     venues: ['wall', 'mat'],
@@ -3355,12 +3357,11 @@ const GAP_DRILLS: Exercise[] = [
     id: 'earth.forward-lunge',
     element: 'earth',
     name: 'Forward Lunges',
-    purpose:
-      'Single-leg strength, and the one pattern the library was missing.',
+    purpose: 'Builds strength in one leg at a time.',
     dose: '3 × 8 each leg',
     cues: [
       'Step forward and drop the back knee toward the floor',
-      'Front shin stays near vertical; the knee does not dive past the toes',
+      'Keep the front shin near vertical, with the knee no further forward than the toes',
       'Push back through the front heel to stand',
     ],
     targets: ['Strength', 'Mobility'],
@@ -3371,7 +3372,8 @@ const GAP_DRILLS: Exercise[] = [
     id: 'earth.reverse-lunge',
     element: 'earth',
     name: 'Reverse Lunges',
-    purpose: 'The same strength as a forward lunge, easier on the knee.',
+    purpose:
+      'Builds the same strength as a forward lunge and is easier on the knee.',
     dose: '3 × 8 each leg',
     cues: [
       'Step backwards and lower the back knee toward the floor',
@@ -3385,8 +3387,9 @@ const GAP_DRILLS: Exercise[] = [
   {
     id: 'earth.walking-lunge',
     element: 'earth',
-    name: 'Walking Lunges',
-    purpose: 'Lunges that have to balance between reps, like walking does.',
+    name: 'Walking Lunges (Bodyweight)',
+    purpose:
+      'Trains balance by stepping from one lunge straight into the next.',
     dose: '3 × 10 steps',
     cues: [
       'Step through into the next lunge rather than stepping back to the middle',
@@ -3401,7 +3404,7 @@ const GAP_DRILLS: Exercise[] = [
     id: 'earth.calf-raises',
     element: 'earth',
     name: 'Calf Raises',
-    purpose: 'Calves and ankles, which are what give out on a long night.',
+    purpose: 'Strengthens the calves and ankles for long nights of dancing.',
     dose: '3 × 20',
     cues: [
       'Stand tall, rise onto the balls of the feet as high as they go',
@@ -3416,12 +3419,12 @@ const GAP_DRILLS: Exercise[] = [
     id: 'earth.single-leg-calf-raise',
     element: 'earth',
     name: 'Single-Leg Calf Raises',
-    purpose: 'The calf raise that actually loads a calf, one leg at a time.',
+    purpose: 'Strengthens one calf at a time.',
     dose: '3 × 12 each leg',
     cues: [
       'Stand on one foot, fingertips on a wall for balance only',
       'Rise as high as you can and lower under control',
-      'Let the hip stay level; do not hitch it up to help',
+      'Keep the hip level, not hitched up to help',
     ],
     targets: ['Strength', 'NoFloor'],
     venues: ['standing', 'wall', 'house'],
@@ -3436,7 +3439,7 @@ const GAP_DRILLS: Exercise[] = [
     cues: [
       'Bridge up and squeeze the glutes, ribs down',
       'Lift one knee without letting that hip drop',
-      'Swap slowly; the pelvis staying level is the whole exercise',
+      'Swap slowly and keep the pelvis level',
     ],
     targets: ['APT', 'Core', 'Strength'],
     venues: ['mat'],
@@ -3446,12 +3449,12 @@ const GAP_DRILLS: Exercise[] = [
     id: 'earth.nordic-negative',
     element: 'earth',
     name: 'Nordic Negatives',
-    purpose: 'Hamstring strength at long length, which protects a sprint.',
+    purpose: 'Strengthens the hamstrings at long length, for sprinting.',
     dose: '3 × 4',
     cues: [
       'Kneel on something soft with the ankles hooked under a solid edge',
       'Lower forward as slowly as you can with the hips straight',
-      'Catch yourself with the hands and push back up; going slow is the point',
+      'Catch yourself with the hands, then push back up',
     ],
     targets: ['Strength'],
     venues: ['mat', 'house'],
@@ -3481,12 +3484,12 @@ const GAP_DRILLS: Exercise[] = [
     id: 'water.ninety-ninety',
     element: 'water',
     name: '90/90 Hip Switch',
-    purpose: 'Opens both hips through the rotation sitting takes away.',
+    purpose: 'Trains rotation in both hips.',
     dose: '2 × 10 switches',
     cues: [
       'Sit with both knees bent at right angles, one leg in front, one out',
       'Keep the chest tall and sweep the knees across to the other side',
-      'Let the feet stay planted; move the hips, not the shoulders',
+      'Keep the feet planted and move the hips, not the shoulders',
     ],
     targets: ['Mobility', 'APT'],
     venues: ['mat'],
@@ -3496,12 +3499,12 @@ const GAP_DRILLS: Exercise[] = [
     id: 'water.ankle-rocks',
     element: 'water',
     name: 'Ankle Rocks',
-    purpose: 'Ankle range, which decides how deep a squat can go.',
+    purpose: 'Trains ankle range for deeper squats.',
     dose: '2 × 12 each side',
     cues: [
       'Half-kneel with the front foot flat and a wall a hand-span ahead',
       'Drive the front knee forward over the toes, heel glued down',
-      'Stop when the heel wants to lift; that is your range today',
+      'Stop when the heel starts to lift',
     ],
     targets: ['Mobility'],
     venues: ['mat', 'wall', 'house'],
@@ -3511,12 +3514,12 @@ const GAP_DRILLS: Exercise[] = [
     id: 'water.open-book',
     element: 'water',
     name: 'Open-Book Rotation',
-    purpose: 'Rotation through the upper back, where a desk takes it first.',
+    purpose: 'Trains rotation through the upper back.',
     dose: '2 × 8 each side',
     cues: [
       'Lie on your side, knees bent up, arms stacked in front',
       'Open the top arm across and follow the hand with your eyes',
-      'Keep the knees stacked and down; the ribs do the turning',
+      'Keep the knees stacked and down, and turn from the ribs',
     ],
     targets: ['Mobility', 'UCS'],
     venues: ['mat'],
@@ -3525,8 +3528,9 @@ const GAP_DRILLS: Exercise[] = [
   {
     id: 'water.thread-the-needle',
     element: 'water',
-    name: 'Thread the Needle',
-    purpose: 'Rotation and a shoulder stretch, from hands and knees.',
+    name: 'Thread the Needle Hold',
+    purpose:
+      'Stretches the shoulder and turns the upper back, from hands and knees.',
     dose: '2 × 8 each side',
     cues: [
       'On hands and knees, slide one arm under the other across the floor',
@@ -3547,7 +3551,7 @@ const GAP_DRILLS: Exercise[] = [
     cues: [
       'Lie face down, arms out in a Y, thumbs up',
       'Lift the arms a few inches by sliding the shoulder blades down',
-      'Keep the neck long and the forehead near the floor; do not crane up',
+      'Keep the neck long and the forehead near the floor, not craning up',
     ],
     targets: ['UCS', 'Strength'],
     venues: ['mat'],
@@ -3558,7 +3562,7 @@ const GAP_DRILLS: Exercise[] = [
     id: 'heart.posture-reset',
     element: 'heart',
     name: 'Posture Reset',
-    purpose: 'Puts you back into a tall shape before it becomes a habit.',
+    purpose: 'Brings you back to a tall posture in 30 seconds.',
     dose: '30 sec',
     cues: [
       'Stand, feet under the hips, and grow a little taller through the crown',
@@ -3588,7 +3592,7 @@ const GAP_DRILLS: Exercise[] = [
     id: 'heart.hands-off',
     element: 'heart',
     name: 'Hands Off',
-    purpose: 'One minute without the phone, to find out how that feels.',
+    purpose: 'Trains you to go one minute without picking up your phone.',
     dose: '1 min',
     cues: [
       'Put the phone face down and out of reach',
@@ -3609,10 +3613,10 @@ const GAP_DRILLS: Exercise[] = [
  * lasts**. Most of what is sold here works for an afternoon, and an app
  * that lets somebody believe otherwise has lied to them.
  *
- * So the drainage drills say *hours, not weeks*. The jaw drill says it
- * will not reshape a jaw. The scalp drill does not claim hair. And the
- * two with the largest effect by a distance — sunscreen and enough
- * protein — are grouped together and labelled as such, because they are
+ * So the drainage drills say their effect lasts a few hours. The jaw
+ * drill says it will not change a jaw's shape. The scalp drill does not
+ * claim hair. And the two with the largest effect by a distance —
+ * sunscreen and enough protein — are grouped together, because they are
  * dull and everything else is more fun to do.
  *
  * Deliberately absent: jawline exercises, tongue posture, dry brushing,
@@ -3624,10 +3628,11 @@ const LOOK_DRILLS: Exercise[] = [
     id: 'water.neck-drainage',
     element: 'water',
     name: 'Neck Drainage',
-    purpose: 'Clears the route the face drains into. Do this one first.',
+    purpose:
+      'Moves fluid down the sides of the neck, before you drain the face.',
     dose: '10 slow strokes each side',
     cues: [
-      'Flat fingers, barely any pressure — skin moves, muscle does not',
+      'Flat fingers and barely any pressure, so the skin moves but the muscle does not',
       'Stroke down the side of the neck toward the collarbone',
       'Slow. Pressing harder does not move more fluid',
     ],
@@ -3641,12 +3646,12 @@ const LOOK_DRILLS: Exercise[] = [
     element: 'water',
     name: 'Face Drainage',
     purpose:
-      'Moves fluid that pooled overnight, so the face looks less puffy. Real, and temporary — hours, not weeks.',
+      'Moves fluid that pooled overnight so the face looks less puffy for a few hours.',
     dose: '10 strokes each area',
     cues: [
       'Do the neck first or the fluid has nowhere to go',
       'From the middle of the face outward, then down in front of the ear',
-      'Lightest touch you can manage; this is not a massage',
+      'Use the lightest touch you can, lighter than a massage',
     ],
     targets: ['Appearance', 'NoFloor'],
     venues: ['desk', 'standing', 'house'],
@@ -3659,9 +3664,9 @@ const LOOK_DRILLS: Exercise[] = [
     purpose: 'Eases morning puffiness under the eyes.',
     dose: '3 passes each side',
     cues: [
-      'Ring fingers only — they press the least',
+      'Use only your ring fingers, because they press the least',
       'Tap or glide from the inner corner outward along the bone',
-      'Never drag the skin; if it moves with your finger, ease off',
+      'Never drag the skin. If it moves with your finger, ease off',
     ],
     targets: ['Appearance', 'NoFloor'],
     venues: ['desk', 'standing', 'house'],
@@ -3671,8 +3676,7 @@ const LOOK_DRILLS: Exercise[] = [
     id: 'water.jaw-release',
     element: 'water',
     name: 'Jaw Release',
-    purpose:
-      'Eases a jaw that clenches. It softens how the jaw sits; it does not change its shape.',
+    purpose: 'Relaxes a jaw that clenches, without changing its shape.',
     dose: '60 sec each side',
     cues: [
       'Find the muscle a finger-width in front of the ear and bite to feel it',
@@ -3689,11 +3693,11 @@ const LOOK_DRILLS: Exercise[] = [
     element: 'water',
     name: 'Gua Sha',
     purpose:
-      'The drainage drill done slowly with a tool. Same job, more thorough; the same hours of effect.',
+      'Drains the face slowly with a tool, and the effect lasts a few hours.',
     dose: '3 passes each area',
     cues: [
       'A stone if you have one, the flat of your knuckles if not',
-      'Slick skin first — dry dragging marks the face and does nothing',
+      'Slick the skin first, because dragging on dry skin marks the face',
       'Hold the tool almost flat and sweep outward, then down the neck',
     ],
     targets: ['Appearance', 'NoFloor'],
@@ -3705,7 +3709,7 @@ const LOOK_DRILLS: Exercise[] = [
     element: 'water',
     name: 'Scalp Massage',
     purpose:
-      'Loosens a scalp that tightens under stress, and eases the headache that comes with it. No effect on hair.',
+      'Loosens a scalp that tightens under stress and eases the headache that comes with it.',
     dose: '2 min',
     cues: [
       'Fingertips flat, move the scalp over the skull rather than sliding the hair',
@@ -3721,12 +3725,12 @@ const LOOK_DRILLS: Exercise[] = [
     element: 'water',
     name: 'Cold Face Rinse',
     purpose:
-      'Cold tightens and de-puffs the face for an hour or two. Good before you go out, useless as a routine.',
+      'Rinses the face with cold water so it looks less puffy for an hour or two.',
     dose: '30 sec',
     cues: [
       'Cold tap water, cupped hands, over the whole face',
       'Longest around the eyes and the jawline',
-      'Pat dry; rubbing undoes the point of it',
+      'Pat your face dry instead of rubbing',
     ],
     targets: ['Appearance', 'NoFloor'],
     venues: ['house'],
@@ -3736,8 +3740,7 @@ const LOOK_DRILLS: Exercise[] = [
     id: 'water.calf-pumps',
     element: 'water',
     name: 'Calf Pumps',
-    purpose:
-      'Pumps fluid back out of the ankles after a long day upright. The calf is the pump; nothing else does this job.',
+    purpose: 'Moves fluid out of the ankles after a long day on your feet.',
     dose: '2 × 20',
     cues: [
       'Sitting or standing, rise onto the toes and lower slowly',
@@ -3752,13 +3755,11 @@ const LOOK_DRILLS: Exercise[] = [
     id: 'heart.sunscreen',
     element: 'heart',
     name: 'Sunscreen',
-    purpose:
-      'Most visible facial ageing is sun damage. Of everything on this list, this is the one with the largest effect — by a distance.',
+    purpose: 'Blocks the sun damage that causes most visible skin ageing.',
     dose: 'Once, in the morning',
     cues: [
       'Face, ears and the back of the neck',
-      'Daylight is enough; it does not have to be sunny',
-      'If you only ever do one thing here, do this one',
+      'Put it on in any daylight, sunny or not',
     ],
     targets: ['Appearance', 'NoFloor'],
     venues: ['desk', 'house', 'standing'],
@@ -3768,13 +3769,12 @@ const LOOK_DRILLS: Exercise[] = [
     id: 'heart.protein-check',
     element: 'heart',
     name: 'Protein Check',
-    purpose:
-      'Losing weight without enough protein takes muscle with it, and a face that has lost muscle reads older, not leaner.',
+    purpose: 'Checks that you eat enough protein to keep your muscle.',
     dose: 'Once a day',
     cues: [
       'A palm of protein at each main meal is the rough target',
-      'Count the day you have had, not the day you meant to have',
-      'Short? The next meal is the fix, not tomorrow',
+      'Count the protein you have eaten so far today',
+      'If you are short, add protein to your next meal',
     ],
     targets: ['Appearance', 'Fuel', 'NoFloor'],
     venues: ['desk', 'house', 'standing'],
@@ -3784,13 +3784,12 @@ const LOOK_DRILLS: Exercise[] = [
     id: 'heart.screens-down',
     element: 'heart',
     name: 'Screens Down',
-    purpose:
-      'Short sleep shows in the face faster than missed training does: eyes, colour, the lot.',
+    purpose: 'Puts screens away 30 minutes before bed.',
     dose: '30 min before bed',
     cues: [
       'Phone out of the room, not face down beside you',
       'Lights low from here on',
-      'If you are going to break this, break it on purpose rather than by drifting',
+      'Skip it only by choice, not by losing track of time',
     ],
     targets: ['Appearance', 'Presence', 'NoFloor'],
     venues: ['house'],
@@ -3800,13 +3799,12 @@ const LOOK_DRILLS: Exercise[] = [
     id: 'heart.sleep-time',
     element: 'heart',
     name: 'Set a Sleep Time',
-    purpose:
-      'The same bedtime most nights does more for how you look than any single late night ruins.',
+    purpose: 'Sets one bedtime to keep on most nights.',
     dose: 'Once, in the evening',
     cues: [
-      'Pick the hour you are actually going to be in bed',
+      'Pick a time you can be in bed by most nights',
       'Work back thirty minutes and put Screens Down there',
-      'A night off does not reset it; the average is what shows',
+      'After a late night, go back to the same bedtime',
     ],
     targets: ['Appearance', 'Presence', 'NoFloor'],
     venues: ['house', 'desk'],
@@ -3839,12 +3837,12 @@ const FLUID_DRILLS: Exercise[] = [
     element: 'water',
     name: 'Legs Up, Pump',
     purpose:
-      'Clears fluid out of the legs faster than elevation alone: gravity brings it back, the calf pushes it.',
+      'Moves fluid out of the legs by raising them and moving the ankles.',
     dose: '3 min',
     cues: [
       'Lie with the legs up a wall, backside close to the skirting',
       'Point and flex the ankles slowly the whole time',
-      'Breathe out longer than you breathe in; the belly pump helps too',
+      'Breathe out longer than you breathe in',
     ],
     targets: ['Appearance', 'Mobility'],
     venues: ['mat', 'wall'],
@@ -3855,11 +3853,11 @@ const FLUID_DRILLS: Exercise[] = [
     element: 'water',
     name: 'Salt Check',
     purpose:
-      'A salty evening shows up as a puffy morning. Naming it stops you blaming fat for water.',
+      'Checks whether a puffy morning came from a salty meal the night before.',
     dose: 'Once, in the morning',
     cues: [
-      'Puffy? Think back to last night: takeaway, sauces, crisps, cured meat',
-      'Drink normally today — cutting water makes the body hold more, not less',
+      'If you look puffy, think back to last night: takeaway, sauces, crisps, cured meat',
+      'Drink normally today, because cutting water makes the body hold more',
       'Fruit and veg bring potassium, which is what balances it back out',
     ],
     targets: ['Appearance', 'Fuel', 'NoFloor'],
@@ -3871,7 +3869,7 @@ const FLUID_DRILLS: Exercise[] = [
     element: 'water',
     name: 'Contrast Rinse',
     purpose:
-      'Hot then cold on the legs squeezes and releases the vessels, which shifts fluid out of the ankles.',
+      'Uses hot then cold water on the legs to move fluid out of the ankles.',
     dose: '3 rounds',
     cues: [
       'End of a shower: warm for thirty seconds, cold for thirty, on the legs',
@@ -3887,12 +3885,12 @@ const FLUID_DRILLS: Exercise[] = [
     element: 'heart',
     name: 'Read the Trend',
     purpose:
-      'A pound of fat takes a week of work. A pound of water takes a salty dinner. One morning tells you nothing; a fortnight tells you everything.',
+      'Checks your weight trend over two weeks, since daily weight changes are mostly water.',
     dose: 'Once a week',
     cues: [
       'Open Goals and look at the line, not the newest number',
       'Measure the same way: same time, before eating, after the loo',
-      'Up this morning and down on the fortnight means it is working',
+      'Go by the two-week line, even if this morning is up',
     ],
     targets: ['Appearance', 'Presence', 'NoFloor'],
     venues: ['desk', 'house', 'standing'],
@@ -3932,7 +3930,7 @@ const WAIST_DRILLS: Exercise[] = [
     element: 'earth',
     name: 'Stomach Vacuum',
     purpose:
-      'Trains the deep layer that wraps the waist like a belt. The one drill here that changes the width rather than the strength — though what makes a core visible is body fat, not this.',
+      'Trains the deep muscle that wraps around the waist (transverse abdominis).',
     dose: '4 × 15 sec',
     cues: [
       'Breathe all the way out, then a little more',
@@ -3948,12 +3946,12 @@ const WAIST_DRILLS: Exercise[] = [
     element: 'earth',
     name: 'Ribs Down',
     purpose:
-      'Stacks the ribs over the pelvis. A flared rib reads as a thicker middle at any body fat, and this is what a hollow hold is teaching you to hold all day.',
+      'Trains you to keep the lower ribs down over the pelvis, as in a hollow hold.',
     dose: '5 slow breaths',
     cues: [
       'Lie down, knees bent, and feel the lower ribs flare up away from the floor',
       'Breathe out long and let the ribs settle down and together',
-      'Keep them there through the next breath in — that position is the point',
+      'Keep them there through the next breath in',
     ],
     targets: ['Core', 'APT', 'Hourglass', 'Breath'],
     venues: ['mat'],
@@ -3964,8 +3962,7 @@ const WAIST_DRILLS: Exercise[] = [
     id: 'earth.towel-rollout',
     element: 'earth',
     name: 'Towel Rollout',
-    purpose:
-      'The hardest anti-extension drill you can do without a wheel: the core stops the back arching as the arms travel away.',
+    purpose: 'Trains the core to stop the back arching as the arms slide away.',
     dose: '3 × 6',
     cues: [
       'Kneel on a mat with both hands on a towel, on a floor it will slide on',
@@ -3980,13 +3977,12 @@ const WAIST_DRILLS: Exercise[] = [
     id: 'earth.pallof-press',
     element: 'earth',
     name: 'Pallof Press',
-    purpose:
-      'Trains the core to resist a twist, which is most of what it does in life. Builds a strong middle without the loaded rotation that thickens a waist.',
+    purpose: 'Trains the core to resist twisting.',
     dose: '3 × 8 each side',
     cues: [
       'Anchor a band at chest height and stand side-on, feet planted',
       'Hold the band at the chest and press it straight out in front',
-      'The band wants to turn you; nothing above the hips moves. Slowly back in',
+      'Keep everything above the hips still as the band pulls. Bring it back in slowly',
     ],
     targets: ['Core', 'Strength', 'NoFloor'],
     venues: ['standing', 'house', 'yard'],
@@ -3996,8 +3992,7 @@ const WAIST_DRILLS: Exercise[] = [
     id: 'earth.side-plank-reach',
     element: 'earth',
     name: 'Side Plank Reach-Through',
-    purpose:
-      'Works the obliques through their range with nothing but bodyweight, which is how you want them trained if a narrow waist is the aim.',
+    purpose: 'Works the obliques through their full range.',
     dose: '3 × 8 each side',
     cues: [
       'Side plank on the forearm, hips stacked and lifted',

@@ -216,8 +216,12 @@ export function adaptDrill(
   const swap = (why: string, tail: (alt: Exercise) => string): Adapted => {
     const alt = indoorAlternative(drill, seed, room);
     return alt
-      ? {drill: alt, note: `${why} — ${tail(alt)}`, swapped: true}
-      : {drill, note: `${why} — only if it's safe outside`, swapped: false};
+      ? {drill: alt, note: `${why}. ${tail(alt)}`, swapped: true}
+      : {
+          drill,
+          note: `${why}. Train outside only if it is safe.`,
+          swapped: false,
+        };
   };
 
   const rainText =
@@ -238,29 +242,29 @@ export function adaptDrill(
     : undefined;
   if (off) {
     return inside
-      ? {drill, note: `${off} — do it inside`, swapped: false}
-      : swap(off, alt => `${alt.name} inside instead`);
+      ? {drill, note: `${off}. Do it inside.`, swapped: false}
+      : swap(off, alt => `Do ${alt.name} inside instead.`);
   }
   if (c.dark && isRun(drill)) {
     const until = c.firstLight ? ` till ${clockHM(c.firstLight)}` : '';
     if (prefs.runInDark) {
       return {
         drill,
-        note: `Dark${until} — headlamp and reflective gear`,
+        note: `Dark${until}. Wear a headlamp and reflective gear.`,
         swapped: false,
       };
     }
     return swap(
       `Dark${until}`,
-      alt => `${alt.name} inside; run after first light`,
+      alt => `Do ${alt.name} inside. Run after first light.`,
     );
   }
   if (c.rain) {
     return {
       drill,
       note: isRun(drill)
-        ? `${rainText} — take shorter strides, wear something bright`
-        : `${rainText} — watch your footing and your grip`,
+        ? `${rainText}. Take shorter strides and wear something bright.`
+        : `${rainText}. Watch your footing and your grip.`,
       swapped: false,
     };
   }
@@ -268,24 +272,24 @@ export function adaptDrill(
     return {
       drill,
       note: inside
-        ? 'Bugs likely — do it inside'
-        : 'Bugs likely — repellent first',
+        ? 'Bugs likely. Do it inside.'
+        : 'Bugs likely. Put on repellent first.',
       swapped: false,
     };
   }
   if (c.heat === 'caution') {
     return {
       drill,
-      note: `Feels ${temp(c.feelsC)} — ${
-        isRun(drill) ? 'easy pace, ' : ''
-      }drink first`,
+      note: `Feels ${temp(c.feelsC)}. ${
+        isRun(drill) ? 'Keep an easy pace and drink first.' : 'Drink first.'
+      }`,
       swapped: false,
     };
   }
   if (c.cold) {
     return {
       drill,
-      note: `Feels ${temp(c.feelsC)} — warm up inside first`,
+      note: `Feels ${temp(c.feelsC)}. Warm up inside first.`,
       swapped: false,
     };
   }

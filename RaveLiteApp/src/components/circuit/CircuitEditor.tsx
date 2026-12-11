@@ -1,8 +1,8 @@
 /**
  * CircuitEditor — Layer 2 editor for one CustomCircuit.
  *
- * Composes a name input, an ordered leg list, and an action footer.
- * Leg edits open the LegEditor inline (Layer 3 takeover).
+ * Composes a name input, an ordered step list (legs in code), and an
+ * action footer. Step edits open the LegEditor inline (Layer 3 takeover).
  *
  * Engage runs the circuit immediately via the parent's onEngage —
  * does NOT auto-save. Save commits the draft to storage and returns
@@ -131,10 +131,10 @@ export function CircuitEditor({
 
       {/* Legs */}
       <Section
-        label={`Legs (${draft.legs.length}) · ${fmtTotal(total)}`}
+        label={`Steps (${draft.legs.length}) · ${fmtTotal(total)}`}
         right={
           <Tap variant="plain" color={accentDim} onPress={onAddLeg}>
-            <Text style={[styles.toggle, {color: accentDim}]}>+ add leg</Text>
+            <Text style={[styles.toggle, {color: accentDim}]}>+ add step</Text>
           </Tap>
         }>
         {draft.legs.map((l, i) => (
@@ -147,7 +147,7 @@ export function CircuitEditor({
         ))}
         {draft.legs.length === 0 && (
           <Text style={styles.emptyText}>
-            No legs yet. Tap + add leg to add one.
+            No steps yet. Tap + add step to add one.
           </Text>
         )}
       </Section>

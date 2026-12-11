@@ -8,7 +8,7 @@
  *
  * So this goes first and says two things: what RaveLite does, in the
  * concrete (it chimes, you answer, that is the whole mechanic), and what
- * is about to happen (six questions, skippable, nothing leaves the
+ * is about to happen (six questions, skippable, and what leaves the
  * phone). The warning follows immediately after, and Skip is not offered
  * until it has — see SetupFlow.
  *
@@ -42,7 +42,6 @@ export function WelcomeCard() {
         </Text>
         <Text style={styles.body}>
           Answer it from the notification and carry on with what you were doing.
-          You never go anywhere to train.
         </Text>
       </View>
       <View style={[styles.card, {borderColor: palette.border}]}>
@@ -60,8 +59,9 @@ export function WelcomeCard() {
           at a beginner's level.
         </Text>
         <Text style={styles.body}>
-          Everything you log stays on this phone. There is no account. Nothing
-          is sent anywhere.
+          Everything you log stays on this phone. There is no account. If you
+          set a place for weather, the app sends Open-Meteo a location rounded
+          to about 10 km, or the town name you type, to get the forecast.
         </Text>
       </View>
     </View>

@@ -32,7 +32,7 @@ export function WindowRow({window: w, onPress}: Props) {
       <View style={styles.body}>
         <Text style={styles.label}>{w.label}</Text>
         <Text style={styles.meta}>
-          {dayLabel} · {w.startTime}–{w.endTime} · {w.slots.length} slot
+          {dayLabel} · {w.startTime}–{w.endTime} · {w.slots.length} chime
           {w.slots.length === 1 ? '' : 's'}
         </Text>
       </View>

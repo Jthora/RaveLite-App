@@ -15,8 +15,7 @@ import type {SetPrescription} from '../program/types';
  * shell) is responsible for committing `writes` to the journal via
  * `append()` and persisting the new `state` if it cares to.
  *
- * Invariants enforced here (see
- * `docs/always-on-screen/initial-development/01-requirements/interaction-states.md`):
+ * Invariants enforced here (see docs/architecture.md, The chime lifecycle):
  *
  *  - At most one pulse is in the `active` state at any moment.
  *  - A `queued` pulse whose `fireAt` arrives while another pulse is
@@ -30,7 +29,7 @@ import type {SetPrescription} from '../program/types';
  *    the in-memory list once their journal write is emitted.
  */
 
-/** Default plan-window timeout — 8 min — per FR + interaction-states. */
+/** Default answer window for a chime: 8 min. See docs/architecture.md#the-chime-lifecycle. */
 export const DEFAULT_ACTIVE_WINDOW_MS = 8 * 60 * 1000;
 /** Default snooze duration — 5 min. */
 export const DEFAULT_SNOOZE_MS = 5 * 60 * 1000;

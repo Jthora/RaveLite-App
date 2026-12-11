@@ -16,6 +16,7 @@ import type {MoveId} from '../exercises/moves';
 import type {SetPrescription, TrackId} from '../program/types';
 import {
   AGE_GROUP,
+  GRADES_LINE,
   STANDARD_EVENTS,
   markFor,
   type Sex,
@@ -33,7 +34,7 @@ import {ELEMENTS, type ElementId} from '../../theme/elements';
  * carry why they exist and their ladder; attributes carry what they are.
  * This turns all of that into one shape the card view can render, with
  * links: a round lists its moves, a drill points back at its track, a
- * track lists the variations you climb through.
+ * track lists the steps you climb through.
  */
 
 export type InfoRef =
@@ -73,7 +74,7 @@ export interface InfoCard {
   /** The things inside this one. */
   parts?: readonly InfoLink[];
   partsTitle?: string;
-  /** Where it sits: its track, its variations. */
+  /** Where it sits: its track, its steps. */
   related?: readonly InfoLink[];
   relatedTitle?: string;
 }
@@ -161,7 +162,7 @@ function drillCard(exercise: Exercise): InfoCard {
             move: moveForTrack(home.track.id),
             detail: home.partner
               ? 'Partner drill, done after its sets'
-              : 'One of its variations',
+              : 'One of its steps',
           },
         ]
       : undefined,
@@ -208,7 +209,9 @@ function trackCard(id: TrackId): InfoCard | undefined {
       move: moveForExercise(step.exerciseId),
       detail:
         state && i === state.rung
-          ? `You are here · next step at ${step.graduateAt}${setUnit(track)}`
+          ? `You are here. Next step opens at ${step.graduateAt}${setUnit(
+              track,
+            )}`
           : i < (state?.rung ?? 0)
           ? 'Done'
           : `Opens at ${
@@ -219,7 +222,7 @@ function trackCard(id: TrackId): InfoCard | undefined {
     related: track.partners.map(p => ({
       ref: {kind: 'drill' as const, id: p.exerciseId},
       label: EXERCISES.get(p.exerciseId)?.name ?? p.exerciseId,
-      detail: `Done after its sets · ${p.seconds} sec`,
+      detail: `${p.seconds} sec, after its sets`,
       element: EXERCISES.get(p.exerciseId)?.element,
       move: moveForExercise(p.exerciseId),
     })),
@@ -228,9 +231,9 @@ function trackCard(id: TrackId): InfoCard | undefined {
 
 /** What the grid's three columns mean, in words (see `attributes.ts`). */
 const MODALITY_WORD: Record<Modality, string> = {
-  cardinal: 'starting',
-  fixed: 'holding',
-  mutable: 'changing',
+  cardinal: 'Starting',
+  fixed: 'Holding',
+  mutable: 'Changing',
 };
 
 function attributeCard(id: AttributeId): InfoCard {
@@ -240,7 +243,7 @@ function attributeCard(id: AttributeId): InfoCard {
   if (standing) {
     meta.push(
       standing.practice >= 85
-        ? `Level ${standing.level} · practice cannot raise it further`
+        ? `Level ${standing.level}. Training cannot raise it further`
         : `Level ${standing.level}. ${standing.xp} of ${
             standing.toNext
           } points to level ${standing.practice + 1}`,
@@ -259,17 +262,17 @@ function attributeCard(id: AttributeId): InfoCard {
   }
   meta.push(
     attribute.events.length === 0
-      ? 'No test for this yet. Only practice raises it'
-      : 'Passing a test can raise it past 85',
+      ? 'No test for this yet. Training raises it to 85 at most'
+      : 'Above 85, only a passed test raises it',
   );
   // No `Sign: Aries` line. It was the author's frame for the grid, it
   // changed nothing, and it explained nothing to anybody who did not
   // already hold the frame.
   return {
     title: attribute.name,
-    subtitle: `${ELEMENTS[attribute.element].name} · ${
+    subtitle: `${ELEMENTS[attribute.element].name}, ${
       MODALITY_WORD[attribute.modality]
-    }`,
+    } column`,
     element: attribute.element,
     what: attribute.gist,
     how: [attribute.how],
@@ -376,9 +379,7 @@ function eventCard(id: string): InfoCard | undefined {
     metaLines: true,
     meta: [
       ...marks,
-      marks.length > 0
-        ? 'Grades run evenly from the passing minimum to the top score.'
-        : '',
+      marks.length > 0 ? GRADES_LINE : '',
       official
         ? `${
             table === 'male'

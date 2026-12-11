@@ -86,14 +86,14 @@ export function ChimesPanel() {
       </Text>
       <Text style={styles.body}>
         {respectDnd
-          ? 'Chimes play at alarm volume. When the phone is on silent, vibrate or Do Not Disturb, they follow it.'
+          ? 'Chimes play at alarm volume. When the phone is on silent, vibrate or Do Not Disturb, chimes do not sound.'
           : 'Chimes play at alarm volume, even in silent mode and Do Not Disturb.'}
       </Text>
 
       {!hasDeviceModule() ? (
         <Text style={styles.warn}>
-          This build has no chime player. Chimes use notification sounds until
-          the app is rebuilt.
+          This copy of RaveLite cannot play chime sounds, so chimes use
+          notification sounds. Install the latest version.
         </Text>
       ) : alarm && alarm.current === 0 ? (
         <Text style={styles.warn}>
@@ -115,7 +115,7 @@ export function ChimesPanel() {
         }}
       />
 
-      <Text style={styles.label}>Per element · tap ▶ to test</Text>
+      <Text style={styles.label}>Per element. Tap ▶ to test.</Text>
       {elementVolumes().map(({element, percent}) => {
         const el = ELEMENTS[element];
         return (
@@ -162,8 +162,8 @@ export function ChimesPanel() {
             </Text>
             <Text style={styles.meta}>
               {respectDnd
-                ? 'On: silent mode and Do Not Disturb mute chimes. You still get the notification.'
-                : 'Off: chimes always sound.'}
+                ? 'Silent mode and Do Not Disturb mute chimes. You still get the notification.'
+                : 'Chimes always sound.'}
             </Text>
           </View>
           <Text

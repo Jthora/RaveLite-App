@@ -8,6 +8,7 @@ import {
   V5_DEFAULT_PLAN,
   V6_DEFAULT_PLAN,
   runMigrations,
+  withRenamedLabels,
 } from '../migrations';
 import {DEFAULT_ACTIVE_HOURS} from '../../domain/ambient/types';
 import {
@@ -153,7 +154,8 @@ describe('v4', () => {
     store.set(KEYS.planCurrent, JSON.stringify(plan));
     runMigrations(NOW);
     expect(json(KEYS.activeHours)).toEqual(hours);
-    expect(json(KEYS.planCurrent)).toEqual(plan);
+    // Only v14's new window names reach it.
+    expect(json(KEYS.planCurrent)).toEqual(withRenamedLabels(plan));
   });
 });
 
@@ -205,7 +207,8 @@ describe('v7', () => {
     store.set(KEYS.schemaVersion, 6);
     store.set(KEYS.planCurrent, JSON.stringify(mine));
     runMigrations(NOW);
-    expect(json(KEYS.planCurrent)).toEqual(mine);
+    // Only v14's new window names reach it.
+    expect(json(KEYS.planCurrent)).toEqual(withRenamedLabels(mine));
   });
 });
 
@@ -337,6 +340,95 @@ describe('v13', () => {
     runMigrations(NOW);
     expect(store.getString(KEYS.ambientGaps)).toBeUndefined();
     expect(store.getString(KEYS.programExcused)).toBeUndefined();
+  });
+});
+
+describe('v14', () => {
+  /** A stored plan with the old default labels, and one somebody named. */
+  const stored: Plan = {
+    id: 'default',
+    name: 'Operator Baseline',
+    windows: [
+      {
+        id: 'hydration',
+        label: 'Water Calls',
+        startTime: '05:30',
+        endTime: '20:00',
+        daysOfWeek: [0, 1, 2, 3, 4, 5, 6],
+        slots: [{element: 'water', everyMinutes: 120}],
+      },
+      {
+        id: 'fuel-lunch',
+        label: 'Fuel Check — Lunch',
+        startTime: '11:55',
+        endTime: '11:56',
+        daysOfWeek: [0, 1, 2, 3, 4, 5, 6],
+        slots: [{element: 'heart', everyMinutes: 1}],
+      },
+      {
+        id: 'fuel-dinner',
+        label: 'Fuel Check — Dinner',
+        startTime: '19:05',
+        endTime: '19:06',
+        daysOfWeek: [0, 1, 2, 3, 4, 5, 6],
+        slots: [{element: 'heart', everyMinutes: 1}],
+      },
+      {
+        id: 'w-mine',
+        label: 'Water Calls at work',
+        startTime: '09:00',
+        endTime: '17:00',
+        daysOfWeek: [1, 2, 3, 4, 5],
+        slots: [{element: 'water', everyMinutes: 60}],
+      },
+    ],
+  };
+
+  it('renames a window still called by its old default name', () => {
+    store.set(KEYS.schemaVersion, 13);
+    store.set(KEYS.planCurrent, JSON.stringify(stored));
+    runMigrations(NOW);
+    const plan = json(KEYS.planCurrent) as Plan;
+    expect(plan.windows.map(w => w.label)).toEqual([
+      'Water',
+      'Lunch check',
+      'Dinner check',
+      'Water Calls at work',
+    ]);
+    // Nothing else about the windows moves.
+    expect(plan.windows.map(w => ({...w, label: ''}))).toEqual(
+      stored.windows.map(w => ({...w, label: ''})),
+    );
+  });
+
+  it('renames the backup plan the same way, and leaves a renamed plan alone', () => {
+    store.set(KEYS.schemaVersion, 13);
+    store.set(KEYS.planBackupV1, JSON.stringify(stored));
+    const mine = JSON.stringify({
+      ...stored,
+      windows: [{...stored.windows[0], label: 'Drink'}],
+    });
+    store.set(KEYS.planCurrent, mine);
+    runMigrations(NOW);
+    expect(store.getString(KEYS.planCurrent)).toBe(mine);
+    expect((json(KEYS.planBackupV1) as Plan).windows.map(w => w.label)).toEqual(
+      ['Water', 'Lunch check', 'Dinner check', 'Water Calls at work'],
+    );
+  });
+
+  it('brings an untouched old default up to the default plan', () => {
+    store.set(KEYS.schemaVersion, 13);
+    const old = {
+      ...DEFAULT_PLAN,
+      windows: DEFAULT_PLAN.windows.map(w =>
+        w.id === 'hydration' ? {...w, label: 'Water Calls'} : w,
+      ),
+    };
+    store.set(KEYS.planCurrent, JSON.stringify(old));
+    runMigrations(NOW);
+    expect(store.getString(KEYS.planCurrent)).toBe(
+      JSON.stringify(DEFAULT_PLAN),
+    );
   });
 });
 

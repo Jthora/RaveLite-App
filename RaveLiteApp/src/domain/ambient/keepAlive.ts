@@ -61,7 +61,7 @@ const VIVO: string[] = [
 ];
 
 const HUAWEI: string[] = [
-  'Settings → Battery → App launch → RaveLite: switch to Manage manually, then turn on all three — auto-launch, secondary launch, run in background.',
+  'Settings → Battery → App launch → RaveLite: switch to Manage manually, then turn on auto-launch, secondary launch and run in background.',
   'Settings → Battery → Battery optimisation → RaveLite: Don’t allow.',
   'Without the first one, this phone force-stops background apps after about an hour.',
 ];
@@ -85,7 +85,7 @@ const SONY: string[] = [
 
 const STOCK: string[] = [
   'Settings → Apps → RaveLite → Battery: Unrestricted.',
-  'If chimes still stop, tell us — on this phone that should be enough.',
+  'If chimes still stop, copy the status report in Settings and send it with your bug report.',
 ];
 
 /** Makers that share a skin, and the names they ship under. */

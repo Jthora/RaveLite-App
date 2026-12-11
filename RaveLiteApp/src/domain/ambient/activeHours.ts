@@ -10,7 +10,7 @@ import {ActiveHours, DEFAULT_ACTIVE_HOURS} from './types';
  * outside it. Saving it notifies subscribers so schedules and the screen
  * follow straight away.
  *
- * See `docs/always-on-screen/initial-development/01-requirements/active-hours.md`.
+ * See docs/architecture.md#my-day.
  */
 
 const HHMM_RE = /^(\d{2}):(\d{2})$/;

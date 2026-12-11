@@ -91,7 +91,7 @@ export function ModePanel({showTitle = true}: {showTitle?: boolean} = {}) {
           testID="injury-active"
           endTestID="injury-clear"
           symbol={MODE_SYMBOL.injured}
-          label={`Hurt · ${injured}`}
+          label={`Hurt ${injured}`}
           detail="Drills that load it are skipped. Progress pauses until you end this."
           note={SEE_SOMEONE}
           endLabel="End hurt mode"

@@ -85,7 +85,7 @@ it("today's header counts minutes of movement", () => {
   });
   const tree = renderToday();
   expect(byTestId(tree, 'today-header').props.children).toBe(
-    'Today · 1-day streak · 30 min active',
+    'Today\n1-day streak. 30 min active.',
   );
   act(() => tree.unmount());
 });
@@ -105,7 +105,7 @@ it('+1 logs a glass; the count and the streak follow', () => {
   });
   expect(byTestId(tree, 'water-count').props.children).toEqual([1, '/', 8]);
   expect(byTestId(tree, 'today-header').props.children).toBe(
-    'Today · 1-day streak',
+    'Today\n1-day streak.',
   );
   act(() => tree.unmount());
 });
@@ -301,13 +301,13 @@ it('keeps an injury on Today after a day off ends', () => {
   setMode('rest', {}, TEN_AM.getTime());
   const tree = renderToday();
   expect(byTestId(tree, 'mode-chip').props.children).toBe(
-    'Taking the day off · today · Hurt · knee',
+    'Taking the day off · today · Hurt knee',
   );
   act(() => {
     byTestId(tree, 'mode-chip-clear').props.onPress();
   });
   expect(loadMode()).toBeUndefined();
-  expect(byTestId(tree, 'mode-chip').props.children).toBe('Hurt · knee');
+  expect(byTestId(tree, 'mode-chip').props.children).toBe('Hurt knee');
   act(() => tree.unmount());
 });
 
@@ -480,8 +480,12 @@ it('offers to set a place when there is none, and opens Weather', () => {
 });
 
 it('names the element tiles for somebody new, and not for anyone else', () => {
+  // The strip is asked to print the element names under its tiles.
+  // Reading the prop, not the text: "Water" is also a chime's label.
   const names = (tree: renderer.ReactTestRenderer) =>
-    JSON.stringify(tree.toJSON()).includes('"Water"');
+    tree.root
+      .findAll(node => typeof node.props.showNames === 'boolean')
+      .some(node => node.props.showNames === true);
   const before = renderToday();
   expect(names(before)).toBe(false);
   act(() => before.unmount());

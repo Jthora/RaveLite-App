@@ -38,19 +38,19 @@ export const DAY_SHAPES: readonly DayShape[] = [
   {
     id: 'office',
     name: 'In an office',
-    detail: 'People around. Fewer, quieter breaks, and none in meetings.',
+    detail: 'A desk with people around.',
     rounds: 6,
   },
   {
     id: 'shift',
     name: 'On your feet',
-    detail: 'A shift, a ward, a site. You move a lot. Training fits around it.',
+    detail: 'A shift on your feet, on a ward or a site.',
     rounds: 4,
   },
   {
     id: 'weekend',
     name: 'Only some days',
-    detail: 'No time on most days. Train fully on the days you have.',
+    detail: 'Little free time on most days.',
     rounds: 2,
   },
 ];

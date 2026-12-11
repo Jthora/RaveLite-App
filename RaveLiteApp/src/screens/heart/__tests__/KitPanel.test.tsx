@@ -92,7 +92,9 @@ it('removes a place only on the second tap', () => {
   press(tree, 'place-remove-room-1');
   // Armed, not done: nothing has been saved.
   expect(toPlaces(baseFacts()).places).toHaveLength(1);
-  expect(JSON.stringify(tree.toJSON())).toContain('Tap again to remove it');
+  expect(JSON.stringify(tree.toJSON())).toContain(
+    'Tap again to remove this place',
+  );
   press(tree, 'place-remove-room-1');
   expect(baseFacts().places).toHaveLength(0);
   act(() => tree.unmount());

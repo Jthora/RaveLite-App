@@ -47,13 +47,7 @@ it('every element is complete, so no lookup can come back empty', () => {
   for (const id of ELEMENT_ORDER) {
     const el = ELEMENTS[id];
     expect(el.id).toBe(id);
-    for (const field of [
-      'name',
-      'domain',
-      'ethos',
-      'glyph',
-      'emoji',
-    ] as const) {
+    for (const field of ['name', 'domain', 'glyph', 'emoji'] as const) {
       expect(typeof el[field]).toBe('string');
       expect(el[field].length).toBeGreaterThan(0);
     }

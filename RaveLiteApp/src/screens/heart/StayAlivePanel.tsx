@@ -1,5 +1,5 @@
 /**
- * StayAlivePanel — Heart > Settings › Stay alive.
+ * StayAlivePanel — Heart > Settings › Keep chimes working.
  *
  * A live checklist of what keeps chimes firing on this phone, problems
  * first, each with a button to the system screen that fixes it or a
@@ -67,7 +67,7 @@ export function StayAlivePanel() {
         <Text
           accessibilityRole="header"
           style={[styles.eyebrow, {color: accent}]}>
-          ▸ STAY ALIVE
+          ▸ KEEP CHIMES WORKING
         </Text>
         <Text style={styles.body}>Checking this phone…</Text>
       </View>
@@ -82,7 +82,7 @@ export function StayAlivePanel() {
       <Text
         accessibilityRole="header"
         style={[styles.eyebrow, {color: accent}]}>
-        ▸ STAY ALIVE
+        ▸ KEEP CHIMES WORKING
       </Text>
       <Text style={styles.body}>
         {warnings === 0
@@ -117,7 +117,7 @@ export function StayAlivePanel() {
                 <Text style={styles.title}>
                   {check.title}
                   <Text style={{color: STATUS_COLOR[check.status]}}>
-                    {` — ${STATUS_WORD[check.status].toLowerCase()}`}
+                    {` (${STATUS_WORD[check.status].toLowerCase()})`}
                   </Text>
                 </Text>
                 <Text style={styles.detail}>{check.detail}</Text>

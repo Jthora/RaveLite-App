@@ -10,8 +10,7 @@ import {
  * Cue volume + routing.
  *
  * Volumes are 0–100 per device: a master level multiplied by a
- * per-element level (docs: always-on-strategy "multiplicative on
- * master"). Stored in the long-reserved `KEYS.ambientToneVolume*` keys.
+ * per-element level. Stored in the long-reserved `KEYS.ambientToneVolume*` keys.
  *
  * Routing decides how a chime makes sound:
  *   - 'alarm'   — play the cue in-app on the alarm stream (cuts through

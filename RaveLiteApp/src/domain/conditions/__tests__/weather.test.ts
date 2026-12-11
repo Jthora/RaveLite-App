@@ -130,7 +130,7 @@ it('a rainy hour swaps the run for something indoors, and says why', () => {
     ]),
   );
   expect(drill!.approxSeconds).toBeGreaterThanOrEqual(240);
-  expect(note).toMatch(/^Rain 90% — .+ inside instead$/);
+  expect(note).toMatch(/^Rain 90%\. Do .+ inside instead\.$/);
 });
 
 it('the plan scheduler queues the adapted drill, and queues it again when the forecast changes', () => {
@@ -157,7 +157,7 @@ it('the plan scheduler queues the adapted drill, and queues it again when the fo
   reconcileNow(at(11));
   expect(queued()).toMatchObject({
     exerciseId: 'fire.fire-rounds',
-    note: 'Rain 90% — Fire Rounds (20 on / 10 off) inside instead',
+    note: 'Rain 90%. Do Fire Rounds (20 on / 10 off) inside instead.',
   });
 
   saveForecast();

@@ -145,7 +145,7 @@ describe('the verdict', () => {
     // Drop one and the whole thing is not ready. Six of six, or no.
     const one = readinessFor(KNIGHT_STANDARD, check(entries.slice(1)));
     expect(one.ready).toBe(false);
-    expect(readinessLine(one)).toBe('1 of 6 not held.');
+    expect(readinessLine(one)).toBe('1 of 6 not met.');
   });
 
   it('names the soonest retest while ready', () => {

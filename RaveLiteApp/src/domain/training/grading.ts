@@ -1,7 +1,7 @@
 import {MetricKind, TrainingLogEntry} from './types';
 import {METERS_PER_MILE as MI} from '../../lib/constants';
 
-/** Operator's whiteboard 3-mile grade table. See docs/02-fitness-standards/grading-table-3mi.md. */
+/** Letter grades for a 3-mile run time, one grade a minute. */
 export type Grade =
   | 'A+'
   | 'A'

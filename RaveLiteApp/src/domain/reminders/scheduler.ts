@@ -103,7 +103,7 @@ export function buildPayload(exercise: Exercise): ReminderPayload {
     exerciseId: exercise.id,
     element: exercise.element,
     title: `${el.glyph}  ${el.name} · ${exercise.name}`,
-    body: `${exercise.dose} — ${exercise.purpose}`,
+    body: `${exercise.dose}. ${exercise.purpose}`,
     color: el.color,
     vibration: VIBRATION_PATTERNS[exercise.element],
   };

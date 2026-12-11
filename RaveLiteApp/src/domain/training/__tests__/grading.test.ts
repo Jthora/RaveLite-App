@@ -92,7 +92,7 @@ describe('bestEntry', () => {
   };
   const holdKind: MetricKind = {
     id: 'builtin.plank',
-    label: 'Plank — max hold',
+    label: 'Plank, max hold',
     category: 'hold',
     unit: 'seconds',
     inputMode: 'mmss',

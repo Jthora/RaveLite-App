@@ -152,7 +152,8 @@ export function StandardCard({
 
       <Text style={styles.foot}>
         Held for {standard.requirements[0]?.withinDays ?? 90} days from the day
-        you test. Nothing here stops you working; it only says where you stand.
+        you test. This card shows where you stand. It does not block any
+        training.
       </Text>
     </View>
   );

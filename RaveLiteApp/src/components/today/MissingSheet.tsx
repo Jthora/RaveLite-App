@@ -2,7 +2,7 @@
  * "That entry is gone."
  *
  * A row can outlive the thing it describes: the day's list is built from
- * the activity model, and a Train entry deleted from somewhere else
+ * the activity model, and a log entry deleted from somewhere else
  * leaves a row pointing at nothing. Both row handlers used to do nothing
  * at all in that case — the row flashed under the finger and no sheet
  * opened, which from the outside is indistinguishable from the app being
@@ -39,9 +39,7 @@ export function MissingSheet({
             </Text>
           </View>
           <Text style={styles.body}>
-            This was logged in the Train log, and that entry is gone. Nothing
-            else is affected. The row goes away the next time the day is
-            rebuilt.
+            This entry has been deleted from the log.
           </Text>
           <Tap
             testID="missing-close"

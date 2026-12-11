@@ -82,11 +82,14 @@ export interface StandardEvent {
   note?: string;
 }
 
-export const STANDARDS_NOTE =
-  'Targets are a B+ on every test that uses the result. Grades run evenly from the pass mark (D−) to the top score (A+). The numbers are unofficial. Tap a target to change it.';
+/** How grades work, said once: on Goals and on every test's card. */
+export const GRADES_LINE =
+  'Grades run evenly from the pass mark (D−) to the top score (A+).';
+
+export const STANDARDS_NOTE = `${GRADES_LINE} Targets are a B+ on every test that uses the result. The score charts are unofficial copies. Tap a target to change it.`;
 
 export const MARKS_NOTE =
-  "These grades are RaveLite's own, not official. D− is the pass mark, B+ is your goal, A+ is the top. Tap a target to change it.";
+  "These goals use RaveLite's own marks, from D− to A+. B+ is your goal. Tap a target to change it.";
 
 const both = (value: number): Record<Sex, number> => ({
   male: value,
@@ -125,7 +128,7 @@ export const STANDARD_EVENTS: readonly StandardEvent[] = [
       {test: 'usmc', min: {male: 34, female: 14}, max: {male: 76, female: 43}},
     ],
     kindId: 'builtin.pushups-2min',
-    note: 'Scores at most 70 of 100 points; pull-ups can score 100.',
+    note: 'Scores at most 70 of 100 points. Pull-ups can score 100.',
   },
   {
     id: 'pullups',
@@ -263,7 +266,7 @@ export const STANDARD_EVENTS: readonly StandardEvent[] = [
     kindId: 'builtin.waist',
     perHeight: true,
     targetCaption: 'USAF full points',
-    note: 'Waist ÷ height. The Air Force gives full points at 0.49 or under; the Space Force measures it without scoring.',
+    note: 'Waist ÷ height. The Air Force gives full points at 0.49 or under. The Space Force measures it without scoring.',
   },
 
   // ── Air ──
@@ -292,7 +295,7 @@ export const STANDARD_EVENTS: readonly StandardEvent[] = [
   },
   {
     id: 'rope-skips',
-    name: 'Rope skips, 2 min',
+    name: 'Shadow-rope skips, 2 min',
     group: 'air',
     subtitle: 'Agility',
     unit: 'reps',
@@ -300,7 +303,7 @@ export const STANDARD_EVENTS: readonly StandardEvent[] = [
     top: both(300),
     scales: ownMarks(120, 300),
     kindId: 'builtin.skipping-2min',
-    note: 'No rope needed: one hop per turn.',
+    note: 'No rope. One hop per turn.',
   },
 
   // ── Core ──

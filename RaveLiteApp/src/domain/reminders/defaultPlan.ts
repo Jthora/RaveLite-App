@@ -10,7 +10,7 @@ import {Plan, type Window} from './types';
  * carries only what rounds can't. Every time is set from when My day
  * starts or ends, so moving the day moves them all:
  *
- *   Water calls (from 30 min after the start to 1 h before the end):
+ *   Water (from 30 min after the start to 1 h before the end):
  *     Water every 2 h, starting on waking. A call within 20 min of a
  *     round rides along with it instead of chiming alone. Every water call
  *     also asks for a 20 s eye break (Air).
@@ -119,7 +119,7 @@ export function planForDay(
     ...span(
       {
         id: 'hydration',
-        label: 'Water Calls',
+        label: 'Water',
         daysOfWeek: ALL_DAYS,
         slots: [
           {
@@ -166,7 +166,7 @@ export function planForDay(
       once(
         {
           id: 'fuel-lunch',
-          label: 'Fuel Check — Lunch',
+          label: 'Lunch check',
           daysOfWeek: ALL_DAYS,
           slots: [{element: 'heart', everyMinutes: 1, requiredTags: ['Fuel']}],
         },
@@ -175,7 +175,7 @@ export function planForDay(
       once(
         {
           id: 'fuel-dinner',
-          label: 'Fuel Check — Dinner',
+          label: 'Dinner check',
           daysOfWeek: ALL_DAYS,
           slots: [{element: 'heart', everyMinutes: 1, requiredTags: ['Fuel']}],
         },

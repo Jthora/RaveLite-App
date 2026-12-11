@@ -120,5 +120,7 @@ export const KEYS = {
  *       use is written down as having chosen the alarm route.
  *  12 — forget a false "app closed" gap read from a stale key.
  *  13 — forget gaps judged before backups were remembered.
+ *  14 — the default plan's window labels renamed ("Water Calls" →
+ *       "Water"); a label somebody typed is left alone.
  */
-export const CURRENT_SCHEMA_VERSION = 13;
+export const CURRENT_SCHEMA_VERSION = 14;

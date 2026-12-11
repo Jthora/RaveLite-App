@@ -101,7 +101,7 @@ it('refuses an id somebody else already has', () => {
   pack.drills = [{...(pack.drills![0] as object), id: 'fire.pushups'}];
   const said = problems(pack).join('\n');
   expect(said).toContain('already taken');
-  expect(said).toContain('Ids are global');
+  expect(said).toContain('Ids are shared by every pack');
 });
 
 it('refuses drills this app cannot promise anybody can do', () => {
@@ -114,7 +114,7 @@ it('refuses drills this app cannot promise anybody can do', () => {
   ];
   const said = problems(pack).join('\n');
   expect(said).toContain('bench press');
-  expect(said).toContain('no gym, no weights, no pool');
+  expect(said).toContain('No gym, no weights, no pool');
 });
 
 it('refuses a curriculum that points at nothing', () => {

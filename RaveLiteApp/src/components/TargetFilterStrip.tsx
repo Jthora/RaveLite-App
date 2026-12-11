@@ -1,8 +1,8 @@
 /**
  * Toggle row of focus-area pills for filtering drills.
  *
- * Empty selection means "no filter — show all". A "MY CORRECTIONS" pill
- * at the head of the row turns on the corrections this person marked
+ * Empty selection means "no filter — show all". A "MY POSTURE PROBLEMS"
+ * pill at the head of the row turns on the corrections this person marked
  * (Settings › You) — only theirs, and only when they marked any.
  *
  * Used by an element's Library sheet (focus areas saved per element).
@@ -79,7 +79,7 @@ export function TargetFilterStrip({
       contentContainerStyle={styles.row}>
       {CORRECTIONS_PRESET.length > 0 ? (
         <Pill
-          label="⌖  MY CORRECTIONS"
+          label="⌖  MY POSTURE PROBLEMS"
           active={allCorrectionsOn}
           onPress={togglePreset}
           color={color}
