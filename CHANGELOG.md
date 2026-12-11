@@ -5,6 +5,19 @@ the Android build number (`versionCode`, the number a phone compares) and
 the release date. The GitHub release for each version has the download
 links.
 
+## 1.5 (build 9), 11 Dec 2026
+
+- Plainer text throughout the app: setup, Today, notifications, Settings,
+  info cards and every drill.
+- Chimes and notifications read as short sentences.
+- One name for each thing: the log, posture problems, skills, Chime
+  times, Keep chimes working, Screen pulse.
+- Each fitness test has one set of instructions, the same on its card and
+  in the log.
+- The default water and meal chimes are now called Water, Lunch check and
+  Dinner check. Existing plans are renamed if you had not changed them.
+- Drills done for the length of a song now count time in Practice.
+
 ## 1.4 (build 8), 18 Oct 2026
 
 - Five new drills for the waist muscles: a stomach vacuum, Ribs Down, a

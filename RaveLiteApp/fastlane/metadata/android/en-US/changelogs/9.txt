@@ -1,0 +1,6 @@
+Plainer text throughout the app: setup, Today, notifications, Settings,
+info cards and every drill. Chimes and notifications read as short
+sentences, and each thing has one name.
+
+Each fitness test has one set of instructions. The default water and
+meal chimes are now called Water, Lunch check and Dinner check.
