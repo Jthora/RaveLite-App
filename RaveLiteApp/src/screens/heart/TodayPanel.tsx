@@ -9,7 +9,7 @@
  * sheets, so the page itself stays a glance.
  */
 import React, {useCallback, useEffect, useMemo, useState} from 'react';
-import {ScrollView, StyleSheet, Text, View} from 'react-native';
+import {Platform, ScrollView, StyleSheet, Text, View} from 'react-native';
 
 import {Tap} from '../../components/Tap';
 import {BalanceStrip} from '../../components/today/BalanceStrip';
@@ -275,7 +275,10 @@ export function TodayPanel({permission, onElementPress, onEngageLegs}: Props) {
         />
         {/* These render nothing at all unless they are wanted. */}
         <StorageWarning />
-        <NotificationsOff permission={permission} />
+        {/* A web page has no notifications, so there is nothing to turn on. */}
+        {Platform.OS === 'web' ? null : (
+          <NotificationsOff permission={permission} />
+        )}
         <TutorialCoach
           visible={teaching}
           onDone={() => {

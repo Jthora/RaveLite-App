@@ -17,6 +17,7 @@
  */
 import React from 'react';
 import {
+  Platform,
   Pressable,
   StyleProp,
   StyleSheet,
@@ -112,7 +113,13 @@ function hexWithAlpha(hex: string, alpha: number): string {
 }
 
 const styles = StyleSheet.create({
-  inner: {flex: 0},
+  // Yoga reads `flex: 0` as "size to the content". CSS reads it as
+  // "shrink to nothing", which on the web pushed every label below its
+  // button. The web build gets the Yoga meaning spelled out.
+  inner: Platform.select<ViewStyle>({
+    web: {flexGrow: 0, flexShrink: 0, flexBasis: 'auto'},
+    default: {flex: 0},
+  }),
   solid: {
     paddingVertical: 12,
     paddingHorizontal: 16,

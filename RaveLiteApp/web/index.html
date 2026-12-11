@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>RaveLite</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="For Ravers and Super Heroes. A training app that chimes through the day. Free, no account, nothing to install from a store."
+    />
+    <meta name="theme-color" content="#06070A" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="RaveLite" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <style>
+      html,
+      body,
+      #root {
+        height: 100%;
+        margin: 0;
+        background: #06070a;
+        color: #f5f7fa;
+      }
+      body {
+        overscroll-behavior: none;
+        -webkit-tap-highlight-color: transparent;
+        -webkit-text-size-adjust: 100%;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+          'Helvetica Neue', Arial, sans-serif;
+      }
+      #root {
+        display: flex;
+        flex-direction: column;
+      }
+      /* On a wide screen the app keeps a phone's width, centred. */
+      @media (min-width: 600px) {
+        #root > div {
+          max-width: 480px;
+          width: 100%;
+          margin: 0 auto;
+          box-shadow: 0 0 0 1px #14161d;
+        }
+      }
+      noscript {
+        display: block;
+        padding: 24px;
+        font: 16px/1.5 -apple-system, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>RaveLite needs JavaScript to run.</noscript>
+    <div id="root"></div>
+
+    <!--
+      How to install, shown once per device until dismissed. In Safari on
+      iPhone or iPad it explains Add to Home Screen. In an Android browser
+      it points to the Android app, which can chime while closed.
+    -->
+    <style>
+      #install {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: calc(12px + env(safe-area-inset-bottom));
+        max-width: 456px;
+        margin: 0 auto;
+        background: #0e1015;
+        border: 1px solid #c6ff00;
+        border-radius: 18px;
+        padding: 16px 18px;
+        color: #f5f7fa;
+        font: 15px/1.45 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+          Helvetica, Arial, sans-serif;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+        z-index: 9999;
+      }
+      #install h2 {
+        margin: 0 0 6px;
+        font-size: 17px;
+        color: #c6ff00;
+      }
+      #install p {
+        margin: 0 0 12px;
+        color: #c9cfdb;
+      }
+      #install .share {
+        display: inline-block;
+        width: 16px;
+        height: 16px;
+        vertical-align: -2px;
+      }
+      #install .row {
+        display: flex;
+        gap: 10px;
+        justify-content: flex-end;
+      }
+      #install a,
+      #install button {
+        font: inherit;
+        font-weight: 700;
+        border-radius: 999px;
+        padding: 9px 16px;
+        border: 1px solid #1f2330;
+        background: transparent;
+        color: #f5f7fa;
+        text-decoration: none;
+        cursor: pointer;
+      }
+      #install .go {
+        background: #c6ff00;
+        border-color: #c6ff00;
+        color: #06070a;
+      }
+    </style>
+    <script>
+      (function () {
+        var KEY = 'ravelite.installHint.dismissed';
+        try {
+          if (localStorage.getItem(KEY)) return;
+        } catch (e) {
+          return;
+        }
+        var ua = navigator.userAgent;
+        var standalone =
+          navigator.standalone === true ||
+          (window.matchMedia &&
+            window.matchMedia('(display-mode: standalone)').matches);
+        if (standalone) return;
+        var ios =
+          /iPhone|iPad|iPod/.test(ua) ||
+          (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+        var android = /Android/.test(ua);
+        var share =
+          '<svg class="share" viewBox="0 0 24 24" fill="none" stroke="#5DBBFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M5 11v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8"/></svg>';
+        var html;
+        if (ios) {
+          html =
+            '<h2>Add RaveLite to your Home Screen</h2>' +
+            '<p>Tap Share ' + share + ' in Safari, then Add to Home Screen. ' +
+            'RaveLite then opens full screen, like an app.</p>' +
+            '<div class="row"><button class="go" data-close>OK</button></div>';
+        } else if (android) {
+          html =
+            '<h2>Get the Android app</h2>' +
+            '<p>The Android app chimes even when it is closed. ' +
+            'This web version chimes only while it is open.</p>' +
+            '<div class="row"><button data-close>Not now</button>' +
+            '<a class="go" href="https://github.com/Jthora/RaveLite-App/releases/latest/download/app-universal-release.apk">Download</a></div>';
+        } else {
+          return;
+        }
+        var box = document.createElement('div');
+        box.id = 'install';
+        box.setAttribute('role', 'dialog');
+        box.setAttribute('aria-label', 'How to install RaveLite');
+        box.innerHTML = html;
+        box.addEventListener('click', function (e) {
+          if (e.target.hasAttribute('data-close') || e.target.closest('a')) {
+            try {
+              localStorage.setItem(KEY, '1');
+            } catch (err) {}
+            box.remove();
+          }
+        });
+        window.addEventListener('load', function () {
+          setTimeout(function () {
+            document.body.appendChild(box);
+          }, 1500);
+        });
+      })();
+    </script>
+  </body>
+</html>

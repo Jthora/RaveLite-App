@@ -7,7 +7,9 @@
     "android": "react-native run-android",
     "lint": "eslint .",
     "start": "react-native start",
-    "test": "jest"
+    "test": "jest",
+    "web:build": "webpack --mode production",
+    "web:dev": "webpack --mode development"
   },
   "dependencies": {
     "@notifee/react-native": "^7.8.2",
@@ -32,11 +34,18 @@
     "@types/react": "^18.2.6",
     "@types/react-test-renderer": "^18.0.0",
     "babel-jest": "^29.6.3",
+    "babel-loader": "^9",
+    "copy-webpack-plugin": "^12",
     "eslint": "^8.19.0",
+    "html-webpack-plugin": "^5",
     "jest": "^29.6.3",
     "prettier": "2.8.8",
+    "react-dom": "18.2.0",
+    "react-native-web": "^0.19.12",
     "react-test-renderer": "18.2.0",
-    "typescript": "5.0.4"
+    "typescript": "5.0.4",
+    "webpack": "^5",
+    "webpack-cli": "^5"
   },
   "engines": {
     "node": ">=18"

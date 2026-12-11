@@ -78,7 +78,7 @@ it('opens every door on Today, one window at a time', () => {
   const doors: [string, string][] = [
     ['settings-open', 'The program'],
     ['sets-open', 'Daily Sets'],
-    ['practice-open', 'Pick a skill and count it'],
+    ['practice-open', 'Pick a skill. Count your reps or time'],
     ['log-open', 'Manage'],
     ['session-open', 'Session'],
   ];

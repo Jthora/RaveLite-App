@@ -314,21 +314,23 @@ export type DetectResult =
 export async function detectPlace(
   now: number = Date.now(),
 ): Promise<DetectResult> {
-  if (Platform.OS !== 'android') {
+  if (Platform.OS === 'android') {
+    const answer = await PermissionsAndroid.request(
+      PermissionsAndroid.PERMISSIONS.ACCESS_COARSE_LOCATION,
+      {
+        title: 'Your rough location',
+        message:
+          'RaveLite uses it for sunrise and the forecast, rounded to about 10 km.',
+        buttonPositive: 'Allow',
+        buttonNegative: 'Not now',
+      },
+    );
+    if (answer !== PermissionsAndroid.RESULTS.GRANTED) {
+      return {ok: false, reason: 'denied'};
+    }
+  } else if (Platform.OS !== 'web') {
+    // The web build asks through the browser's own location prompt.
     return {ok: false, reason: 'unavailable'};
-  }
-  const answer = await PermissionsAndroid.request(
-    PermissionsAndroid.PERMISSIONS.ACCESS_COARSE_LOCATION,
-    {
-      title: 'Your rough location',
-      message:
-        'RaveLite uses it for sunrise and the forecast, rounded to about 10 km.',
-      buttonPositive: 'Allow',
-      buttonNegative: 'Not now',
-    },
-  );
-  if (answer !== PermissionsAndroid.RESULTS.GRANTED) {
-    return {ok: false, reason: 'denied'};
   }
   const fix = await getCoarseLocation();
   if (!fix) {

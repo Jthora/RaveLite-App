@@ -7,7 +7,7 @@
  * app returns to the foreground (i.e. after visiting system settings).
  */
 import React, {useCallback, useEffect, useState} from 'react';
-import {AppState, StyleSheet, Text, View} from 'react-native';
+import {AppState, Platform, StyleSheet, Text, View} from 'react-native';
 
 import {Tap} from '../../components/Tap';
 import {
@@ -43,6 +43,40 @@ const STATUS_COLOR: Record<HealthStatus, string> = {
 };
 
 export function StayAlivePanel() {
+  return Platform.OS === 'web' ? <WebStayAlive /> : <PhoneStayAlive />;
+}
+
+/**
+ * The web build: none of the phone checks apply, because a web page can
+ * only chime while it is open. This says how to keep it open.
+ */
+function WebStayAlive() {
+  const accent = ELEMENTS.heart.accent;
+  return (
+    <View style={styles.panel}>
+      <Text
+        accessibilityRole="header"
+        style={[styles.eyebrow, {color: accent}]}>
+        ▸ KEEP CHIMES WORKING
+      </Text>
+      <Text style={styles.body}>
+        In a browser, RaveLite chimes only while it is open on screen.
+      </Text>
+      <Text style={[styles.body, styles.webLine]}>
+        Keep it open with the screen on, and leave the device on a charger.
+      </Text>
+      <Text style={[styles.body, styles.webLine]}>
+        On iPhone, add RaveLite to your Home Screen. In Safari, tap Share, then
+        Add to Home Screen. It then opens full screen, like an app.
+      </Text>
+      <Text style={[styles.body, styles.webLine]}>
+        For chimes while the app is closed, use the Android app.
+      </Text>
+    </View>
+  );
+}
+
+function PhoneStayAlive() {
   const [inputs, setInputs] = useState<HealthInputs | null>(null);
 
   const refresh = useCallback(() => {
@@ -204,6 +238,9 @@ const styles = StyleSheet.create({
     ...t.body,
     color: palette.textDim,
     lineHeight: 21,
+  },
+  webLine: {
+    marginTop: 8,
   },
   maker: {
     marginTop: spacing.lg,

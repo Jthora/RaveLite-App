@@ -56,7 +56,7 @@ export function SkillList({
   return (
     <View style={styles.root}>
       <Text style={styles.intro}>
-        Pick a skill and count it. The count is your record. The minutes earn
+        Pick a skill. Count your reps or time, then log it. Each minute adds
         attribute points.
       </Text>
       {skillGroupsFor(loadFacts()).map(group => {

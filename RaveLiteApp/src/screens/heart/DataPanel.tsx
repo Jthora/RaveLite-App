@@ -7,7 +7,7 @@
  * "Erase everything and start again" throws it away.
  */
 import React, {useEffect, useState} from 'react';
-import {StyleSheet, Text, View} from 'react-native';
+import {Platform, StyleSheet, Text, View} from 'react-native';
 
 import {Tap} from '../../components/Tap';
 import {
@@ -186,8 +186,9 @@ export function DataPanel() {
         YOUR DATA
       </Text>
       <Text style={styles.caption}>
-        Your data is only on this phone. There is no account to recover it from.
-        Export it and keep a copy somewhere else.
+        {Platform.OS === 'web'
+          ? 'Your data is only in this browser, on this device. There is no account to recover it from, and a browser can clear its storage. Export it often and keep a copy somewhere else.'
+          : 'Your data is only on this phone. There is no account to recover it from. Export it and keep a copy somewhere else.'}
       </Text>
       <Text testID="data-last-export" style={styles.caption}>
         {sinceExport(lastExport, Date.now())}

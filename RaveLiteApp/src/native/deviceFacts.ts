@@ -42,7 +42,8 @@ export interface DeviceFacts {
 
 /** What the OS tells any app, with no native module and no permission. */
 function fromPlatform(): DeviceFacts {
-  const c = Platform.constants as {
+  // The web build has no Platform.constants.
+  const c = (Platform.constants ?? {}) as {
     Manufacturer?: string;
     Model?: string;
     Release?: string;

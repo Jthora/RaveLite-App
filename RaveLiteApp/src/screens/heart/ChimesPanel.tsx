@@ -10,7 +10,7 @@
  *     and chimes cut through both — see `cueVolume.ts`)
  */
 import React, {useCallback, useEffect, useState} from 'react';
-import {AppState, StyleSheet, Text, View} from 'react-native';
+import {AppState, Platform, StyleSheet, Text, View} from 'react-native';
 
 import {ElementGlyph} from '../../components/icons/ElementGlyph';
 
@@ -85,7 +85,9 @@ export function ChimesPanel() {
         ▸ CHIMES
       </Text>
       <Text style={styles.body}>
-        {respectDnd
+        {Platform.OS === 'web'
+          ? "Chimes play while RaveLite is open on screen. The device's volume sets how loud they are. On iPhone, the silent switch mutes them."
+          : respectDnd
           ? 'Chimes play at alarm volume. When the phone is on silent, vibrate or Do Not Disturb, chimes do not sound.'
           : 'Chimes play at alarm volume, even in silent mode and Do Not Disturb.'}
       </Text>
@@ -144,37 +146,40 @@ export function ChimesPanel() {
       })}
       {testNote ? <Text style={styles.warn}>{testNote}</Text> : null}
 
-      <Tap
-        variant="plain"
-        color={accent}
-        accessibilityRole="switch"
-        accessibilityState={{checked: respectDnd}}
-        accessibilityLabel="Follow silent mode and Do Not Disturb"
-        onPress={() => {
-          setRespectDnd(!respectDnd);
-          bump();
-        }}
-        style={styles.toggleTap}>
-        <View style={styles.toggleRow}>
-          <View style={styles.toggleCopy}>
-            <Text style={styles.label}>
-              Follow silent mode and Do Not Disturb
-            </Text>
-            <Text style={styles.meta}>
-              {respectDnd
-                ? 'Silent mode and Do Not Disturb mute chimes. You still get the notification.'
-                : 'Chimes always sound.'}
+      {/* A web page cannot see silent mode or Do Not Disturb. */}
+      {Platform.OS === 'web' ? null : (
+        <Tap
+          variant="plain"
+          color={accent}
+          accessibilityRole="switch"
+          accessibilityState={{checked: respectDnd}}
+          accessibilityLabel="Follow silent mode and Do Not Disturb"
+          onPress={() => {
+            setRespectDnd(!respectDnd);
+            bump();
+          }}
+          style={styles.toggleTap}>
+          <View style={styles.toggleRow}>
+            <View style={styles.toggleCopy}>
+              <Text style={styles.label}>
+                Follow silent mode and Do Not Disturb
+              </Text>
+              <Text style={styles.meta}>
+                {respectDnd
+                  ? 'Silent mode and Do Not Disturb mute chimes. You still get the notification.'
+                  : 'Chimes always sound.'}
+              </Text>
+            </View>
+            <Text
+              style={[
+                styles.toggleState,
+                {color: respectDnd ? accent : palette.textDim},
+              ]}>
+              {respectDnd ? 'ON' : 'OFF'}
             </Text>
           </View>
-          <Text
-            style={[
-              styles.toggleState,
-              {color: respectDnd ? accent : palette.textDim},
-            ]}>
-            {respectDnd ? 'ON' : 'OFF'}
-          </Text>
-        </View>
-      </Tap>
+        </Tap>
+      )}
     </View>
   );
 }

@@ -9,7 +9,14 @@
  * their own, because a modal over a modal breaks Back on Android.
  */
 import React, {useEffect, useState} from 'react';
-import {Modal, ScrollView, StyleSheet, Text, View} from 'react-native';
+import {
+  Modal,
+  Platform,
+  ScrollView,
+  StyleSheet,
+  Text,
+  View,
+} from 'react-native';
 import {SafeAreaView} from 'react-native-safe-area-context';
 
 import {formatHM} from '../../components/ambient/format';
@@ -269,7 +276,7 @@ export function SettingsSheet({visible, onClose, permission}: Props) {
               </Tap>
             </View>
           ) : null}
-          {permission === 'denied' ? (
+          {permission === 'denied' && Platform.OS !== 'web' ? (
             <View style={styles.banner}>
               <Text style={styles.bannerTitle}>⚠ Notifications are off</Text>
               <Text style={styles.bannerBody}>

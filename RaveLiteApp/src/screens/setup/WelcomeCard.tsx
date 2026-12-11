@@ -17,7 +17,7 @@
  * opens.
  */
 import React from 'react';
-import {StyleSheet, Text, View} from 'react-native';
+import {Platform, StyleSheet, Text, View} from 'react-native';
 
 import {Symbol, hueOf} from '../../components/icons/Symbol';
 import {palette, radius, spacing, type as t} from '../../theme';
@@ -41,7 +41,9 @@ export function WelcomeCard() {
           of water, one drill.
         </Text>
         <Text style={styles.body}>
-          Answer it from the notification and carry on with what you were doing.
+          {Platform.OS === 'web'
+            ? 'Answer it on the chime card. In a browser, RaveLite chimes only while it is open on screen.'
+            : 'Answer it from the notification and carry on with what you were doing.'}
         </Text>
       </View>
       <View style={[styles.card, {borderColor: palette.border}]}>
@@ -59,9 +61,12 @@ export function WelcomeCard() {
           at a beginner's level.
         </Text>
         <Text style={styles.body}>
-          Everything you log stays on this phone. There is no account. If you
-          set a place for weather, the app sends Open-Meteo a location rounded
-          to about 10 km, or the town name you type, to get the forecast.
+          {Platform.OS === 'web'
+            ? 'Everything you log stays in this browser, on this device. There is no account. Export it now and then from Settings, because a browser can clear its storage.'
+            : 'Everything you log stays on this phone. There is no account.'}{' '}
+          If you set a place for weather, the app sends Open-Meteo a location
+          rounded to about 10 km, or the town name you type, to get the
+          forecast.
         </Text>
       </View>
     </View>
