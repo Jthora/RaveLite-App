@@ -1,41 +1,44 @@
-# Perks, traits and flaws — a recommendation
+# Perks, traits and flaws (a recommendation)
+
+Status: the first item below, flaws, was built in September 2026. The app
+calls them posture problems (Settings › You, and
+`RaveLiteApp/src/domain/profile/flaws.ts`). Marks are not built.
 
 **Short answer: flaws yes, under a better name. Traits no. Perks only if
 they never touch a number.**
 
-The instinct is right — the app has a lot of RPG furniture and not much
-*agency*. But two of the three proposals would quietly break the thing
-that makes the rest of it work.
+The instinct is right. The app has a lot of RPG features and not much
+*agency*. But two of the three proposals would break what makes the rest
+of it work.
 
 ## What the app already has
 
 - **Fifteen attributes**, 0–100, grown by use.
 - **A character level**, from XP, costing 500 × n.
 - **Harmony days**, grades from D− to A+, streaks, tested maxes.
-- **Corrections** — UCS, APT, Hourglass — already stored on the profile
+- **Corrections** (UCS, APT, Hourglass), already stored on the profile
   and already steering which drills appear.
 
-That is a lot of scoreboard. The question is not "would more be fun" but
-"what is missing that more would fix".
+That is already a lot of scoring. The useful question is what is
+missing.
 
-## What is actually missing: agency
+## What is missing: agency
 
 Attributes are **passive**. They go up, and you watch them go up. Nothing
 on the character sheet is a decision. Every good RPG progression system
-is a series of choices with costs — that is the part this app does not
-have, and the part worth adding.
-
-So the diagnosis is right. It is the prescription that needs care.
+is a series of choices with costs. This app does not have that, and it
+should.
 
 ## Flaws: yes, and they already exist
 
 `corrections: ['UCS', 'APT', 'Hourglass']` **are flaws.** Upper Crossed
 Syndrome is a rounded-shoulder, forward-head posture from years at a
-desk. It is a real thing, the app already knows about it, already picks
-drills for it, and currently presents it as a settings checkbox.
+desk. It is a recognised posture pattern. The app already knows about
+it, already picks drills for it, and at the time presented it as a
+settings checkbox.
 
-Presented as a flaw — named, explained, with a visible condition for
-clearing it — it becomes the best content in the app:
+Presented as a flaw, with a name, an explanation and a visible condition
+for clearing it, it would be the best content in the app:
 
 > **Upper Crossed** · Fire
 > Years at a desk have shortened the front of your chest and switched off
@@ -43,66 +46,64 @@ clearing it — it becomes the best content in the app:
 > *Clears at:* wall angels 3 × 10 without your ribs flaring, held across
 > four weeks.
 
-That is zero new mechanics. It is a rename, a card, and a condition. And
-unlike a perk, it is **true** — the app is not inventing a status, it is
-finally saying out loud what it has been quietly training around.
+It needs no new mechanics, only a rename, a card and a condition. Unlike
+a perk, it is **true**. The app would be naming what it already trains
+for, instead of inventing a status.
 
-It also gives the honest version of agency: you choose which flaw to work
-on, and the program leans that way.
+It also gives real agency. You choose which flaw to work on, and the
+program leans that way.
 
 ## Perks: only as records, never as modifiers
 
-Here is the trap. A perk that gives **+10% Focus XP** or **one extra set
-before the ramp cuts** would make the character sheet a game score rather
-than a record of what you did.
+A perk that gives **+10% Focus XP** or **one extra set before the ramp
+cuts** would make the character sheet a game score rather than a record
+of what you did.
 
-Everything in this app rests on one claim: **the number means what it
-says.** 85% of prescribed sets is 85% of prescribed sets. A tested max is
-a tested max. The moment a perk inflates one of those, the sheet stops
-being a measurement and starts being a save file — and then the honest
-feedback loop that makes the ramp work is gone. You would not be able to
-trust the app's read on you, which is the only reason to let it choose
-your training.
+The app depends on **each number meaning what it says.** 85% of
+prescribed sets is 85% of prescribed sets. A tested max is a tested max.
+If a perk inflates one of those, the sheet stops being a measurement,
+and the ramp loses the feedback it adjusts from. You could no longer
+trust the app's read on you, and that trust is the reason to let it
+choose your training.
 
-What *is* safe is recognition of things that really happened:
+Recognising things that really happened is safe:
 
-> **Two-Minute Plank** — held 120 seconds, 4 Aug
-> **Hundred Days** — answered a chime on 100 separate days
-> **Off-Hand** — staff figure-8 as long on the left as the right
+> **Two-Minute Plank**. Held 120 seconds, 4 Aug.
+> **Hundred Days**. Answered a chime on 100 separate days.
+> **Off-Hand**. Staff figure-8 as long on the left as the right.
 
-Those are records. They change nothing, they cannot be gamed, and they
-cost nothing to trust. Call them **marks**, not perks — the app already
-uses "marks" for standards, and the word is honest about what they are.
+These are records. They change nothing and cannot be gamed. Call them
+**marks** instead of perks. The app already uses "marks" for standards,
+and the word says what they are.
 
 ## Traits: no
 
-"Morning person", "quiet flat", "no floor space" — every trait worth
-having is already a **Fact**, and Facts already drive the program. A
+Every useful trait, such as "morning person", "quiet flat" or "no floor
+space", is already a **Fact**, and Facts already drive the program. A
 trait system would be a second vocabulary for the same data, and two
-vocabularies for one thing is how a settings screen starts lying. This
-is the same reason three packs were cut in Phase 3.
+vocabularies for one thing make a settings screen contradict itself.
+Three packs were cut earlier for the same reason.
 
-## What I would build, in order
+## Proposal, in order
 
-1. **Flaws** — rename corrections, give each one a card (what it is, why
-   you have it, what clears it) and a visible condition. Reuses the info
-   card system entirely. *Small.*
-2. **Marks** — an achievements shelf on the character sheet, derived from
-   the journal rather than stored, so they cannot drift from the truth.
+1. **Flaws.** Rename corrections, and give each one a card (what it is,
+   why you have it, what clears it) and a visible condition. This reuses
+   the info card system. *Small.*
+2. **Marks.** An achievements shelf on the character sheet, worked out
+   from the journal instead of stored, so they always match the log.
    *Medium.*
-3. **Choosing a flaw to work on** — the one real decision, which tilts
-   the focus wheel toward it for a block. *Medium, and only worth doing
+3. **Choosing a flaw to work on.** This is the one real decision. It
+   tilts the focus wheel toward that flaw for a block. *Medium, and only
    after 1.*
 
-And explicitly not: any modifier, anywhere, ever.
+No modifiers anywhere.
 
-## The part I might be wrong about
+## Open questions
 
-Video-game energy is not only mechanics — it is *texture*: colour, sound,
-a glyph for everything, a level-up that feels like one. You have asked
-separately for a much bigger palette and a lot more symbology, and I
-suspect that gets you most of what "perks" was reaching for, at none of
-the cost to honesty.
+Video-game feel also comes from *texture*: colour, sound, a glyph for
+everything, a level-up that feels like one. The author has asked
+separately for a much bigger palette and more symbols. That may give
+most of what "perks" was meant to, without changing any number.
 
-If after that it still feels flat, the missing thing is agency, and the
-answer is choosing a flaw — not buying a bonus.
+If the app still feels flat after that, the missing thing is agency, and
+the answer is choosing a flaw to work on.

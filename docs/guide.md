@@ -1,6 +1,6 @@
 # The RaveLite guide
 
-Everything worth knowing, in the order you will need it. If you have not
+This guide covers the app in the order you will need it. If you have not
 installed it yet, start with [the look around](tour.md) or
 [download it](https://github.com/Jthora/RaveLite-App/releases/latest).
 
@@ -8,10 +8,10 @@ installed it yet, start with [the look around](tour.md) or
 
 1. [The first ten minutes](#1-the-first-ten-minutes)
 2. [Answering a chime](#2-answering-a-chime)
-3. [When chimes stop — read this one](#3-when-chimes-stop--read-this-one)
+3. [When chimes stop](#3-when-chimes-stop)
 4. [Daily Sets, and how the numbers move](#4-daily-sets-and-how-the-numbers-move)
 5. [The five elements](#5-the-five-elements)
-6. [Your levels](#6-your-levels)
+6. [Your attributes](#6-your-attributes)
 7. [Telling it about your day](#7-telling-it-about-your-day)
 8. [Your data](#8-your-data)
 9. [Settings, room by room](#9-settings-room-by-room)
@@ -21,9 +21,8 @@ installed it yet, start with [the look around](tour.md) or
 
 ## 1. The first ten minutes
 
-Setup is **six questions and you can skip every one of them.** Skipping
-gives you the base program at a beginner's level, which is a perfectly
-good place to start.
+Setup asks the questions below, and **you can skip every one of them.**
+Skipping gives you the base program at a beginner's level.
 
 The questions, and why each is asked:
 
@@ -36,17 +35,16 @@ The questions, and why each is asked:
 | Where are you starting? | Your first numbers, before any test |
 | Anything you want to learn? | Adds skills on top of the base program |
 
-**The kit question is the one worth answering properly.** A mat, a
-doorway, something to hang from — each one unlocks drills, and the app
-will never ask for a pull-up if you did not tell it you have a bar.
+**The kit question decides which drills you get.** Each thing you mark,
+such as a mat, a doorway or something to hang from, adds drills. The app
+never asks for a pull-up unless you said you have a bar.
 
-Everything is changeable later in Settings, so a wrong answer costs you
-about a week, not the experiment.
+You can change every answer later in Settings.
 
 At the end you get a page saying what your day now looks like: how many
 chimes, how many are exercise, how many drills fit your kit. Then the
-first chime fires — a real one, a chin tuck, which needs no kit and no
-floor.
+first chime fires. It is a real one, a chin tuck, which needs no kit and
+no floor.
 
 ---
 
@@ -56,15 +54,12 @@ A chime is **one thing to do, right now.**
 
 From the notification, without opening the app:
 
-- **Done** — logs it at the time it chimed
-- **+5** — pushes it five minutes later
-- **Skip** — drops this one
+- **Done** logs it at the time it chimed.
+- **+5 min** asks again in five minutes.
+- **Skip** drops this one.
 
-That is the whole loop. Everything else in the app is bookkeeping around
-it.
-
-**Missed a few?** Today has a **Catch up** row. Tick what you actually
-did and each gets logged at the time it chimed, not now.
+**Missed a few?** Today has a **Catch up** row. Tick what you did and
+each gets logged at the time it chimed, not now.
 
 **Did something the app never asked for?** **+ Log** on Today, or **+
 Log** on any element page.
@@ -73,13 +68,13 @@ Log** on any element page.
 
 ---
 
-## 3. When chimes stop — read this one
+## 3. When chimes stop
 
-This is the single thing most likely to go wrong, and it is not the
-app's fault, and only you can fix it.
+Chimes stopping is the most likely problem.
 
-**Every large phone maker adds its own gates on top of Android**, and
-**no app can read any of them.** There is no API. There never has been.
+**Every large phone maker adds its own settings that stop apps in the
+background.** Apps cannot read most of these settings, so you have to
+change them yourself.
 
 | Maker | What to turn on |
 |---|---|
@@ -90,45 +85,44 @@ app's fault, and only you can fix it.
 | Huawei, Honor | App launch → Manage manually → all three switches on |
 | Tecno, Infinix, itel | Phone Master → Auto-start, and Battery Lab off |
 | Motorola, Sony | Battery → Unrestricted |
-| Pixel, Nothing | Usually nothing — Battery → Unrestricted if it still stops |
+| Pixel, Nothing | Usually nothing. Battery → Unrestricted if it still stops |
 
-**Settings › The day › Stay alive** lists what your phone needs, names
-your maker's own screens, and says plainly which ones it could not
-check.
+**Settings › The day › Keep chimes working** lists what your phone needs,
+names your maker's own screens, and says which ones it could not check.
 
-Two more that catch everybody, whatever the make:
+Two more things stop chimes on any phone:
 
 - **Clearing RaveLite out of recent apps** takes the scheduled chimes
   with it until you open the app again.
 - **Pressing Stop** on it in the notification shade does the same.
 
-The permanent notification in your shade is not spam — it is what keeps
-the app alive. Dismissing it is the same as closing the app.
+The permanent notification in your shade keeps the app running. Leave
+it there. On Android 14 and newer you can swipe it away, and the app
+keeps running.
 
 ---
 
 ## 4. Daily Sets, and how the numbers move
 
-A **track** is one movement you train. Push, pull, row, squat, hang,
-breath, stillness, and a few more. Each has **steps** from easy to hard —
-for push that is incline, then standard, then diamond, then decline.
+A **track** is one movement you train, such as push, pull, row, squat,
+hang, breath or stillness. Each has **steps** from easy to hard. For push
+that is incline push-ups, then standard push-ups. Diamond, decline and
+other harder push-ups have their own track, Harder push-ups.
 
 **How your numbers get set.** Test your max once: one clean set to your
-limit. Daily sets then size at roughly half of it, spread across the day,
-because ten sets of ten beats one set of a hundred you never do.
+limit. Daily sets then size at roughly half of it, spread across the day
+in small sets.
 
 **How they move.**
 
 - Finish about 85% of a week's sets → one more set a day
 - Miss a stretch → it comes down, and comes back gradually
-- Every fourth week is lighter on purpose, and is when to test again
+- Every fourth week is lighter, and is when to test again
 - Hit the top of a step → move up to the harder exercise
 
-**You can turn any track off.** If sit-ups are not your thing, they are
-not your thing.
+**You can turn any track off.**
 
-**Nothing here punishes you for missing.** There is no chain to break.
-The program adjusts to what you did and carries on.
+**If you miss sets,** the program adjusts to what you did and carries on.
 
 ---
 
@@ -136,47 +130,48 @@ The program adjusts to what you did and carries on.
 
 Every drill belongs to one of five groups, and each earns points for it.
 
-| | Element | What it trains |
+| | Element | What it covers |
 |---|---|---|
-| △ | **Fire** | Capacity and output — push, pull, carry, run |
-| ⌬ | **Air** | Breath and the open chest |
-| ▽ | **Earth** | The core and the rooted pelvis |
-| ▼ | **Water** | Flow, fascia and hydration — no pool required |
-| ♡ | **Heart** | Conducts: the schedule, the chimes, the day |
+| △ | **Fire** | Power and conditioning (push, pull, carry, run) |
+| ⌬ | **Air** | Breathing and posture |
+| ▽ | **Earth** | The core, legs and hips |
+| ▼ | **Water** | Flow, stretching and drinking water |
+| ♡ | **Heart** | The check-ins (morning intent, evening review, meals) |
 
-Aim for the same number of points in each, every day. All five in one day
-is a **Harmony day** — the app's only real streak, and the reason it asks
-for breath and stillness as often as push-ups.
+Each element has the same daily target in points. A day where all five
+reach it is a **Harmony day**. This is why the app asks for breath and
+stillness as often as push-ups.
 
 Element pages (tap a tile on Today) give you that element's pick for
 right now, its last fourteen days, and its log.
 
 ---
 
-## 6. Your levels
+## 6. Your attributes
 
-Fifteen levels, five elements across three kinds of training — starting a
-move, holding, changing. They run 0 to 100 and rise from what you
-actually log, not what you planned.
+The character sheet has fifteen attributes, one for each element in each
+of three kinds of training (starting a move, holding, and changing). An
+attribute goes from 0 to 100 and rises only from what you log.
 
-Doing the work takes a level to 85. Past that, only a passed test counts.
+Logged work takes an attribute to 85. Past that, only a passed test
+raises it.
 
-It is a record, not a score to chase. The sheet stays closed until you
-have a week of training in it, because a grid of fifteen zeroes is not a
-character sheet, it is a reproach.
+The sheet stays closed until you have a week of training in it.
 
-**Goals** (inside Daily Sets) holds the fitness tests — push-ups, runs,
-planks — with target marks you can change.
+**Goals** (inside Daily Sets) holds the fitness tests, such as push-ups,
+runs and planks, with target marks you can change.
 
 ---
 
 ## 7. Telling it about your day
 
-**Settings › Today I'm…** — away, hurt, at a festival, or taking the day
-off. Each mode changes what the app asks for, and each ends by itself.
+**Settings › Today I'm…** sets a mode for when you are away, hurt, at a
+festival, or taking the day off. Each mode changes what the app asks
+for. Away, festival and day off end on their own. Hurt stays until you
+clear it.
 
-**Hurt** is the useful one: name the part and the app stops asking for
-anything that loads it until you say otherwise.
+**Hurt** asks you to name the part. The app stops asking for anything
+that loads it until you clear it.
 
 **My day** is the window chimes can sound in. Outside it the screen dims
 and nothing fires. It can end after midnight.
@@ -188,18 +183,18 @@ they come back.
 
 ## 8. Your data
 
-**It is on your phone and nowhere else.** No account, no server, nothing
-to recover from.
+**Your log is on your phone and nowhere else.** There is no account and
+no server, so there is nothing to recover it from.
 
 **Settings › The app › Your data:**
 
-- **Export** — writes everything to a file you choose. Do this now and
-  then; it is the only copy that survives losing the phone.
-- **Restore** — reads a file back. It *replaces* what is there; it does
+- **Export** writes everything to a file you choose. Do this now and
+  then. It is the only copy that survives losing the phone.
+- **Restore** reads a file back. It *replaces* what is there and does
   not merge.
-- **Report a problem** — sends a file of your data to whoever is helping.
-- **Start over** — erases everything. Two taps, and it names what it
-  takes.
+- **Report a problem** sends a file of your data to whoever is helping.
+- **Erase everything and start again** deletes your log, tests and
+  settings from this phone, then starts setup again. It takes two taps.
 
 Restoring works across phones and across versions, so an export from
 today opens on a new phone next year.
@@ -210,20 +205,23 @@ today opens on a new phone next year.
 
 <img src="images/settings.png" width="300" align="right" alt="The Settings index: Today I'm, You, The day, The program, The app, and a section for setting up again." />
 
-**Today I'm…** — away, hurt, festival, day off.
+**Today I'm…** covers away, hurt, festival and day off.
 
-**You** — where you train, your kit, noise limits, posture problems.
+**You** covers where you train, your kit, noise limits and posture
+problems.
 
-**The day** — My day, chimes, how often you can move, weather, the plan,
-and **Stay alive**.
+**The day** covers My day, chimes, how often you can move, weather,
+chime times and **Keep chimes working**.
 
-**The program** — your training goal and the skills you want to learn.
+**The program** covers your training goal and the skills you want to
+learn.
 
-**The app** — clock (24-hour or AM/PM), theme, screen pulse, and your
-data.
+**The app** covers the clock (24-hour or AM/PM), theme, screen pulse and
+your data.
 
-**If you are not sure** — walk the setup questions again with your
-answers filled in, or start from scratch.
+**Setup** has **Walk me through it**, which goes through the setup
+questions again with your answers filled in. It also has **Erase
+everything and start again**.
 
 *The yellow banner in this screenshot is demo mode, which is how these
 pictures get taken without photographing anybody's real training. You
@@ -235,14 +233,15 @@ will not see it.*
 
 ## 10. When something is wrong
 
-**Chimes are silent** → [section 3](#3-when-chimes-stop--read-this-one),
-then Stay alive. Check the alarm volume; chimes play on the alarm stream.
+**Chimes are silent** → [section 3](#3-when-chimes-stop), then Keep
+chimes working. Check the alarm volume, because chimes play on the alarm
+stream.
 
 **Chimes stopped after a day or two** → your phone is putting the app to
 sleep. That is section 3 as well.
 
 **The app asks for things you cannot do** → Settings › You. Fix your kit
-and your limits; the program only asks for what you marked.
+and your limits. The program only asks for what you marked.
 
 **Sets feel far too hard or too easy** → take a max test on that track.
 Everything is sized from it.
@@ -250,7 +249,8 @@ Everything is sized from it.
 **Something looks broken** → Settings › The app › **App status** →
 **Copy**, and paste that into
 [an issue](https://github.com/Jthora/RaveLite-App/issues). It names the
-build and the phone and nothing about you, which is most of the answer.
+build, the phone, your settings and the weather place. It does not
+include your training log.
 
 ---
 
@@ -258,6 +258,6 @@ build and the phone and nothing about you, which is most of the answer.
 
 ### ⬇ [Download RaveLite](https://github.com/Jthora/RaveLite-App/releases/latest)
 
-Free · no account · Android 5.0+
+Free, no account, Android 5.0 or newer.
 
 </div>

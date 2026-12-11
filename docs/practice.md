@@ -1,20 +1,23 @@
 # Practice: paths, tiers and charts
 
-*21 Sep 2026.* The operator asked for far more variety per flow prop,
-for dance, and for dance combat — "it's hard to invent or research them
-on my own, and I bet that goes for everyone" — with difficulty like DDR:
-Basic, Intermediate and Advanced, and within them Beginner, Light,
-Standard, Heavy and Challenge.
+Status: built. The app now calls a path a *skill* and a chart an
+*intensity*.
+
+*21 Sep 2026.* The author asked for far more variety per flow prop, for
+dance, and for dance combat, because they are hard to invent or research
+alone. The author also asked for difficulty like DDR: Basic,
+Intermediate and Advanced, and within them Beginner, Light, Standard,
+Heavy and Challenge.
 
 ## The model
 
 DDR has songs, and five charts for each song. Here a **move** is the
 song and the **chart** is how hard you play it.
 
-- Every move on a path has a **tier**: basic, intermediate or advanced —
-  how far into the discipline it sits.
+- Every move on a path has a **tier**: basic, intermediate or advanced.
+  The tier says how far into the discipline the move is.
 - Every move can be played at every **chart**. Standard is the move's own
-  dose. The other four bend it the same way for every move in a family,
+  dose. The other four change it the same way for every move in a family,
   so no move needs five doses written for it:
 
 | Chart | Flow props | Dance | Dance combat |
@@ -54,56 +57,57 @@ straight across: every tier is ordered easiest first.
 224 moves were written for these paths. The moves that existed before
 (staff figure-8s, the dance steps, the first flow-prop drills) keep their
 ids and are slotted in at their tier. Every move was researched against
-practitioners' own material; where that material is thin, the writers
-kept cues general and said so rather than invent — **buugeng**, the
-**levitation wand**, **flags** and some **dragon staff** rolls are the
-places a practitioner's eye is most worth having, as are **loose legs**
-and the **farmer** in house. One dragon staff move was cut because no
+practitioners' own material. Where that material is thin, the writers
+kept cues general and said so instead of inventing detail. A
+practitioner's review would help most on **buugeng**, the **levitation
+wand**, **flags**, some **dragon staff** rolls, and **loose legs** and
+the **farmer** in house. One dragon staff move was cut because no
 written source confirmed it.
 
-## Where the paths live
+## Where the paths are
 
-In **Practice**. Each prop you have, and Dance and Dance combat if you
-carry them, is one card; its page has tier tabs, chart pills, and each
-move's dose at the chosen chart with a dot for every chart it has been
-cleared at. Logging a move at a chart counts it cleared there. Each path
-remembers the tier and chart it was left on.
+They are in **Practice**. Each prop you have, and Dance and Dance combat
+if you carry them, is one card. Its page has tier tabs, chart pills, and
+each move's dose at the chosen chart, with a dot for every chart it has
+been cleared at. Logging a move at a chart counts it cleared there. Each
+path remembers the tier and chart it was left on.
 
-**Not in chimes.** A move written for a path is practised on purpose, not
-pinged at a desk: chimes, "try this now", weather swaps, circuits and the
-Library all leave them out. The moves that were chimed before paths
-existed still are, exactly as before.
+**Not in chimes.** A move written for a path is only practised when you
+choose it. Chimes, "try this now", weather swaps, circuits and the
+Library all leave these moves out. The moves that were chimed before
+paths existed still are.
 
 ## Dance combat
 
-There was no dance combat — only Martial basics (fundamentals) and a
-staff combat drill filed first under flow, then under martial. It is its
-own pack now: capoeira (ginga to meia lua de compasso), combos on the
-beat, tricking (tornado and pop 360 to butterfly and 540), and staff
-dance-combat, with staff combat rounds and the sword form on its path.
-Solo only — nothing needs or instructs a partner. Aerials need grass, a
-mat or sand, and each has a progression and a stop cue.
+Before this there was no dance combat, only Martial basics (fundamentals)
+and a staff combat drill filed first under flow, then under martial. It is
+its own pack now, with capoeira (ginga to meia lua de compasso), combos on
+the beat, tricking (tornado and pop 360 to butterfly and 540), and staff
+dance-combat, with staff combat rounds and the sword form on its path. It
+is solo only, and nothing needs or instructs a partner. Aerials need
+grass, a mat or sand, and each has a progression and a stop cue.
 
 **The Super Hero** is a new archetype for it: *fights the way they dance,
-and dances the way they fight* — Dance combat, Dance, Flow arts, Martial,
-Jumps and Runs. The Operator carries it too; a Raver or a Flow Artist
-does not.
+and dances the way they fight*. It carries Dance combat, Dance, Flow
+arts, Martial, Jumps and Runs. The Operator archetype carries Dance
+combat too. A Raver or a Flow Artist does not.
 
 ## Decided: posting content
 
-Asked to decide on the operator's behalf.
+The author asked for this to be decided for them.
 
-**No posting features.** No reminders to post, no schedules, no links into
-any social app. The README says this app is what its author does
-*instead of* scrolling TikTok, with no account and no server; a posting
-calendar would pull toward the feed it replaces and turn practice into
-output owed to an audience.
+**No posting features.** There are no reminders to post, no schedules
+and no links into any social app. The app is used *instead of* scrolling
+a feed, with no account and no server. A posting calendar would pull
+toward the feed it replaces and turn practice into output for an
+audience.
 
 **Filming stays, as practice.** *Film one round, watch it once* is in
-Dance, Dance combat and Flow arts. The video is yours; the app never sees
-it.
+Dance, Dance combat and Flow arts. The video is yours, and the app never
+sees it.
 
 **No milestone card, for now.** A shareable image would need a native
 rendering dependency for something nobody has asked for yet. If people
 want to share a streak or a cleared path later, render it on the phone
-and hand it to Android's share sheet — opt in, no SDKs, nothing tracked.
+and hand it to Android's share sheet. It would be opt-in, with no SDKs
+and nothing tracked.
